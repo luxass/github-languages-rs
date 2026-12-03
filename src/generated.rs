@@ -43,60 +43,64 @@ define_languages! {
     color : "#5A8164", extensions : [".apl", ".dyalog"], aliases : [], tm_scope :
     "source.apl", ace_mode : "text", language_id : 6u64, codemirror_mode : "apl",
     codemirror_mime_type : "text/apl", filenames : [], interpreters : ["apl", "aplx",
-    "dyalog", "dyalogscript"], }, ASL => { name : "ASL", r#type : "programming", color :
-    "#000000", extensions : [".asl", ".dsl"], aliases : [], tm_scope : "source.asl",
-    ace_mode : "asl", language_id : 124996147u64, filenames : [], interpreters : [], },
-    ASN1 => { name : "ASN.1", r#type : "data", color : "#000000", extensions : [".asn",
-    ".asn1"], aliases : [], tm_scope : "source.asn", ace_mode : "text", language_id :
-    7u64, codemirror_mode : "asn.1", codemirror_mime_type : "text/x-ttcn-asn", filenames
-    : [], interpreters : [], }, ASPNET => { name : "ASP.NET", r#type : "programming",
-    color : "#9400ff", extensions : [".asax", ".ascx", ".ashx", ".asmx", ".aspx",
-    ".axd"], aliases : ["aspx", "aspx-vb"], tm_scope : "text.html.asp", ace_mode :
-    "text", language_id : 564186416u64, codemirror_mode : "htmlembedded",
-    codemirror_mime_type : "application/x-aspx", filenames : [], interpreters : [], },
-    ATS => { name : "ATS", r#type : "programming", color : "#1ac620", extensions :
-    [".dats", ".hats", ".sats"], aliases : ["ats2"], tm_scope : "source.ats", ace_mode :
-    "ocaml", language_id : 9u64, filenames : [], interpreters : [], }, ActionScript => {
-    name : "ActionScript", r#type : "programming", color : "#882B0F", extensions :
-    [".as"], aliases : ["actionscript 3", "actionscript3", "as3"], tm_scope :
-    "source.actionscript.3", ace_mode : "actionscript", language_id : 10u64, filenames :
-    [], interpreters : [], }, Ada => { name : "Ada", r#type : "programming", color :
-    "#02f88c", extensions : [".adb", ".ada", ".ads"], aliases : ["ada95", "ada2005"],
-    tm_scope : "source.ada", ace_mode : "ada", language_id : 11u64, filenames : [],
-    interpreters : [], }, AdblockFilterList => { name : "Adblock Filter List", r#type :
-    "data", color : "#800000", extensions : [".txt"], aliases : ["ad block filters",
-    "ad block", "adb", "adblock"], tm_scope : "text.adblock", ace_mode : "text",
-    language_id : 884614762u64, filenames : [], interpreters : [], }, AdobeFontMetrics =>
-    { name : "Adobe Font Metrics", r#type : "data", color : "#fa0f00", extensions :
-    [".afm"], aliases : ["acfm", "adobe composite font metrics",
-    "adobe multiple font metrics", "amfm"], tm_scope : "source.afm", ace_mode : "text",
-    language_id : 147198098u64, filenames : [], interpreters : [], }, Agda => { name :
-    "Agda", r#type : "programming", color : "#315665", extensions : [".agda"], aliases :
-    [], tm_scope : "source.agda", ace_mode : "text", language_id : 12u64, filenames : [],
-    interpreters : [], }, Aiken => { name : "Aiken", r#type : "programming", color :
-    "#640ff8", extensions : [".ak"], aliases : [], tm_scope : "source.aiken", ace_mode :
-    "text", language_id : 899409497u64, filenames : [], interpreters : [], }, Aleo => {
-    name : "Aleo", r#type : "programming", color : "#154BF9", extensions : [".aleo"],
-    aliases : [], tm_scope : "source.aleo", ace_mode : "text", language_id :
-    566431048u64, filenames : [], interpreters : [], }, Alloy => { name : "Alloy", r#type
-    : "programming", color : "#64C800", extensions : [".als"], aliases : [], tm_scope :
-    "source.alloy", ace_mode : "text", language_id : 13u64, filenames : [], interpreters
-    : [], }, AlpineAbuild => { name : "Alpine Abuild", r#type : "programming", color :
-    "#0D597F", extensions : [], aliases : ["abuild", "apkbuild"], tm_scope :
-    "source.shell", ace_mode : "sh", language_id : 14u64, codemirror_mode : "shell",
-    codemirror_mime_type : "text/x-sh", filenames : ["APKBUILD"], group : "Shell",
-    interpreters : [], }, AltiumDesigner => { name : "Altium Designer", r#type : "data",
-    color : "#A89663", extensions : [".OutJob", ".PcbDoc", ".PrjPCB", ".SchDoc"], aliases
-    : ["altium"], tm_scope : "source.ini", ace_mode : "ini", language_id : 187772328u64,
-    filenames : [], interpreters : [], }, AngelScript => { name : "AngelScript", r#type :
-    "programming", color : "#C7D7DC", extensions : [".as", ".angelscript"], aliases : [],
-    tm_scope : "source.angelscript", ace_mode : "text", language_id : 389477596u64,
-    codemirror_mode : "clike", codemirror_mime_type : "text/x-c++src", filenames : [],
-    interpreters : [], }, AnswerSetProgramming => { name : "Answer Set Programming",
-    r#type : "programming", color : "#A9CC29", extensions : [".lp"], aliases : [],
-    tm_scope : "source.answersetprogramming", ace_mode : "prolog", language_id :
-    433009171u64, filenames : [], interpreters : ["clingo"], }, AntBuildSystem => { name
-    : "Ant Build System", r#type : "data", color : "#A9157E", extensions : [], aliases :
+    "dyalog", "dyalogscript"], }, ARMAssembly => { name : "ARM Assembly", r#type :
+    "programming", color : "#eeeebb", extensions : [".s"], aliases : ["armasm"], tm_scope
+    : "source.armasm", ace_mode : "text", language_id : 97814729u64, filenames : [],
+    group : "Assembly", interpreters : [], }, ASL => { name : "ASL", r#type :
+    "programming", color : "#000000", extensions : [".asl", ".dsl"], aliases : [],
+    tm_scope : "source.asl", ace_mode : "asl", language_id : 124996147u64, filenames :
+    [], interpreters : [], }, ASN1 => { name : "ASN.1", r#type : "data", color :
+    "#000000", extensions : [".asn", ".asn1"], aliases : [], tm_scope : "source.asn",
+    ace_mode : "text", language_id : 7u64, codemirror_mode : "asn.1",
+    codemirror_mime_type : "text/x-ttcn-asn", filenames : [], interpreters : [], },
+    ASPNET => { name : "ASP.NET", r#type : "programming", color : "#9400ff", extensions :
+    [".asax", ".ascx", ".ashx", ".asmx", ".aspx", ".axd"], aliases : ["aspx", "aspx-vb"],
+    tm_scope : "text.html.asp", ace_mode : "text", language_id : 564186416u64,
+    codemirror_mode : "htmlembedded", codemirror_mime_type : "application/x-aspx",
+    filenames : [], interpreters : [], }, ATS => { name : "ATS", r#type : "programming",
+    color : "#1ac620", extensions : [".dats", ".hats", ".sats"], aliases : ["ats2"],
+    tm_scope : "source.ats", ace_mode : "ocaml", language_id : 9u64, filenames : [],
+    interpreters : [], }, ActionScript => { name : "ActionScript", r#type :
+    "programming", color : "#882B0F", extensions : [".as"], aliases : ["actionscript 3",
+    "actionscript3", "as3"], tm_scope : "source.actionscript.3", ace_mode :
+    "actionscript", language_id : 10u64, filenames : [], interpreters : [], }, Ada => {
+    name : "Ada", r#type : "programming", color : "#02f88c", extensions : [".adb",
+    ".ada", ".ads"], aliases : ["ada95", "ada2005"], tm_scope : "source.ada", ace_mode :
+    "ada", language_id : 11u64, filenames : [], interpreters : [], }, AdblockFilterList
+    => { name : "Adblock Filter List", r#type : "data", color : "#800000", extensions :
+    [".txt"], aliases : ["ad block filters", "ad block", "adb", "adblock"], tm_scope :
+    "text.adblock", ace_mode : "text", language_id : 884614762u64, filenames : [],
+    interpreters : [], }, AdobeFontMetrics => { name : "Adobe Font Metrics", r#type :
+    "data", color : "#fa0f00", extensions : [".afm"], aliases : ["acfm",
+    "adobe composite font metrics", "adobe multiple font metrics", "amfm"], tm_scope :
+    "source.afm", ace_mode : "text", language_id : 147198098u64, filenames : [],
+    interpreters : [], }, Agda => { name : "Agda", r#type : "programming", color :
+    "#315665", extensions : [".agda"], aliases : [], tm_scope : "source.agda", ace_mode :
+    "text", language_id : 12u64, filenames : [], interpreters : [], }, Aiken => { name :
+    "Aiken", r#type : "programming", color : "#640ff8", extensions : [".ak"], aliases :
+    [], tm_scope : "source.aiken", ace_mode : "text", language_id : 899409497u64,
+    filenames : [], interpreters : [], }, Aleo => { name : "Aleo", r#type :
+    "programming", color : "#154BF9", extensions : [".aleo"], aliases : [], tm_scope :
+    "source.aleo", ace_mode : "text", language_id : 566431048u64, filenames : [],
+    interpreters : [], }, Alloy => { name : "Alloy", r#type : "programming", color :
+    "#64C800", extensions : [".als"], aliases : [], tm_scope : "source.alloy", ace_mode :
+    "text", language_id : 13u64, filenames : [], interpreters : [], }, AlpineAbuild => {
+    name : "Alpine Abuild", r#type : "programming", color : "#0D597F", extensions : [],
+    aliases : ["abuild", "apkbuild"], tm_scope : "source.shell", ace_mode : "sh",
+    language_id : 14u64, codemirror_mode : "shell", codemirror_mime_type : "text/x-sh",
+    filenames : ["APKBUILD"], group : "Shell", interpreters : [], }, AltiumDesigner => {
+    name : "Altium Designer", r#type : "data", color : "#A89663", extensions :
+    [".OutJob", ".PcbDoc", ".PrjPCB", ".SchDoc"], aliases : ["altium"], tm_scope :
+    "source.ini", ace_mode : "ini", language_id : 187772328u64, filenames : [],
+    interpreters : [], }, AngelScript => { name : "AngelScript", r#type : "programming",
+    color : "#C7D7DC", extensions : [".as", ".angelscript"], aliases : [], tm_scope :
+    "source.angelscript", ace_mode : "text", language_id : 389477596u64, codemirror_mode
+    : "clike", codemirror_mime_type : "text/x-c++src", filenames : [], interpreters : [],
+    }, AnswerSetProgramming => { name : "Answer Set Programming", r#type : "programming",
+    color : "#A9CC29", extensions : [".lp"], aliases : [], tm_scope :
+    "source.answersetprogramming", ace_mode : "prolog", language_id : 433009171u64,
+    filenames : [], interpreters : ["clingo"], }, AntBuildSystem => { name :
+    "Ant Build System", r#type : "data", color : "#A9157E", extensions : [], aliases :
     [], tm_scope : "text.xml.ant", ace_mode : "xml", language_id : 15u64, codemirror_mode
     : "xml", codemirror_mime_type : "application/xml", filenames : ["ant.xml",
     "build.xml"], interpreters : [], }, Antlers => { name : "Antlers", r#type : "markup",
@@ -123,30 +127,34 @@ define_languages! {
     "#0080ff", extensions : [".ets"], aliases : [], tm_scope : "source.ets", ace_mode :
     "typescript", language_id : 56341321u64, codemirror_mode : "javascript",
     codemirror_mime_type : "application/typescript", filenames : [], interpreters : [],
-    }, AsciiDoc => { name : "AsciiDoc", r#type : "prose", color : "#73a0c5", extensions :
-    [".asciidoc", ".adoc", ".asc"], aliases : [], tm_scope : "text.html.asciidoc",
-    ace_mode : "asciidoc", language_id : 22u64, wrap : true, filenames : [], interpreters
-    : [], }, AspectJ => { name : "AspectJ", r#type : "programming", color : "#a957b0",
-    extensions : [".aj"], aliases : [], tm_scope : "source.aspectj", ace_mode : "text",
-    language_id : 23u64, filenames : [], interpreters : [], }, Assembly => { name :
-    "Assembly", r#type : "programming", color : "#6E4C13", extensions : [".asm", ".a51",
-    ".i", ".inc", ".nas", ".nasm", ".s"], aliases : ["asm", "nasm"], tm_scope :
-    "source.assembly", ace_mode : "assembly_x86", language_id : 24u64, filenames : [],
-    interpreters : [], }, Astro => { name : "Astro", r#type : "markup", color :
-    "#ff5a03", extensions : [".astro"], aliases : [], tm_scope : "source.astro", ace_mode
-    : "astro", language_id : 578209015u64, codemirror_mode : "jsx", codemirror_mime_type
-    : "text/jsx", filenames : [], interpreters : [], }, Asymptote => { name :
-    "Asymptote", r#type : "programming", color : "#ff0000", extensions : [".asy"],
-    aliases : [], tm_scope : "source.c++", ace_mode : "c_cpp", language_id :
-    591605007u64, codemirror_mode : "clike", codemirror_mime_type : "text/x-kotlin",
-    filenames : [], interpreters : ["asy"], }, Augeas => { name : "Augeas", r#type :
-    "programming", color : "#9CC134", extensions : [".aug"], aliases : [], tm_scope :
-    "none", ace_mode : "text", language_id : 25u64, filenames : [], interpreters : [], },
-    AutoHotkey => { name : "AutoHotkey", r#type : "programming", color : "#6594b9",
-    extensions : [".ahk", ".ah1", ".ah2", ".ahkl"], aliases : ["ahk"], tm_scope :
-    "source.ahk", ace_mode : "autohotkey", language_id : 26u64, filenames : [],
-    interpreters : [], }, AutoIt => { name : "AutoIt", r#type : "programming", color :
-    "#1C3552", extensions : [".au3"], aliases : ["au3", "AutoIt3", "AutoItScript"],
+    }, ArtisticStyleConfiguration => { name : "Artistic Style Configuration", r#type :
+    "data", color : "#8ea8ff", extensions : [], aliases : ["astyle", "astylerc"],
+    tm_scope : "source.astylerc", ace_mode : "properties", language_id : 254551626u64,
+    codemirror_mode : "properties", codemirror_mime_type : "text/x-properties", filenames
+    : [".astylerc"], interpreters : [], }, AsciiDoc => { name : "AsciiDoc", r#type :
+    "prose", color : "#73a0c5", extensions : [".asciidoc", ".adoc", ".asc"], aliases :
+    [], tm_scope : "text.html.asciidoc", ace_mode : "asciidoc", language_id : 22u64, wrap
+    : true, filenames : [], interpreters : [], }, AspectJ => { name : "AspectJ", r#type :
+    "programming", color : "#a957b0", extensions : [".aj"], aliases : [], tm_scope :
+    "source.aspectj", ace_mode : "text", language_id : 23u64, filenames : [],
+    interpreters : [], }, Assembly => { name : "Assembly", r#type : "programming", color
+    : "#6E4C13", extensions : [".asm", ".a51", ".i", ".inc", ".nas", ".nasm", ".s"],
+    aliases : ["asm", "nasm"], tm_scope : "source.assembly", ace_mode : "assembly_x86",
+    language_id : 24u64, filenames : [], interpreters : [], }, Astro => { name : "Astro",
+    r#type : "markup", color : "#ff5a03", extensions : [".astro"], aliases : [], tm_scope
+    : "source.astro", ace_mode : "astro", language_id : 578209015u64, codemirror_mode :
+    "jsx", codemirror_mime_type : "text/jsx", filenames : [], interpreters : [], },
+    Asymptote => { name : "Asymptote", r#type : "programming", color : "#ff0000",
+    extensions : [".asy"], aliases : [], tm_scope : "source.c++", ace_mode : "c_cpp",
+    language_id : 591605007u64, codemirror_mode : "clike", codemirror_mime_type :
+    "text/x-kotlin", filenames : [], interpreters : ["asy"], }, Augeas => { name :
+    "Augeas", r#type : "programming", color : "#9CC134", extensions : [".aug"], aliases :
+    [], tm_scope : "none", ace_mode : "text", language_id : 25u64, filenames : [],
+    interpreters : [], }, AutoHotkey => { name : "AutoHotkey", r#type : "programming",
+    color : "#6594b9", extensions : [".ahk", ".ah1", ".ah2", ".ahkl"], aliases : ["ahk"],
+    tm_scope : "source.ahk", ace_mode : "autohotkey", language_id : 26u64, filenames :
+    [], interpreters : [], }, AutoIt => { name : "AutoIt", r#type : "programming", color
+    : "#1C3552", extensions : [".au3"], aliases : ["au3", "AutoIt3", "AutoItScript"],
     tm_scope : "source.autoit", ace_mode : "autohotkey", language_id : 27u64, filenames :
     [], interpreters : [], }, AviSynth => { name : "AviSynth", r#type : "programming",
     color : "#6C5D95", extensions : [".avs", ".avsi"], aliases : ["avisynth+",
@@ -172,11 +180,14 @@ define_languages! {
     codemirror_mode : "stylus", codemirror_mime_type : "text/x-styl", filenames : [],
     interpreters : [], }, BASIC => { name : "BASIC", r#type : "programming", color :
     "#ff0000", extensions : [".bas"], aliases : [], tm_scope : "source.basic", ace_mode :
-    "basic", language_id : 28923963u64, filenames : [], interpreters : [], }, BBCode => {
-    name : "BBCode", r#type : "markup", color : "#CAFF42", extensions : [".bbcode"],
-    aliases : [], tm_scope : "text.bbcode", ace_mode : "text", language_id :
-    206921123u64, filenames : [], interpreters : [], }, BIRD2 => { name : "BIRD2", r#type
-    : "data", color : "#b6d7e4", extensions : [], aliases : ["bird", "bird3"], tm_scope :
+    "basic", language_id : 28923963u64, filenames : [], interpreters : [], }, BBCBASIC =>
+    { name : "BBC BASIC", r#type : "programming", color : "#004499", extensions :
+    [".bas"], aliases : ["bbcbasic"], tm_scope : "source.bbcbasic", ace_mode : "text",
+    language_id : 980104359u64, filenames : [], interpreters : [], }, BBCode => { name :
+    "BBCode", r#type : "markup", color : "#CAFF42", extensions : [".bbcode"], aliases :
+    [], tm_scope : "text.bbcode", ace_mode : "text", language_id : 206921123u64,
+    filenames : [], interpreters : [], }, BIRD2 => { name : "BIRD2", r#type : "data",
+    color : "#b6d7e4", extensions : [], aliases : ["bird", "bird3"], tm_scope :
     "source.bird2", ace_mode : "text", language_id : 584191811u64, filenames :
     ["bird.conf"], interpreters : [], }, BQN => { name : "BQN", r#type : "programming",
     color : "#2b7067", extensions : [".bqn"], aliases : [], tm_scope : "source.bqn",
@@ -291,7 +302,10 @@ define_languages! {
     "source.cil", ace_mode : "text", language_id : 29176339u64, filenames : [],
     interpreters : [], }, CLIPS => { name : "CLIPS", r#type : "programming", color :
     "#00A300", extensions : [".clp"], aliases : [], tm_scope : "source.clips", ace_mode :
-    "text", language_id : 46u64, filenames : [], interpreters : [], }, CMake => { name :
+    "text", language_id : 46u64, filenames : [], interpreters : [], }, CLLE => { name :
+    "CLLE", r#type : "programming", color : "#00C0C0", extensions : [".clle", ".clp"],
+    aliases : ["control language", "ile cl"], tm_scope : "source.cl", ace_mode : "text",
+    language_id : 128466777u64, filenames : [], interpreters : [], }, CMake => { name :
     "CMake", r#type : "programming", color : "#DA3434", extensions : [".cmake",
     ".cmake.in"], aliases : [], tm_scope : "source.cmake", ace_mode : "text", language_id
     : 47u64, codemirror_mode : "cmake", codemirror_mime_type : "text/x-cmake", filenames
@@ -434,30 +448,33 @@ define_languages! {
     { name : "Common Workflow Language", r#type : "programming", color : "#B5314C",
     extensions : [".cwl"], aliases : ["cwl"], tm_scope : "source.cwl", ace_mode : "yaml",
     language_id : 988547172u64, codemirror_mode : "yaml", codemirror_mime_type :
-    "text/x-yaml", filenames : [], interpreters : ["cwl-runner"], }, ComponentPascal => {
-    name : "Component Pascal", r#type : "programming", color : "#B0CE4E", extensions :
-    [".cp", ".cps"], aliases : [], tm_scope : "source.pascal", ace_mode : "pascal",
-    language_id : 67u64, codemirror_mode : "pascal", codemirror_mime_type :
-    "text/x-pascal", filenames : [], interpreters : [], }, Cooklang => { name :
-    "Cooklang", r#type : "markup", color : "#E15A29", extensions : [".cook"], aliases :
-    [], tm_scope : "source.cooklang", ace_mode : "text", language_id : 788037493u64, wrap
-    : true, filenames : [], interpreters : [], }, Cool => { name : "Cool", r#type :
-    "programming", color : "#000000", extensions : [".cl"], aliases : [], tm_scope :
-    "source.cool", ace_mode : "text", language_id : 68u64, filenames : [], interpreters :
-    [], }, CppObjDump => { name : "Cpp-ObjDump", r#type : "data", color : "#000000",
-    extensions : [".cppobjdump", ".c++-objdump", ".c++objdump", ".cpp-objdump",
-    ".cxx-objdump"], aliases : ["c++-objdump"], tm_scope : "objdump.x86asm", ace_mode :
-    "assembly_x86", language_id : 70u64, filenames : [], interpreters : [], }, Creole =>
-    { name : "Creole", r#type : "prose", color : "#000000", extensions : [".creole"],
-    aliases : [], tm_scope : "text.html.creole", ace_mode : "text", language_id : 71u64,
-    wrap : true, filenames : [], interpreters : [], }, Crystal => { name : "Crystal",
-    r#type : "programming", color : "#000100", extensions : [".cr"], aliases : [],
-    tm_scope : "source.crystal", ace_mode : "crystal", language_id : 72u64,
-    codemirror_mode : "crystal", codemirror_mime_type : "text/x-crystal", filenames : [],
-    interpreters : ["crystal"], }, Csound => { name : "Csound", r#type : "programming",
-    color : "#1a1a1a", extensions : [".orc", ".udo"], aliases : ["csound-orc"], tm_scope
-    : "source.csound", ace_mode : "csound_orchestra", language_id : 73u64, filenames :
-    [], interpreters : [], }, CsoundDocument => { name : "Csound Document", r#type :
+    "text/x-yaml", filenames : [], interpreters : ["cwl-runner"], }, Compact => { name :
+    "Compact", r#type : "programming", color : "#3d6bfc", extensions : [".compact"],
+    aliases : [], tm_scope : "source.compact", ace_mode : "text", language_id :
+    150469806u64, filenames : [], interpreters : [], }, ComponentPascal => { name :
+    "Component Pascal", r#type : "programming", color : "#B0CE4E", extensions : [".cp",
+    ".cps"], aliases : [], tm_scope : "source.pascal", ace_mode : "pascal", language_id :
+    67u64, codemirror_mode : "pascal", codemirror_mime_type : "text/x-pascal", filenames
+    : [], interpreters : [], }, Cooklang => { name : "Cooklang", r#type : "markup", color
+    : "#E15A29", extensions : [".cook"], aliases : [], tm_scope : "source.cooklang",
+    ace_mode : "text", language_id : 788037493u64, wrap : true, filenames : [],
+    interpreters : [], }, Cool => { name : "Cool", r#type : "programming", color :
+    "#000000", extensions : [".cl"], aliases : [], tm_scope : "source.cool", ace_mode :
+    "text", language_id : 68u64, filenames : [], interpreters : [], }, CppObjDump => {
+    name : "Cpp-ObjDump", r#type : "data", color : "#000000", extensions :
+    [".cppobjdump", ".c++-objdump", ".c++objdump", ".cpp-objdump", ".cxx-objdump"],
+    aliases : ["c++-objdump"], tm_scope : "objdump.x86asm", ace_mode : "assembly_x86",
+    language_id : 70u64, filenames : [], interpreters : [], }, Creole => { name :
+    "Creole", r#type : "prose", color : "#000000", extensions : [".creole"], aliases :
+    [], tm_scope : "text.html.creole", ace_mode : "text", language_id : 71u64, wrap :
+    true, filenames : [], interpreters : [], }, Crystal => { name : "Crystal", r#type :
+    "programming", color : "#000100", extensions : [".cr"], aliases : [], tm_scope :
+    "source.crystal", ace_mode : "crystal", language_id : 72u64, codemirror_mode :
+    "crystal", codemirror_mime_type : "text/x-crystal", filenames : [], interpreters :
+    ["crystal"], }, Csound => { name : "Csound", r#type : "programming", color :
+    "#1a1a1a", extensions : [".orc", ".udo"], aliases : ["csound-orc"], tm_scope :
+    "source.csound", ace_mode : "csound_orchestra", language_id : 73u64, filenames : [],
+    interpreters : [], }, CsoundDocument => { name : "Csound Document", r#type :
     "programming", color : "#1a1a1a", extensions : [".csd"], aliases : ["csound-csd"],
     tm_scope : "source.csound-document", ace_mode : "csound_document", language_id :
     74u64, filenames : [], interpreters : [], }, CsoundScore => { name : "Csound Score",
@@ -495,41 +512,50 @@ define_languages! {
     ace_mode : "assembly_x86", language_id : 81u64, filenames : [], interpreters : [], },
     D2 => { name : "D2", r#type : "markup", color : "#526ee8", extensions : [".d2"],
     aliases : ["d2lang"], tm_scope : "source.d2", ace_mode : "text", language_id :
-    37531557u64, filenames : [], interpreters : [], }, DIGITALCommandLanguage => { name :
-    "DIGITAL Command Language", r#type : "programming", color : "#000000", extensions :
-    [".com"], aliases : ["dcl"], tm_scope : "none", ace_mode : "text", language_id :
-    82u64, filenames : [], interpreters : [], }, DM => { name : "DM", r#type :
-    "programming", color : "#447265", extensions : [".dm"], aliases : ["byond"], tm_scope
-    : "source.dm", ace_mode : "c_cpp", language_id : 83u64, filenames : [], interpreters
-    : [], }, DNSZone => { name : "DNS Zone", r#type : "data", color : "#000000",
-    extensions : [".zone", ".arpa"], aliases : [], tm_scope : "text.zone_file", ace_mode
-    : "text", language_id : 84u64, filenames : [], interpreters : [], }, DTrace => { name
-    : "DTrace", r#type : "programming", color : "#000000", extensions : [".d"], aliases :
-    ["dtrace-script"], tm_scope : "source.c", ace_mode : "c_cpp", language_id : 85u64,
-    codemirror_mode : "clike", codemirror_mime_type : "text/x-csrc", filenames : [],
-    interpreters : ["dtrace"], }, Dafny => { name : "Dafny", r#type : "programming",
-    color : "#FFEC25", extensions : [".dfy"], aliases : [], tm_scope : "text.dfy.dafny",
-    ace_mode : "text", language_id : 969323346u64, filenames : [], interpreters :
-    ["dafny"], }, DarcsPatch => { name : "Darcs Patch", r#type : "data", color :
-    "#8eff23", extensions : [".darcspatch", ".dpatch"], aliases : ["dpatch"], tm_scope :
-    "none", ace_mode : "text", language_id : 86u64, filenames : [], interpreters : [], },
-    Dart => { name : "Dart", r#type : "programming", color : "#00B4AB", extensions :
-    [".dart"], aliases : [], tm_scope : "source.dart", ace_mode : "dart", language_id :
-    87u64, codemirror_mode : "dart", codemirror_mime_type : "application/dart", filenames
-    : [], interpreters : ["dart"], }, Daslang => { name : "Daslang", r#type :
-    "programming", color : "#d3d3d3", extensions : [".das"], aliases : [], tm_scope :
-    "source.daslang", ace_mode : "text", language_id : 648759486u64, filenames : [],
-    interpreters : [], }, DataWeave => { name : "DataWeave", r#type : "programming",
-    color : "#003a52", extensions : [".dwl"], aliases : [], tm_scope :
-    "source.data-weave", ace_mode : "text", language_id : 974514097u64, filenames : [],
-    interpreters : [], }, DebianPackageControlFile => { name :
-    "Debian Package Control File", r#type : "data", color : "#D70751", extensions :
-    [".dsc"], aliases : [], tm_scope : "source.deb-control", ace_mode : "text",
+    37531557u64, filenames : [], interpreters : [], }, DAX => { name : "DAX", r#type :
+    "programming", color : "#F7E17C", extensions : [".dax"], aliases :
+    ["data analysis expressions"], tm_scope : "source.dax", ace_mode : "text",
+    language_id : 968586875u64, filenames : [], interpreters : [], },
+    DIGITALCommandLanguage => { name : "DIGITAL Command Language", r#type :
+    "programming", color : "#000000", extensions : [".com"], aliases : ["dcl"], tm_scope
+    : "none", ace_mode : "text", language_id : 82u64, filenames : [], interpreters : [],
+    }, DM => { name : "DM", r#type : "programming", color : "#447265", extensions :
+    [".dm"], aliases : ["byond"], tm_scope : "source.dm", ace_mode : "c_cpp", language_id
+    : 83u64, filenames : [], interpreters : [], }, DNSZone => { name : "DNS Zone", r#type
+    : "data", color : "#000000", extensions : [".zone", ".arpa"], aliases : [], tm_scope
+    : "text.zone_file", ace_mode : "text", language_id : 84u64, filenames : [],
+    interpreters : [], }, DTrace => { name : "DTrace", r#type : "programming", color :
+    "#000000", extensions : [".d"], aliases : ["dtrace-script"], tm_scope : "source.c",
+    ace_mode : "c_cpp", language_id : 85u64, codemirror_mode : "clike",
+    codemirror_mime_type : "text/x-csrc", filenames : [], interpreters : ["dtrace"], },
+    Dafny => { name : "Dafny", r#type : "programming", color : "#FFEC25", extensions :
+    [".dfy"], aliases : [], tm_scope : "text.dfy.dafny", ace_mode : "text", language_id :
+    969323346u64, filenames : [], interpreters : ["dafny"], }, DarcsPatch => { name :
+    "Darcs Patch", r#type : "data", color : "#8eff23", extensions : [".darcspatch",
+    ".dpatch"], aliases : ["dpatch"], tm_scope : "none", ace_mode : "text", language_id :
+    86u64, filenames : [], interpreters : [], }, Dart => { name : "Dart", r#type :
+    "programming", color : "#00B4AB", extensions : [".dart"], aliases : [], tm_scope :
+    "source.dart", ace_mode : "dart", language_id : 87u64, codemirror_mode : "dart",
+    codemirror_mime_type : "application/dart", filenames : [], interpreters : ["dart"],
+    }, Daslang => { name : "Daslang", r#type : "programming", color : "#d3d3d3",
+    extensions : [".das"], aliases : [], tm_scope : "source.daslang", ace_mode : "text",
+    language_id : 648759486u64, filenames : [], interpreters : [], }, DataFlex => { name
+    : "DataFlex", r#type : "programming", color : "#ff5f1f", extensions : [".pkg"],
+    aliases : [], tm_scope : "source.dataflex", ace_mode : "text", language_id :
+    677000987u64, filenames : [], interpreters : [], }, DataWeave => { name :
+    "DataWeave", r#type : "programming", color : "#003a52", extensions : [".dwl"],
+    aliases : [], tm_scope : "source.data-weave", ace_mode : "text", language_id :
+    974514097u64, filenames : [], interpreters : [], }, DebianPackageControlFile => {
+    name : "Debian Package Control File", r#type : "data", color : "#D70751", extensions
+    : [".dsc"], aliases : [], tm_scope : "source.deb-control", ace_mode : "text",
     language_id : 527438264u64, filenames : [], interpreters : [], }, DenizenScript => {
     name : "DenizenScript", r#type : "programming", color : "#FBEE96", extensions :
     [".dsc"], aliases : [], tm_scope : "source.denizenscript", ace_mode : "yaml",
     language_id : 435000929u64, codemirror_mode : "yaml", codemirror_mime_type :
-    "text/x-yaml", filenames : [], interpreters : [], }, Dhall => { name : "Dhall",
+    "text/x-yaml", filenames : [], interpreters : [], }, DeviceModelingLanguage => { name
+    : "Device Modeling Language", r#type : "programming", color : "#0068B5", extensions :
+    [".dml"], aliases : ["DML"], tm_scope : "source.dml", ace_mode : "text", language_id
+    : 806438883u64, filenames : [], interpreters : [], }, Dhall => { name : "Dhall",
     r#type : "programming", color : "#dfafff", extensions : [".dhall"], aliases : [],
     tm_scope : "source.haskell", ace_mode : "haskell", language_id : 793969321u64,
     codemirror_mode : "haskell", codemirror_mime_type : "text/x-haskell", filenames : [],
@@ -554,16 +580,16 @@ define_languages! {
     ".env.production", ".env.sample", ".env.staging", ".env.template", ".env.test",
     ".env.testing"], interpreters : [], }, Dune => { name : "Dune", r#type :
     "programming", color : "#89421e", extensions : [], aliases : [], tm_scope :
-    "source.dune", ace_mode : "lisp", language_id : 754574151u64, filenames :
-    ["dune-project"], interpreters : [], }, Dylan => { name : "Dylan", r#type :
-    "programming", color : "#6c616e", extensions : [".dylan", ".dyl", ".intr", ".lid"],
-    aliases : [], tm_scope : "source.dylan", ace_mode : "text", language_id : 91u64,
-    codemirror_mode : "dylan", codemirror_mime_type : "text/x-dylan", filenames : [],
-    interpreters : [], }, E => { name : "E", r#type : "programming", color : "#ccce35",
-    extensions : [".e"], aliases : [], tm_scope : "none", ace_mode : "text", language_id
-    : 92u64, filenames : [], interpreters : ["rune"], }, EMail => { name : "E-mail",
-    r#type : "data", color : "#000000", extensions : [".eml", ".mbox"], aliases :
-    ["email", "eml", "mail", "mbox"], tm_scope : "text.eml.basic", ace_mode : "text",
+    "source.dune", ace_mode : "lisp", language_id : 754574151u64, filenames : ["dune",
+    "dune-project", "dune-workspace"], interpreters : [], }, Dylan => { name : "Dylan",
+    r#type : "programming", color : "#6c616e", extensions : [".dylan", ".dyl", ".intr",
+    ".lid"], aliases : [], tm_scope : "source.dylan", ace_mode : "text", language_id :
+    91u64, codemirror_mode : "dylan", codemirror_mime_type : "text/x-dylan", filenames :
+    [], interpreters : [], }, E => { name : "E", r#type : "programming", color :
+    "#ccce35", extensions : [".e"], aliases : [], tm_scope : "none", ace_mode : "text",
+    language_id : 92u64, filenames : [], interpreters : ["rune"], }, EMail => { name :
+    "E-mail", r#type : "data", color : "#000000", extensions : [".eml", ".mbox"], aliases
+    : ["email", "eml", "mail", "mbox"], tm_scope : "text.eml.basic", ace_mode : "text",
     language_id : 529653389u64, codemirror_mode : "mbox", codemirror_mime_type :
     "application/mbox", filenames : [], interpreters : [], }, EBNF => { name : "EBNF",
     r#type : "data", color : "#000000", extensions : [".ebnf"], aliases : [], tm_scope :
@@ -710,8 +736,8 @@ define_languages! {
     "fortran", language_id : 107u64, codemirror_mode : "fortran", codemirror_mime_type :
     "text/x-fortran", filenames : [], group : "Fortran", interpreters : [], },
     FortranFreeForm => { name : "Fortran Free Form", r#type : "programming", color :
-    "#4d41b1", extensions : [".f90", ".f03", ".f08", ".f95"], aliases : [], tm_scope :
-    "source.fortran.modern", ace_mode : "fortran", language_id : 761352333u64,
+    "#4d41b1", extensions : [".f90", ".f03", ".f08", ".f95"], aliases : ["f90"], tm_scope
+    : "source.fortran.modern", ace_mode : "fortran", language_id : 761352333u64,
     codemirror_mode : "fortran", codemirror_mime_type : "text/x-fortran", filenames : [],
     group : "Fortran", interpreters : [], }, FreeBASIC => { name : "FreeBASIC", r#type :
     "programming", color : "#141AC9", extensions : [".bi", ".bas"], aliases : ["fb"],
@@ -916,216 +942,221 @@ define_languages! {
     name : "HIP", r#type : "programming", color : "#4F3A4F", extensions : [".hip"],
     aliases : [], tm_scope : "source.c++", ace_mode : "c_cpp", language_id :
     674379998u64, codemirror_mode : "clike", codemirror_mime_type : "text/x-c++src",
-    filenames : [], interpreters : [], }, HLSL => { name : "HLSL", r#type :
-    "programming", color : "#aace60", extensions : [".hlsl", ".cginc", ".fx", ".fxh",
-    ".hlsli"], aliases : [], tm_scope : "source.hlsl", ace_mode : "text", language_id :
-    145u64, filenames : [], interpreters : [], }, HOCON => { name : "HOCON", r#type :
-    "data", color : "#9ff8ee", extensions : [".hocon"], aliases : [], tm_scope :
-    "source.hocon", ace_mode : "text", language_id : 679725279u64, filenames :
-    [".scalafix.conf", ".scalafmt.conf"], interpreters : [], }, HTML => { name : "HTML",
-    r#type : "markup", color : "#e34c26", extensions : [".html", ".hta", ".htm",
-    ".html.hl", ".inc", ".xht", ".xhtml"], aliases : ["xhtml"], tm_scope :
-    "text.html.basic", ace_mode : "html", language_id : 146u64, codemirror_mode :
-    "htmlmixed", codemirror_mime_type : "text/html", filenames : [], interpreters : [],
-    }, HTMLpECR => { name : "HTML+ECR", r#type : "markup", color : "#2e1052", extensions
-    : [".ecr"], aliases : ["ecr"], tm_scope : "text.html.ecr", ace_mode : "html_ruby",
-    language_id : 148u64, codemirror_mode : "htmlmixed", codemirror_mime_type :
-    "text/html", filenames : [], group : "HTML", interpreters : [], }, HTMLpEEX => { name
-    : "HTML+EEX", r#type : "markup", color : "#6e4a7e", extensions : [".html.eex",
-    ".heex", ".leex"], aliases : ["eex", "heex", "leex"], tm_scope : "text.html.elixir",
-    ace_mode : "html_elixir", language_id : 149u64, codemirror_mode : "htmlmixed",
+    filenames : [], interpreters : [], }, HLASM => { name : "HLASM", r#type :
+    "programming", color : "#2ba84a", extensions : [".asm"], aliases : [], tm_scope :
+    "source.hlasm", ace_mode : "text", language_id : 266785623u64, filenames : [],
+    interpreters : [], }, HLSL => { name : "HLSL", r#type : "programming", color :
+    "#aace60", extensions : [".hlsl", ".cginc", ".fx", ".fxh", ".hlsli"], aliases : [],
+    tm_scope : "source.hlsl", ace_mode : "text", language_id : 145u64, filenames : [],
+    interpreters : [], }, HOCON => { name : "HOCON", r#type : "data", color : "#9ff8ee",
+    extensions : [".hocon"], aliases : [], tm_scope : "source.hocon", ace_mode : "text",
+    language_id : 679725279u64, filenames : [".scalafix.conf", ".scalafmt.conf"],
+    interpreters : [], }, HTML => { name : "HTML", r#type : "markup", color : "#e34c26",
+    extensions : [".html", ".hta", ".htm", ".html.hl", ".inc", ".xht", ".xhtml"], aliases
+    : ["xhtml"], tm_scope : "text.html.basic", ace_mode : "html", language_id : 146u64,
+    codemirror_mode : "htmlmixed", codemirror_mime_type : "text/html", filenames : [],
+    interpreters : [], }, HTMLpECR => { name : "HTML+ECR", r#type : "markup", color :
+    "#2e1052", extensions : [".ecr"], aliases : ["ecr"], tm_scope : "text.html.ecr",
+    ace_mode : "html_ruby", language_id : 148u64, codemirror_mode : "htmlmixed",
     codemirror_mime_type : "text/html", filenames : [], group : "HTML", interpreters :
-    [], }, HTMLpERB => { name : "HTML+ERB", r#type : "markup", color : "#701516",
-    extensions : [".erb", ".erb.deface", ".rhtml"], aliases : ["erb", "rhtml",
-    "html+ruby"], tm_scope : "text.html.erb", ace_mode : "html_ruby", language_id :
-    150u64, codemirror_mode : "htmlembedded", codemirror_mime_type : "application/x-erb",
-    filenames : [], group : "HTML", interpreters : [], }, HTMLpPHP => { name :
-    "HTML+PHP", r#type : "markup", color : "#4f5d95", extensions : [".phtml"], aliases :
-    [], tm_scope : "text.html.php", ace_mode : "php", language_id : 151u64,
+    [], }, HTMLpEEX => { name : "HTML+EEX", r#type : "markup", color : "#6e4a7e",
+    extensions : [".html.eex", ".heex", ".leex"], aliases : ["eex", "heex", "leex"],
+    tm_scope : "text.html.elixir", ace_mode : "html_elixir", language_id : 149u64,
+    codemirror_mode : "htmlmixed", codemirror_mime_type : "text/html", filenames : [],
+    group : "HTML", interpreters : [], }, HTMLpERB => { name : "HTML+ERB", r#type :
+    "markup", color : "#701516", extensions : [".erb", ".erb.deface", ".rhtml"], aliases
+    : ["erb", "rhtml", "html+ruby"], tm_scope : "text.html.erb", ace_mode : "html_ruby",
+    language_id : 150u64, codemirror_mode : "htmlembedded", codemirror_mime_type :
+    "application/x-erb", filenames : [], group : "HTML", interpreters : [], }, HTMLpPHP
+    => { name : "HTML+PHP", r#type : "markup", color : "#4f5d95", extensions :
+    [".phtml"], aliases : [], tm_scope : "text.html.php", ace_mode : "php", language_id :
+    151u64, codemirror_mode : "php", codemirror_mime_type : "application/x-httpd-php",
+    filenames : [], group : "HTML", interpreters : [], }, HTMLpRazor => { name :
+    "HTML+Razor", r#type : "markup", color : "#512be4", extensions : [".cshtml",
+    ".razor"], aliases : ["razor"], tm_scope : "text.html.cshtml", ace_mode : "razor",
+    language_id : 479039817u64, codemirror_mode : "htmlmixed", codemirror_mime_type :
+    "text/html", filenames : [], group : "HTML", interpreters : [], }, HTTP => { name :
+    "HTTP", r#type : "data", color : "#005C9C", extensions : [".http"], aliases : [],
+    tm_scope : "source.httpspec", ace_mode : "text", language_id : 152u64,
+    codemirror_mode : "http", codemirror_mime_type : "message/http", filenames : [],
+    interpreters : [], }, HXML => { name : "HXML", r#type : "data", color : "#f68712",
+    extensions : [".hxml"], aliases : [], tm_scope : "source.hxml", ace_mode : "text",
+    language_id : 786683730u64, codemirror_mode : "haxe", codemirror_mime_type :
+    "text/x-hxml", filenames : [], interpreters : [], }, Hack => { name : "Hack", r#type
+    : "programming", color : "#878787", extensions : [".hack", ".hh", ".hhi", ".php"],
+    aliases : [], tm_scope : "source.hack", ace_mode : "php", language_id : 153u64,
     codemirror_mode : "php", codemirror_mime_type : "application/x-httpd-php", filenames
-    : [], group : "HTML", interpreters : [], }, HTMLpRazor => { name : "HTML+Razor",
-    r#type : "markup", color : "#512be4", extensions : [".cshtml", ".razor"], aliases :
-    ["razor"], tm_scope : "text.html.cshtml", ace_mode : "razor", language_id :
-    479039817u64, codemirror_mode : "htmlmixed", codemirror_mime_type : "text/html",
-    filenames : [], group : "HTML", interpreters : [], }, HTTP => { name : "HTTP", r#type
-    : "data", color : "#005C9C", extensions : [".http"], aliases : [], tm_scope :
-    "source.httpspec", ace_mode : "text", language_id : 152u64, codemirror_mode : "http",
-    codemirror_mime_type : "message/http", filenames : [], interpreters : [], }, HXML =>
-    { name : "HXML", r#type : "data", color : "#f68712", extensions : [".hxml"], aliases
-    : [], tm_scope : "source.hxml", ace_mode : "text", language_id : 786683730u64,
-    codemirror_mode : "haxe", codemirror_mime_type : "text/x-hxml", filenames : [],
-    interpreters : [], }, Hack => { name : "Hack", r#type : "programming", color :
-    "#878787", extensions : [".hack", ".hh", ".hhi", ".php"], aliases : [], tm_scope :
-    "source.hack", ace_mode : "php", language_id : 153u64, codemirror_mode : "php",
-    codemirror_mime_type : "application/x-httpd-php", filenames : [], interpreters : [],
-    }, Haml => { name : "Haml", r#type : "markup", color : "#ece2a9", extensions :
-    [".haml", ".haml.deface"], aliases : [], tm_scope : "text.haml", ace_mode : "haml",
-    language_id : 154u64, codemirror_mode : "haml", codemirror_mime_type : "text/x-haml",
-    filenames : [], interpreters : [], }, Handlebars => { name : "Handlebars", r#type :
-    "markup", color : "#f7931e", extensions : [".handlebars", ".hbs"], aliases : ["hbs",
-    "htmlbars"], tm_scope : "text.html.handlebars", ace_mode : "handlebars", language_id
-    : 155u64, filenames : [], interpreters : [], }, Harbour => { name : "Harbour", r#type
-    : "programming", color : "#0e60e3", extensions : [".hb"], aliases : [], tm_scope :
-    "source.harbour", ace_mode : "text", language_id : 156u64, filenames : [],
-    interpreters : [], }, Hare => { name : "Hare", r#type : "programming", color :
-    "#9d7424", extensions : [".ha"], aliases : [], tm_scope : "none", ace_mode : "text",
-    language_id : 463518941u64, filenames : [], interpreters : [], }, Haskell => { name :
-    "Haskell", r#type : "programming", color : "#5e5086", extensions : [".hs",
-    ".hs-boot", ".hsc"], aliases : [], tm_scope : "source.haskell", ace_mode : "haskell",
-    language_id : 157u64, codemirror_mode : "haskell", codemirror_mime_type :
-    "text/x-haskell", filenames : [], interpreters : ["runghc", "runhaskell", "runhugs"],
-    }, Haxe => { name : "Haxe", r#type : "programming", color : "#df7900", extensions :
-    [".hx", ".hxsl"], aliases : [], tm_scope : "source.hx", ace_mode : "haxe",
-    language_id : 158u64, codemirror_mode : "haxe", codemirror_mime_type : "text/x-haxe",
-    filenames : [], interpreters : [], }, HiveQL => { name : "HiveQL", r#type :
-    "programming", color : "#dce200", extensions : [".q", ".hql"], aliases : [], tm_scope
-    : "source.hql", ace_mode : "sql", language_id : 931814087u64, filenames : [],
-    interpreters : [], }, HolyC => { name : "HolyC", r#type : "programming", color :
-    "#ffefaf", extensions : [".hc"], aliases : [], tm_scope : "source.hc", ace_mode :
-    "c_cpp", language_id : 928121743u64, codemirror_mode : "clike", codemirror_mime_type
-    : "text/x-csrc", filenames : [], interpreters : [], }, HostsFile => { name :
-    "Hosts File", r#type : "data", color : "#308888", extensions : [], aliases :
-    ["hosts"], tm_scope : "source.hosts", ace_mode : "text", language_id : 231021894u64,
-    filenames : ["HOSTS", "hosts", "hosts.txt"], interpreters : [], }, Hurl => { name :
-    "Hurl", r#type : "programming", color : "#FF0288", extensions : [".hurl"], aliases :
-    [], tm_scope : "source.hurl", ace_mode : "text", language_id : 959040217u64,
-    filenames : [], interpreters : [], }, Hy => { name : "Hy", r#type : "programming",
-    color : "#7790B2", extensions : [".hy"], aliases : ["hylang"], tm_scope :
-    "source.hy", ace_mode : "text", language_id : 159u64, filenames : [], interpreters :
-    ["hy"], }, HyPhy => { name : "HyPhy", r#type : "programming", color : "#000000",
-    extensions : [".bf"], aliases : [], tm_scope : "none", ace_mode : "text", language_id
-    : 160u64, filenames : [], interpreters : [], }, IDL => { name : "IDL", r#type :
-    "programming", color : "#a3522f", extensions : [".pro", ".dlm"], aliases : [],
-    tm_scope : "source.idl", ace_mode : "text", language_id : 161u64, codemirror_mode :
-    "idl", codemirror_mime_type : "text/x-idl", filenames : [], interpreters : [], }, IFC
-    => { name : "IFC", r#type : "data", color : "#000000", extensions : [".ifc"], aliases
-    : [], tm_scope : "source.ifc", ace_mode : "text", language_id : 423304113u64,
-    filenames : [], group : "STEP", interpreters : [], }, IGORPro => { name : "IGOR Pro",
-    r#type : "programming", color : "#0000cc", extensions : [".ipf"], aliases : ["igor",
-    "igorpro"], tm_scope : "source.igor", ace_mode : "text", language_id : 162u64,
-    filenames : [], interpreters : [], }, ILAssembly => { name : "IL Assembly", r#type :
-    "programming", color : "#512BD4", extensions : [".il"], aliases : ["ilasm", "msil"],
-    tm_scope : "source.il", ace_mode : "text", language_id : 592065806u64, filenames :
-    [], interpreters : [], }, INI => { name : "INI", r#type : "data", color : "#d1dbe0",
-    extensions : [".ini", ".cfg", ".cnf", ".container", ".dof", ".frm", ".lektorproject",
-    ".mount", ".network", ".prefs", ".pro", ".properties", ".service", ".socket",
-    ".target", ".timer", ".url"], aliases : ["conf", "dosini"], tm_scope : "source.ini",
-    ace_mode : "ini", language_id : 163u64, codemirror_mode : "properties",
-    codemirror_mime_type : "text/x-properties", filenames : [".buckconfig",
-    ".codespellrc", ".coveragerc", ".flake8", ".gitreview", ".pylintrc", "HOSTS",
-    "buildozer.spec", "hosts", "pylintrc", "vlcrc"], interpreters : [], }, IRCLog => {
-    name : "IRC log", r#type : "data", color : "#000000", extensions : [".irclog",
-    ".weechatlog"], aliases : ["irc", "irc logs"], tm_scope : "none", ace_mode : "text",
-    language_id : 164u64, codemirror_mode : "mirc", codemirror_mime_type : "text/mirc",
-    filenames : [], interpreters : [], }, ISPC => { name : "ISPC", r#type :
-    "programming", color : "#2D68B1", extensions : [".ispc"], aliases : [], tm_scope :
-    "source.ispc", ace_mode : "c_cpp", language_id : 327071u64, codemirror_mode :
-    "clike", codemirror_mime_type : "text/x-csrc", filenames : [], interpreters : [], },
-    Idris => { name : "Idris", r#type : "programming", color : "#b30000", extensions :
-    [".idr", ".lidr"], aliases : [], tm_scope : "source.idris", ace_mode : "text",
-    language_id : 165u64, filenames : [], interpreters : [], }, IgnoreList => { name :
-    "Ignore List", r#type : "data", color : "#000000", extensions : [".gitignore"],
-    aliases : ["ignore", "gitignore", "git-ignore"], tm_scope : "source.gitignore",
-    ace_mode : "gitignore", language_id : 74444240u64, codemirror_mode : "shell",
-    codemirror_mime_type : "text/x-sh", filenames : [".agignore", ".aiexclude",
-    ".aiignore", ".atomignore", ".babelignore", ".bzrignore", ".ckignore",
-    ".clang-format-ignore", ".coffeelintignore", ".cursorignore", ".cvsignore",
-    ".dockerignore", ".easignore", ".eleventyignore", ".elpaignore", ".eslint-ignore",
-    ".eslintignore", ".gitignore", ".ignore", ".markdownlintignore", ".nodemonignore",
-    ".npmignore", ".nxignore", ".prettierignore", ".rgignore", ".stow-local-ignore",
-    ".stylelintignore", ".vercelignore", ".vscodeignore", "gitignore-global",
-    "gitignore_global"], interpreters : [], }, ImHexPatternLanguage => { name :
-    "ImHex Pattern Language", r#type : "programming", color : "#3a6be0", extensions :
-    [".hexpat"], aliases : ["ImHex", "ImHexPatternLanguage", "imhexpl"], tm_scope :
-    "source.pl", ace_mode : "c_cpp", language_id : 805861688u64, codemirror_mode :
-    "clike", codemirror_mime_type : "text/x-csrc", filenames : [], interpreters : [], },
-    ImageJMacro => { name : "ImageJ Macro", r#type : "programming", color : "#99AAFF",
-    extensions : [".ijm"], aliases : ["ijm"], tm_scope : "none", ace_mode : "text",
-    language_id : 575143428u64, filenames : [], interpreters : [], }, Imba => { name :
-    "Imba", r#type : "programming", color : "#16cec6", extensions : [".imba"], aliases :
-    [], tm_scope : "source.imba", ace_mode : "text", language_id : 1057618448u64,
-    filenames : [], interpreters : [], }, Inform7 => { name : "Inform 7", r#type :
-    "programming", color : "#000000", extensions : [".ni", ".i7x"], aliases : ["i7",
-    "inform7"], tm_scope : "source.inform7", ace_mode : "text", language_id : 166u64,
-    wrap : true, filenames : [], interpreters : [], }, Ink => { name : "Ink", r#type :
-    "programming", color : "#000000", extensions : [".ink"], aliases : [], tm_scope :
-    "source.ink", ace_mode : "text", language_id : 838252715u64, wrap : true, filenames :
-    [], interpreters : [], }, InnoSetup => { name : "Inno Setup", r#type : "programming",
-    color : "#264b99", extensions : [".iss", ".isl"], aliases : [], tm_scope :
-    "source.inno", ace_mode : "text", language_id : 167u64, filenames : [], interpreters
-    : [], }, Io => { name : "Io", r#type : "programming", color : "#a9188d", extensions :
-    [".io"], aliases : [], tm_scope : "source.io", ace_mode : "io", language_id : 168u64,
-    filenames : [], interpreters : ["io"], }, Ioke => { name : "Ioke", r#type :
-    "programming", color : "#078193", extensions : [".ik"], aliases : [], tm_scope :
-    "source.ioke", ace_mode : "text", language_id : 169u64, filenames : [], interpreters
-    : ["ioke"], }, Isabelle => { name : "Isabelle", r#type : "programming", color :
-    "#FEFE00", extensions : [".thy"], aliases : [], tm_scope : "source.isabelle.theory",
-    ace_mode : "text", language_id : 170u64, filenames : [], interpreters : [], },
-    IsabelleROOT => { name : "Isabelle ROOT", r#type : "programming", color : "#FEFE00",
-    extensions : [], aliases : [], tm_scope : "source.isabelle.root", ace_mode : "text",
-    language_id : 171u64, filenames : ["ROOT"], group : "Isabelle", interpreters : [], },
-    J => { name : "J", r#type : "programming", color : "#9EEDFF", extensions : [".ijs"],
-    aliases : [], tm_scope : "source.j", ace_mode : "text", language_id : 172u64,
-    filenames : [], interpreters : ["jconsole"], }, JARManifest => { name :
-    "JAR Manifest", r#type : "data", color : "#b07219", extensions : [], aliases : [],
-    tm_scope : "source.yaml", ace_mode : "text", language_id : 447261135u64, filenames :
-    ["MANIFEST.MF"], interpreters : [], }, JASS => { name : "JASS", r#type :
-    "programming", color : "#FF0303", extensions : [".j"], aliases : ["jass2"], tm_scope
-    : "source.jass", ace_mode : "text", language_id : 504860504u64, filenames : [],
-    interpreters : [], }, JCL => { name : "JCL", r#type : "programming", color :
-    "#d90e09", extensions : [".jcl"], aliases : [], tm_scope : "source.jcl", ace_mode :
-    "text", language_id : 316620079u64, filenames : [], interpreters : [], }, JFlex => {
-    name : "JFlex", r#type : "programming", color : "#DBCA00", extensions : [".flex",
-    ".jflex"], aliases : [], tm_scope : "source.jflex", ace_mode : "text", language_id :
-    173u64, filenames : [], group : "Lex", interpreters : [], }, JSON => { name : "JSON",
-    r#type : "data", color : "#292929", extensions : [".json", ".4DForm", ".4DProject",
-    ".avsc", ".geojson", ".gltf", ".har", ".ice", ".JSON-tmLanguage", ".json.example",
-    ".jsonl", ".mcmeta", ".sarif", ".slnlaunch", ".tact", ".tfstate", ".tfstate.backup",
-    ".topojson", ".webapp", ".webmanifest", ".yy", ".yyp"], aliases : ["geojson",
-    "jsonl", "sarif", "topojson"], tm_scope : "source.json", ace_mode : "json",
-    language_id : 174u64, codemirror_mode : "javascript", codemirror_mime_type :
-    "application/json", filenames : [".all-contributorsrc", ".arcconfig",
-    ".auto-changelog", ".autorc", ".c8rc", ".htmlhintrc", ".imgbotconfig", ".nycrc",
-    ".releaserc", ".secrets.baseline", ".tern-config", ".tern-project",
-    ".watchmanconfig", "MODULE.bazel.lock", "Package.resolved", "Pipfile.lock",
-    "bun.lock", "composer.lock", "deno.lock", "flake.lock", "mcmod.info"], interpreters :
-    [], }, JSONWithComments => { name : "JSON with Comments", r#type : "data", color :
-    "#292929", extensions : [".jsonc", ".code-snippets", ".code-workspace", ".hujson",
-    ".sublime-build", ".sublime-color-scheme", ".sublime-commands",
-    ".sublime-completions", ".sublime-keymap", ".sublime-macro", ".sublime-menu",
-    ".sublime-mousemap", ".sublime-project", ".sublime-settings", ".sublime-theme",
-    ".sublime-workspace", ".sublime_metrics", ".sublime_session", ".tsconfig.json"],
-    aliases : ["jsonc"], tm_scope : "source.json.comments", ace_mode : "javascript",
-    language_id : 423u64, codemirror_mode : "javascript", codemirror_mime_type :
-    "text/javascript", filenames : [".babelrc", ".devcontainer.json", ".eslintrc",
-    ".eslintrc.json", ".jscsrc", ".jshintrc", ".jslintrc", ".oxlintrc.json", ".swcrc",
-    "api-extractor.json", "devcontainer.json", "jsconfig.json",
-    "language-configuration.json", "tsconfig.json", "tslint.json"], group : "JSON",
-    interpreters : [], }, JSON5 => { name : "JSON5", r#type : "data", color : "#267CB9",
-    extensions : [".json5"], aliases : [], tm_scope : "source.js", ace_mode : "json5",
-    language_id : 175u64, codemirror_mode : "javascript", codemirror_mime_type :
-    "application/json", filenames : [], interpreters : [], }, JSONLD => { name :
-    "JSONLD", r#type : "data", color : "#0c479c", extensions : [".jsonld"], aliases : [],
-    tm_scope : "source.js", ace_mode : "javascript", language_id : 176u64,
-    codemirror_mode : "javascript", codemirror_mime_type : "application/ld+json",
-    filenames : [], interpreters : [], }, JSONiq => { name : "JSONiq", r#type :
-    "programming", color : "#40d47e", extensions : [".jq"], aliases : [], tm_scope :
-    "source.jsoniq", ace_mode : "jsoniq", language_id : 177u64, codemirror_mode :
+    : [], interpreters : [], }, Haml => { name : "Haml", r#type : "markup", color :
+    "#ece2a9", extensions : [".haml", ".haml.deface"], aliases : [], tm_scope :
+    "text.haml", ace_mode : "haml", language_id : 154u64, codemirror_mode : "haml",
+    codemirror_mime_type : "text/x-haml", filenames : [], interpreters : [], },
+    Handlebars => { name : "Handlebars", r#type : "markup", color : "#f7931e", extensions
+    : [".handlebars", ".hbs"], aliases : ["hbs", "htmlbars"], tm_scope :
+    "text.html.handlebars", ace_mode : "handlebars", language_id : 155u64, filenames :
+    [], interpreters : [], }, Harbour => { name : "Harbour", r#type : "programming",
+    color : "#0e60e3", extensions : [".hb"], aliases : [], tm_scope : "source.harbour",
+    ace_mode : "text", language_id : 156u64, filenames : [], interpreters : [], }, Hare
+    => { name : "Hare", r#type : "programming", color : "#9d7424", extensions : [".ha"],
+    aliases : [], tm_scope : "none", ace_mode : "text", language_id : 463518941u64,
+    filenames : [], interpreters : [], }, Haskell => { name : "Haskell", r#type :
+    "programming", color : "#5e5086", extensions : [".hs", ".hs-boot", ".hsc"], aliases :
+    [], tm_scope : "source.haskell", ace_mode : "haskell", language_id : 157u64,
+    codemirror_mode : "haskell", codemirror_mime_type : "text/x-haskell", filenames : [],
+    interpreters : ["runghc", "runhaskell", "runhugs"], }, Haxe => { name : "Haxe",
+    r#type : "programming", color : "#df7900", extensions : [".hx", ".hxsl"], aliases :
+    [], tm_scope : "source.hx", ace_mode : "haxe", language_id : 158u64, codemirror_mode
+    : "haxe", codemirror_mime_type : "text/x-haxe", filenames : [], interpreters : [], },
+    HiveQL => { name : "HiveQL", r#type : "programming", color : "#dce200", extensions :
+    [".q", ".hql"], aliases : [], tm_scope : "source.hql", ace_mode : "sql", language_id
+    : 931814087u64, filenames : [], interpreters : [], }, HolyC => { name : "HolyC",
+    r#type : "programming", color : "#ffefaf", extensions : [".hc"], aliases : [],
+    tm_scope : "source.hc", ace_mode : "c_cpp", language_id : 928121743u64,
+    codemirror_mode : "clike", codemirror_mime_type : "text/x-csrc", filenames : [],
+    interpreters : [], }, HostsFile => { name : "Hosts File", r#type : "data", color :
+    "#308888", extensions : [], aliases : ["hosts"], tm_scope : "source.hosts", ace_mode
+    : "text", language_id : 231021894u64, filenames : ["HOSTS", "hosts", "hosts.txt"],
+    interpreters : [], }, Hurl => { name : "Hurl", r#type : "programming", color :
+    "#FF0288", extensions : [".hurl"], aliases : [], tm_scope : "source.hurl", ace_mode :
+    "text", language_id : 959040217u64, filenames : [], interpreters : [], }, Hy => {
+    name : "Hy", r#type : "programming", color : "#7790B2", extensions : [".hy"], aliases
+    : ["hylang"], tm_scope : "source.hy", ace_mode : "text", language_id : 159u64,
+    filenames : [], interpreters : ["hy"], }, HyPhy => { name : "HyPhy", r#type :
+    "programming", color : "#000000", extensions : [".bf"], aliases : [], tm_scope :
+    "none", ace_mode : "text", language_id : 160u64, filenames : [], interpreters : [],
+    }, IDL => { name : "IDL", r#type : "programming", color : "#a3522f", extensions :
+    [".pro", ".dlm"], aliases : [], tm_scope : "source.idl", ace_mode : "text",
+    language_id : 161u64, codemirror_mode : "idl", codemirror_mime_type : "text/x-idl",
+    filenames : [], interpreters : [], }, IFC => { name : "IFC", r#type : "data", color :
+    "#000000", extensions : [".ifc"], aliases : [], tm_scope : "source.ifc", ace_mode :
+    "text", language_id : 423304113u64, filenames : [], group : "STEP", interpreters :
+    [], }, IGORPro => { name : "IGOR Pro", r#type : "programming", color : "#0000cc",
+    extensions : [".ipf"], aliases : ["igor", "igorpro"], tm_scope : "source.igor",
+    ace_mode : "text", language_id : 162u64, filenames : [], interpreters : [], },
+    ILAssembly => { name : "IL Assembly", r#type : "programming", color : "#512BD4",
+    extensions : [".il"], aliases : ["ilasm", "msil"], tm_scope : "source.il", ace_mode :
+    "text", language_id : 592065806u64, filenames : [], interpreters : [], }, INI => {
+    name : "INI", r#type : "data", color : "#d1dbe0", extensions : [".ini", ".cfg",
+    ".cnf", ".container", ".dof", ".frm", ".lektorproject", ".mount", ".network",
+    ".prefs", ".pro", ".properties", ".service", ".socket", ".target", ".timer", ".url"],
+    aliases : ["conf", "dosini"], tm_scope : "source.ini", ace_mode : "ini", language_id
+    : 163u64, codemirror_mode : "properties", codemirror_mime_type : "text/x-properties",
+    filenames : [".buckconfig", ".codespellrc", ".coveragerc", ".flake8", ".gitreview",
+    ".perlcriticrc", ".pylintrc", "HOSTS", "buildozer.spec", "hosts", "pylintrc",
+    "vlcrc"], interpreters : [], }, IRCLog => { name : "IRC log", r#type : "data", color
+    : "#000000", extensions : [".irclog", ".weechatlog"], aliases : ["irc", "irc logs"],
+    tm_scope : "none", ace_mode : "text", language_id : 164u64, codemirror_mode : "mirc",
+    codemirror_mime_type : "text/mirc", filenames : [], interpreters : [], }, ISPC => {
+    name : "ISPC", r#type : "programming", color : "#2D68B1", extensions : [".ispc"],
+    aliases : [], tm_scope : "source.ispc", ace_mode : "c_cpp", language_id : 327071u64,
+    codemirror_mode : "clike", codemirror_mime_type : "text/x-csrc", filenames : [],
+    interpreters : [], }, Idris => { name : "Idris", r#type : "programming", color :
+    "#b30000", extensions : [".idr", ".lidr"], aliases : [], tm_scope : "source.idris",
+    ace_mode : "text", language_id : 165u64, filenames : [], interpreters : [], },
+    IgnoreList => { name : "Ignore List", r#type : "data", color : "#000000", extensions
+    : [".gitignore"], aliases : ["ignore", "gitignore", "git-ignore"], tm_scope :
+    "source.gitignore", ace_mode : "gitignore", language_id : 74444240u64,
+    codemirror_mode : "shell", codemirror_mime_type : "text/x-sh", filenames :
+    [".agignore", ".aiexclude", ".aiignore", ".atomignore", ".babelignore", ".bzrignore",
+    ".ckignore", ".clang-format-ignore", ".coffeelintignore", ".cursorignore",
+    ".cvsignore", ".dockerignore", ".easignore", ".eleventyignore", ".elpaignore",
+    ".eslint-ignore", ".eslintignore", ".gitignore", ".ignore", ".markdownlintignore",
+    ".nodemonignore", ".npmignore", ".nxignore", ".prettierignore", ".rgignore",
+    ".stow-local-ignore", ".stylelintignore", ".vercelignore", ".vscodeignore",
+    "gitignore-global", "gitignore_global"], interpreters : [], }, ImHexPatternLanguage
+    => { name : "ImHex Pattern Language", r#type : "programming", color : "#3a6be0",
+    extensions : [".hexpat"], aliases : ["ImHex", "ImHexPatternLanguage", "imhexpl"],
+    tm_scope : "source.pl", ace_mode : "c_cpp", language_id : 805861688u64,
+    codemirror_mode : "clike", codemirror_mime_type : "text/x-csrc", filenames : [],
+    interpreters : [], }, ImageJMacro => { name : "ImageJ Macro", r#type : "programming",
+    color : "#99AAFF", extensions : [".ijm"], aliases : ["ijm"], tm_scope : "none",
+    ace_mode : "text", language_id : 575143428u64, filenames : [], interpreters : [], },
+    Imba => { name : "Imba", r#type : "programming", color : "#16cec6", extensions :
+    [".imba"], aliases : [], tm_scope : "source.imba", ace_mode : "text", language_id :
+    1057618448u64, filenames : [], interpreters : [], }, IndentProfile => { name :
+    "Indent Profile", r#type : "data", color : "#54463a", extensions : [], aliases :
+    ["indent"], tm_scope : "source.indent-profile", ace_mode : "text", language_id :
+    1064163815u64, filenames : [".indent.pro"], interpreters : [], }, Inform7 => { name :
+    "Inform 7", r#type : "programming", color : "#000000", extensions : [".ni", ".i7x"],
+    aliases : ["i7", "inform7"], tm_scope : "source.inform7", ace_mode : "text",
+    language_id : 166u64, wrap : true, filenames : [], interpreters : [], }, Ink => {
+    name : "Ink", r#type : "programming", color : "#000000", extensions : [".ink"],
+    aliases : [], tm_scope : "source.ink", ace_mode : "text", language_id : 838252715u64,
+    wrap : true, filenames : [], interpreters : [], }, InnoSetup => { name :
+    "Inno Setup", r#type : "programming", color : "#264b99", extensions : [".iss",
+    ".isl"], aliases : [], tm_scope : "source.inno", ace_mode : "text", language_id :
+    167u64, filenames : [], interpreters : [], }, Io => { name : "Io", r#type :
+    "programming", color : "#a9188d", extensions : [".io"], aliases : [], tm_scope :
+    "source.io", ace_mode : "io", language_id : 168u64, filenames : [], interpreters :
+    ["io"], }, Ioke => { name : "Ioke", r#type : "programming", color : "#078193",
+    extensions : [".ik"], aliases : [], tm_scope : "source.ioke", ace_mode : "text",
+    language_id : 169u64, filenames : [], interpreters : ["ioke"], }, Isabelle => { name
+    : "Isabelle", r#type : "programming", color : "#FEFE00", extensions : [".thy"],
+    aliases : [], tm_scope : "source.isabelle.theory", ace_mode : "text", language_id :
+    170u64, filenames : [], interpreters : [], }, IsabelleROOT => { name :
+    "Isabelle ROOT", r#type : "programming", color : "#FEFE00", extensions : [], aliases
+    : [], tm_scope : "source.isabelle.root", ace_mode : "text", language_id : 171u64,
+    filenames : ["ROOT"], group : "Isabelle", interpreters : [], }, J => { name : "J",
+    r#type : "programming", color : "#9EEDFF", extensions : [".ijs"], aliases : [],
+    tm_scope : "source.j", ace_mode : "text", language_id : 172u64, filenames : [],
+    interpreters : ["jconsole"], }, JARManifest => { name : "JAR Manifest", r#type :
+    "data", color : "#b07219", extensions : [], aliases : [], tm_scope : "source.yaml",
+    ace_mode : "text", language_id : 447261135u64, filenames : ["MANIFEST.MF"],
+    interpreters : [], }, JASS => { name : "JASS", r#type : "programming", color :
+    "#FF0303", extensions : [".j"], aliases : ["jass2"], tm_scope : "source.jass",
+    ace_mode : "text", language_id : 504860504u64, filenames : [], interpreters : [], },
+    JCL => { name : "JCL", r#type : "programming", color : "#d90e09", extensions :
+    [".jcl"], aliases : [], tm_scope : "source.jcl", ace_mode : "text", language_id :
+    316620079u64, filenames : [], interpreters : [], }, JFlex => { name : "JFlex", r#type
+    : "programming", color : "#DBCA00", extensions : [".flex", ".jflex"], aliases : [],
+    tm_scope : "source.jflex", ace_mode : "text", language_id : 173u64, filenames : [],
+    group : "Lex", interpreters : [], }, JSON => { name : "JSON", r#type : "data", color
+    : "#292929", extensions : [".json", ".4DForm", ".4DProject", ".avsc", ".geojson",
+    ".gltf", ".har", ".ice", ".JSON-tmLanguage", ".json.example", ".jsonl", ".mcmeta",
+    ".sarif", ".slnlaunch", ".tact", ".tfstate", ".tfstate.backup", ".topojson",
+    ".webapp", ".webmanifest", ".yy", ".yyp"], aliases : ["geojson", "jsonl", "sarif",
+    "topojson"], tm_scope : "source.json", ace_mode : "json", language_id : 174u64,
+    codemirror_mode : "javascript", codemirror_mime_type : "application/json", filenames
+    : [".all-contributorsrc", ".arcconfig", ".auto-changelog", ".autorc", ".c8rc",
+    ".htmlhintrc", ".imgbotconfig", ".nycrc", ".releaserc", ".secrets.baseline",
+    ".tern-config", ".tern-project", ".watchmanconfig", "MODULE.bazel.lock",
+    "Package.resolved", "Pipfile.lock", "bun.lock", "composer.lock", "deno.lock",
+    "flake.lock", "mcmod.info"], interpreters : [], }, JSONWithComments => { name :
+    "JSON with Comments", r#type : "data", color : "#292929", extensions : [".jsonc",
+    ".code-snippets", ".code-workspace", ".hujson", ".sublime-build",
+    ".sublime-color-scheme", ".sublime-commands", ".sublime-completions",
+    ".sublime-keymap", ".sublime-macro", ".sublime-menu", ".sublime-mousemap",
+    ".sublime-project", ".sublime-settings", ".sublime-theme", ".sublime-workspace",
+    ".sublime_metrics", ".sublime_session", ".tsconfig.json"], aliases : ["jsonc"],
+    tm_scope : "source.json.comments", ace_mode : "javascript", language_id : 423u64,
+    codemirror_mode : "javascript", codemirror_mime_type : "text/javascript", filenames :
+    [".babelrc", ".devcontainer.json", ".eslintrc", ".eslintrc.json", ".jscsrc",
+    ".jshintrc", ".jslintrc", ".oxlintrc.json", ".swcrc", "api-extractor.json",
+    "devcontainer.json", "jsconfig.json", "language-configuration.json", "tsconfig.json",
+    "tslint.json"], group : "JSON", interpreters : [], }, JSON5 => { name : "JSON5",
+    r#type : "data", color : "#267CB9", extensions : [".json5"], aliases : [], tm_scope :
+    "source.js", ace_mode : "json5", language_id : 175u64, codemirror_mode :
     "javascript", codemirror_mime_type : "application/json", filenames : [], interpreters
-    : [], }, Jac => { name : "Jac", r#type : "programming", color : "#FC792D", extensions
-    : [".jac"], aliases : [], tm_scope : "source.jac", ace_mode : "text", language_id :
-    235277043u64, filenames : [], interpreters : [], }, Jai => { name : "Jai", r#type :
-    "programming", color : "#ab8b4b", extensions : [".jai"], aliases : [], tm_scope :
-    "source.jai", ace_mode : "text", language_id : 70127133u64, filenames : [],
-    interpreters : [], }, Janet => { name : "Janet", r#type : "programming", color :
-    "#0886a5", extensions : [".janet"], aliases : [], tm_scope : "source.janet", ace_mode
-    : "scheme", language_id : 1028705371u64, codemirror_mode : "scheme",
-    codemirror_mime_type : "text/x-scheme", filenames : [], interpreters : ["janet"], },
-    Jasmin => { name : "Jasmin", r#type : "programming", color : "#d03600", extensions :
-    [".j"], aliases : [], tm_scope : "source.jasmin", ace_mode : "java", language_id :
-    180u64, filenames : [], interpreters : [], }, Java => { name : "Java", r#type :
-    "programming", color : "#b07219", extensions : [".java", ".jav", ".jsh"], aliases :
-    [], tm_scope : "source.java", ace_mode : "java", language_id : 181u64,
+    : [], }, JSONLD => { name : "JSONLD", r#type : "data", color : "#0c479c", extensions
+    : [".jsonld"], aliases : [], tm_scope : "source.js", ace_mode : "javascript",
+    language_id : 176u64, codemirror_mode : "javascript", codemirror_mime_type :
+    "application/ld+json", filenames : [], interpreters : [], }, JSONiq => { name :
+    "JSONiq", r#type : "programming", color : "#40d47e", extensions : [".jq"], aliases :
+    [], tm_scope : "source.jsoniq", ace_mode : "jsoniq", language_id : 177u64,
+    codemirror_mode : "javascript", codemirror_mime_type : "application/json", filenames
+    : [], interpreters : [], }, Jac => { name : "Jac", r#type : "programming", color :
+    "#FC792D", extensions : [".jac"], aliases : [], tm_scope : "source.jac", ace_mode :
+    "text", language_id : 235277043u64, filenames : [], interpreters : [], }, Jai => {
+    name : "Jai", r#type : "programming", color : "#ab8b4b", extensions : [".jai"],
+    aliases : [], tm_scope : "source.jai", ace_mode : "text", language_id : 70127133u64,
+    filenames : [], interpreters : [], }, Janet => { name : "Janet", r#type :
+    "programming", color : "#0886a5", extensions : [".janet"], aliases : [], tm_scope :
+    "source.janet", ace_mode : "scheme", language_id : 1028705371u64, codemirror_mode :
+    "scheme", codemirror_mime_type : "text/x-scheme", filenames : [], interpreters :
+    ["janet"], }, Jasmin => { name : "Jasmin", r#type : "programming", color : "#d03600",
+    extensions : [".j"], aliases : [], tm_scope : "source.jasmin", ace_mode : "java",
+    language_id : 180u64, filenames : [], interpreters : [], }, Java => { name : "Java",
+    r#type : "programming", color : "#b07219", extensions : [".java", ".jav", ".jsh"],
+    aliases : [], tm_scope : "source.java", ace_mode : "java", language_id : 181u64,
     codemirror_mode : "clike", codemirror_mime_type : "text/x-java", filenames : [],
     interpreters : [], }, JavaProperties => { name : "Java Properties", r#type : "data",
     color : "#2A6277", extensions : [".properties"], aliases : [], tm_scope :
@@ -1360,64 +1391,69 @@ define_languages! {
     "Luau", r#type : "programming", color : "#00A2FF", extensions : [".luau"], aliases :
     [], tm_scope : "source.luau", ace_mode : "lua", language_id : 365050359u64,
     codemirror_mode : "lua", codemirror_mime_type : "text/x-lua", filenames : [],
-    interpreters : ["luau"], }, M => { name : "M", r#type : "programming", color :
-    "#000000", extensions : [".mumps", ".m"], aliases : ["mumps"], tm_scope : "none",
-    ace_mode : "text", language_id : 214u64, codemirror_mode : "mumps",
-    codemirror_mime_type : "text/x-mumps", filenames : [], interpreters : [], }, M3U => {
-    name : "M3U", r#type : "data", color : "#179C7D", extensions : [".m3u", ".m3u8"],
-    aliases : ["hls playlist", "m3u playlist"], tm_scope : "source.m3u", ace_mode :
-    "text", language_id : 89638692u64, filenames : [], interpreters : [], }, M4 => { name
-    : "M4", r#type : "programming", color : "#000000", extensions : [".m4", ".mc"],
-    aliases : [], tm_scope : "source.m4", ace_mode : "text", language_id : 215u64,
-    filenames : [], interpreters : [], }, M4Sugar => { name : "M4Sugar", r#type :
-    "programming", color : "#000000", extensions : [".m4"], aliases : ["autoconf"],
-    tm_scope : "source.m4", ace_mode : "text", language_id : 216u64, filenames :
-    ["configure.ac"], group : "M4", interpreters : [], }, MATLAB => { name : "MATLAB",
-    r#type : "programming", color : "#e16737", extensions : [".matlab", ".m"], aliases :
-    ["octave"], tm_scope : "source.matlab", ace_mode : "matlab", language_id : 225u64,
-    codemirror_mode : "octave", codemirror_mime_type : "text/x-octave", filenames : [],
-    interpreters : [], }, MAXScript => { name : "MAXScript", r#type : "programming",
-    color : "#00a6a6", extensions : [".ms", ".mcr"], aliases : [], tm_scope :
-    "source.maxscript", ace_mode : "text", language_id : 217u64, filenames : [],
-    interpreters : [], }, MDX => { name : "MDX", r#type : "markup", color : "#fcb32c",
-    extensions : [".mdx"], aliases : [], tm_scope : "source.mdx", ace_mode : "markdown",
-    language_id : 512838272u64, codemirror_mode : "gfm", codemirror_mime_type :
-    "text/x-gfm", wrap : true, filenames : [], interpreters : [], }, METAFONT => { name :
-    "METAFONT", r#type : "programming", color : "#8a4a2b", extensions : [".mf"], aliases
-    : [], tm_scope : "source.metafont", ace_mode : "text", language_id : 1058854440u64,
-    filenames : [], interpreters : [], }, MLIR => { name : "MLIR", r#type :
-    "programming", color : "#5EC8DB", extensions : [".mlir"], aliases : [], tm_scope :
-    "source.mlir", ace_mode : "text", language_id : 448253929u64, filenames : [],
-    interpreters : [], }, MQL4 => { name : "MQL4", r#type : "programming", color :
-    "#62A8D6", extensions : [".mq4", ".mqh"], aliases : [], tm_scope : "source.mql5",
-    ace_mode : "c_cpp", language_id : 426u64, filenames : [], interpreters : [], }, MQL5
-    => { name : "MQL5", r#type : "programming", color : "#4A76B8", extensions : [".mq5",
-    ".mqh"], aliases : [], tm_scope : "source.mql5", ace_mode : "c_cpp", language_id :
-    427u64, filenames : [], interpreters : [], }, MTML => { name : "MTML", r#type :
-    "markup", color : "#b7e1f4", extensions : [".mtml"], aliases : [], tm_scope :
-    "text.html.basic", ace_mode : "html", language_id : 218u64, codemirror_mode :
-    "htmlmixed", codemirror_mime_type : "text/html", filenames : [], interpreters : [],
-    }, MUF => { name : "MUF", r#type : "programming", color : "#000000", extensions :
-    [".muf", ".m"], aliases : [], tm_scope : "none", ace_mode : "forth", language_id :
-    219u64, codemirror_mode : "forth", codemirror_mime_type : "text/x-forth", filenames :
-    [], group : "Forth", interpreters : [], }, Macaulay2 => { name : "Macaulay2", r#type
-    : "programming", color : "#d8ffff", extensions : [".m2"], aliases : ["m2"], tm_scope
-    : "source.m2", ace_mode : "text", language_id : 34167825u64, filenames : [],
-    interpreters : ["M2"], }, Makefile => { name : "Makefile", r#type : "programming",
-    color : "#427819", extensions : [".mak", ".d", ".make", ".makefile", ".mk",
-    ".mkfile"], aliases : ["bsdmake", "make", "mf"], tm_scope : "source.makefile",
-    ace_mode : "makefile", language_id : 220u64, codemirror_mode : "cmake",
-    codemirror_mime_type : "text/x-cmake", filenames : ["BSDmakefile", "GNUmakefile",
-    "Kbuild", "Makefile", "Makefile.am", "Makefile.boot", "Makefile.frag", "Makefile.in",
-    "Makefile.inc", "Makefile.pc", "Makefile.wat", "makefile", "makefile.sco", "mkfile"],
-    interpreters : ["make"], }, Mako => { name : "Mako", r#type : "programming", color :
-    "#7e858d", extensions : [".mako", ".mao"], aliases : [], tm_scope : "text.html.mako",
-    ace_mode : "text", language_id : 221u64, filenames : [], interpreters : [], },
-    Markdown => { name : "Markdown", r#type : "prose", color : "#083fa1", extensions :
-    [".md", ".livemd", ".markdown", ".mdown", ".mdwn", ".mkd", ".mkdn", ".mkdown",
-    ".ronn", ".scd", ".workbook"], aliases : ["md", "pandoc"], tm_scope : "text.md",
-    ace_mode : "markdown", language_id : 222u64, codemirror_mode : "gfm",
-    codemirror_mime_type : "text/x-gfm", wrap : true, filenames : ["contents.lr"],
+    interpreters : ["luau"], }, LumericalScript => { name : "Lumerical Script", r#type :
+    "programming", color : "#000000", extensions : [".lsf"], aliases : [], tm_scope :
+    "source.lumscript", ace_mode : "text", language_id : 214100541u64, filenames : [],
+    interpreters : [], }, M => { name : "M", r#type : "programming", color : "#000000",
+    extensions : [".mumps", ".m"], aliases : ["mumps"], tm_scope : "none", ace_mode :
+    "text", language_id : 214u64, codemirror_mode : "mumps", codemirror_mime_type :
+    "text/x-mumps", filenames : [], interpreters : [], }, M3U => { name : "M3U", r#type :
+    "data", color : "#179C7D", extensions : [".m3u", ".m3u8"], aliases : ["hls playlist",
+    "m3u playlist"], tm_scope : "source.m3u", ace_mode : "text", language_id :
+    89638692u64, filenames : [], interpreters : [], }, M4 => { name : "M4", r#type :
+    "programming", color : "#000000", extensions : [".m4", ".mc"], aliases : [], tm_scope
+    : "source.m4", ace_mode : "text", language_id : 215u64, filenames : [], interpreters
+    : [], }, M4Sugar => { name : "M4Sugar", r#type : "programming", color : "#000000",
+    extensions : [".m4"], aliases : ["autoconf"], tm_scope : "source.m4", ace_mode :
+    "text", language_id : 216u64, filenames : ["configure.ac"], group : "M4",
+    interpreters : [], }, MATLAB => { name : "MATLAB", r#type : "programming", color :
+    "#e16737", extensions : [".matlab", ".m"], aliases : ["octave"], tm_scope :
+    "source.matlab", ace_mode : "matlab", language_id : 225u64, codemirror_mode :
+    "octave", codemirror_mime_type : "text/x-octave", filenames : [], interpreters : [],
+    }, MAXScript => { name : "MAXScript", r#type : "programming", color : "#00a6a6",
+    extensions : [".ms", ".mcr"], aliases : [], tm_scope : "source.maxscript", ace_mode :
+    "text", language_id : 217u64, filenames : [], interpreters : [], }, MDX => { name :
+    "MDX", r#type : "markup", color : "#fcb32c", extensions : [".mdx"], aliases : [],
+    tm_scope : "source.mdx", ace_mode : "markdown", language_id : 512838272u64,
+    codemirror_mode : "gfm", codemirror_mime_type : "text/x-gfm", wrap : true, filenames
+    : [], interpreters : [], }, METAFONT => { name : "METAFONT", r#type : "programming",
+    color : "#8a4a2b", extensions : [".mf"], aliases : [], tm_scope : "source.metafont",
+    ace_mode : "text", language_id : 1058854440u64, filenames : [], interpreters : [], },
+    MLIR => { name : "MLIR", r#type : "programming", color : "#5EC8DB", extensions :
+    [".mlir"], aliases : [], tm_scope : "source.mlir", ace_mode : "text", language_id :
+    448253929u64, filenames : [], interpreters : [], }, MQL4 => { name : "MQL4", r#type :
+    "programming", color : "#62A8D6", extensions : [".mq4", ".mqh"], aliases : [],
+    tm_scope : "source.mql5", ace_mode : "c_cpp", language_id : 426u64, filenames : [],
+    interpreters : [], }, MQL5 => { name : "MQL5", r#type : "programming", color :
+    "#4A76B8", extensions : [".mq5", ".mqh"], aliases : [], tm_scope : "source.mql5",
+    ace_mode : "c_cpp", language_id : 427u64, filenames : [], interpreters : [], }, MTML
+    => { name : "MTML", r#type : "markup", color : "#b7e1f4", extensions : [".mtml"],
+    aliases : [], tm_scope : "text.html.basic", ace_mode : "html", language_id : 218u64,
+    codemirror_mode : "htmlmixed", codemirror_mime_type : "text/html", filenames : [],
+    interpreters : [], }, MUF => { name : "MUF", r#type : "programming", color :
+    "#000000", extensions : [".muf", ".m"], aliases : [], tm_scope : "none", ace_mode :
+    "forth", language_id : 219u64, codemirror_mode : "forth", codemirror_mime_type :
+    "text/x-forth", filenames : [], group : "Forth", interpreters : [], }, Macaulay2 => {
+    name : "Macaulay2", r#type : "programming", color : "#d8ffff", extensions : [".m2"],
+    aliases : ["m2"], tm_scope : "source.m2", ace_mode : "text", language_id :
+    34167825u64, filenames : [], interpreters : ["M2"], }, Makefile => { name :
+    "Makefile", r#type : "programming", color : "#427819", extensions : [".mak", ".d",
+    ".make", ".makefile", ".mk", ".mkfile"], aliases : ["bsdmake", "make", "mf"],
+    tm_scope : "source.makefile", ace_mode : "makefile", language_id : 220u64,
+    codemirror_mode : "cmake", codemirror_mime_type : "text/x-cmake", filenames :
+    ["BSDmakefile", "GNUmakefile", "Kbuild", "Makefile", "Makefile.am", "Makefile.boot",
+    "Makefile.frag", "Makefile.in", "Makefile.inc", "Makefile.pc", "Makefile.wat",
+    "makefile", "makefile.sco", "mkfile"], interpreters : ["make"], }, Mako => { name :
+    "Mako", r#type : "programming", color : "#7e858d", extensions : [".mako", ".mao"],
+    aliases : [], tm_scope : "text.html.mako", ace_mode : "text", language_id : 221u64,
+    filenames : [], interpreters : [], }, Maple => { name : "Maple", r#type :
+    "programming", color : "#00476d", extensions : [".maple", ".mpl"], aliases : ["mpl"],
+    tm_scope : "source.maple", ace_mode : "text", language_id : 605847501u64, filenames :
+    [], interpreters : [], }, Markdown => { name : "Markdown", r#type : "prose", color :
+    "#083fa1", extensions : [".md", ".livemd", ".markdown", ".mdown", ".mdwn", ".mkd",
+    ".mkdn", ".mkdown", ".ronn", ".scd", ".workbook"], aliases : ["md", "pandoc"],
+    tm_scope : "text.md", ace_mode : "markdown", language_id : 222u64, codemirror_mode :
+    "gfm", codemirror_mime_type : "text/x-gfm", wrap : true, filenames : ["contents.lr"],
     interpreters : [], }, Marko => { name : "Marko", r#type : "markup", color :
     "#42bff2", extensions : [".marko"], aliases : ["markojs"], tm_scope : "text.marko",
     ace_mode : "text", language_id : 932782397u64, codemirror_mode : "htmlmixed",
@@ -1507,11 +1543,11 @@ define_languages! {
     tm_scope : "none", ace_mode : "text", language_id : 237u64, filenames : [],
     interpreters : [], }, MoonBit => { name : "MoonBit", r#type : "programming", color :
     "#b92381", extensions : [".mbt"], aliases : [], tm_scope : "source.moonbit", ace_mode
-    : "text", language_id : 181453007u64, filenames : ["moon.mod", "moon.pkg"],
-    interpreters : [], }, MoonScript => { name : "MoonScript", r#type : "programming",
-    color : "#ff4585", extensions : [".moon"], aliases : [], tm_scope :
-    "source.moonscript", ace_mode : "text", language_id : 238u64, filenames : [],
-    interpreters : ["moon"], }, Motoko => { name : "Motoko", r#type : "programming",
+    : "text", language_id : 181453007u64, filenames : ["moon.mod", "moon.pkg",
+    "pkg.generated.mbti"], interpreters : [], }, MoonScript => { name : "MoonScript",
+    r#type : "programming", color : "#ff4585", extensions : [".moon"], aliases : [],
+    tm_scope : "source.moonscript", ace_mode : "text", language_id : 238u64, filenames :
+    [], interpreters : ["moon"], }, Motoko => { name : "Motoko", r#type : "programming",
     color : "#fbb03b", extensions : [".mo"], aliases : [], tm_scope : "source.mo",
     ace_mode : "text", language_id : 202937027u64, filenames : [], interpreters : [], },
     Motorola68KAssembly => { name : "Motorola 68K Assembly", r#type : "programming",
@@ -1575,7 +1611,7 @@ define_languages! {
     ".lsp"], aliases : [], tm_scope : "source.lisp", ace_mode : "lisp", language_id :
     247u64, codemirror_mode : "commonlisp", codemirror_mime_type : "text/x-common-lisp",
     filenames : [], interpreters : ["newlisp"], }, Nextflow => { name : "Nextflow",
-    r#type : "programming", color : "#3ac486", extensions : [".nf"], aliases : [],
+    r#type : "programming", color : "#0DC09D", extensions : [".nf"], aliases : [],
     tm_scope : "source.nextflow", ace_mode : "groovy", language_id : 506780613u64,
     filenames : ["nextflow.config"], interpreters : ["nextflow"], }, Nginx => { name :
     "Nginx", r#type : "data", color : "#009639", extensions : [".nginx", ".nginxconf",
@@ -1708,9 +1744,9 @@ define_languages! {
     "Option List", r#type : "data", color : "#476732", extensions : [], aliases :
     ["opts", "ackrc"], tm_scope : "source.opts", ace_mode : "sh", language_id :
     723589315u64, codemirror_mode : "shell", codemirror_mime_type : "text/x-sh",
-    filenames : [".ackrc", ".ert-runner", ".rspec", ".yardopts", "ackrc", "mocha.opts"],
-    interpreters : [], }, Org => { name : "Org", r#type : "prose", color : "#77aa99",
-    extensions : [".org"], aliases : [], tm_scope : "none", ace_mode : "text",
+    filenames : [".ackrc", ".ert-runner", ".perltidyrc", ".rspec", ".yardopts", "ackrc",
+    "mocha.opts"], interpreters : [], }, Org => { name : "Org", r#type : "prose", color :
+    "#77aa99", extensions : [".org"], aliases : [], tm_scope : "none", ace_mode : "text",
     language_id : 267u64, wrap : true, filenames : [], interpreters : [], }, OverPy => {
     name : "OverPy", r#type : "programming", color : "#78b355", extensions : [".opy"],
     aliases : ["opy"], tm_scope : "source.opy", ace_mode : "python", language_id :
@@ -1741,142 +1777,146 @@ define_languages! {
     ".php5", ".phps", ".phpt"], aliases : ["inc"], tm_scope : "text.html.php", ace_mode :
     "php", language_id : 272u64, codemirror_mode : "php", codemirror_mime_type :
     "application/x-httpd-php", filenames : [".php", ".php_cs", ".php_cs.dist",
-    "Phakefile"], interpreters : ["php"], }, PLSQL => { name : "PLSQL", r#type :
-    "programming", color : "#dad8d8", extensions : [".pls", ".bdy", ".ddl", ".fnc",
-    ".pck", ".pkb", ".pks", ".plb", ".plsql", ".prc", ".spc", ".sql", ".tpb", ".tps",
-    ".trg", ".vw"], aliases : [], tm_scope : "none", ace_mode : "plsql", language_id :
-    273u64, codemirror_mode : "sql", codemirror_mime_type : "text/x-plsql", filenames :
-    [], interpreters : [], }, PLpgSQL => { name : "PLpgSQL", r#type : "programming",
-    color : "#336790", extensions : [".pgsql", ".sql"], aliases : [], tm_scope :
-    "source.sql", ace_mode : "pgsql", language_id : 274u64, codemirror_mode : "sql",
-    codemirror_mime_type : "text/x-sql", filenames : [], interpreters : [], }, POVRaySDL
-    => { name : "POV-Ray SDL", r#type : "programming", color : "#6bac65", extensions :
-    [".pov", ".inc"], aliases : ["pov-ray", "povray"], tm_scope : "source.pov-ray sdl",
-    ace_mode : "text", language_id : 275u64, filenames : [], interpreters : [], }, Pact
-    => { name : "Pact", r#type : "programming", color : "#F7A8B8", extensions :
-    [".pact"], aliases : [], tm_scope : "source.pact", ace_mode : "text", language_id :
-    756774415u64, filenames : [], interpreters : [], }, Pan => { name : "Pan", r#type :
-    "programming", color : "#cc0000", extensions : [".pan"], aliases : [], tm_scope :
-    "source.pan", ace_mode : "text", language_id : 276u64, filenames : [], interpreters :
-    [], }, Papyrus => { name : "Papyrus", r#type : "programming", color : "#6600cc",
-    extensions : [".psc"], aliases : [], tm_scope : "source.papyrus.skyrim", ace_mode :
-    "text", language_id : 277u64, filenames : [], interpreters : [], }, Parrot => { name
-    : "Parrot", r#type : "programming", color : "#f3ca0a", extensions : [".parrot"],
-    aliases : [], tm_scope : "none", ace_mode : "text", language_id : 278u64, filenames :
-    [], interpreters : [], }, ParrotAssembly => { name : "Parrot Assembly", r#type :
-    "programming", color : "#000000", extensions : [".pasm"], aliases : ["pasm"],
-    tm_scope : "none", ace_mode : "text", language_id : 279u64, filenames : [], group :
-    "Parrot", interpreters : ["parrot"], }, ParrotInternalRepresentation => { name :
-    "Parrot Internal Representation", r#type : "programming", color : "#000000",
-    extensions : [".pir"], aliases : ["pir"], tm_scope : "source.parrot.pir", ace_mode :
-    "text", language_id : 280u64, filenames : [], group : "Parrot", interpreters :
-    ["parrot"], }, Pascal => { name : "Pascal", r#type : "programming", color :
-    "#E3F171", extensions : [".pas", ".dfm", ".dpr", ".inc", ".lpr", ".pascal", ".pp"],
-    aliases : ["delphi", "objectpascal"], tm_scope : "source.pascal", ace_mode :
-    "pascal", language_id : 281u64, codemirror_mode : "pascal", codemirror_mime_type :
-    "text/x-pascal", filenames : [], interpreters : ["instantfpc"], }, Pawn => { name :
-    "Pawn", r#type : "programming", color : "#dbb284", extensions : [".pwn", ".inc",
-    ".sma"], aliases : [], tm_scope : "source.pawn", ace_mode : "text", language_id :
-    271u64, filenames : [], interpreters : [], }, Pep8 => { name : "Pep8", r#type :
-    "programming", color : "#C76F5B", extensions : [".pep"], aliases : [], tm_scope :
-    "source.pep8", ace_mode : "text", language_id : 840372442u64, filenames : [],
-    interpreters : [], }, Perl => { name : "Perl", r#type : "programming", color :
-    "#0298c3", extensions : [".pl", ".al", ".cgi", ".fcgi", ".perl", ".ph", ".plx",
-    ".pm", ".psgi", ".t"], aliases : ["cperl"], tm_scope : "source.perl", ace_mode :
-    "perl", language_id : 282u64, codemirror_mode : "perl", codemirror_mime_type :
-    "text/x-perl", filenames : [".latexmkrc", "Makefile.PL", "Rexfile", "ack",
-    "cpanfile", "latexmkrc"], interpreters : ["cperl", "perl"], }, Pic => { name : "Pic",
-    r#type : "markup", color : "#000000", extensions : [".pic", ".chem"], aliases :
-    ["pikchr"], tm_scope : "source.pic", ace_mode : "text", language_id : 425u64,
-    codemirror_mode : "troff", codemirror_mime_type : "text/troff", filenames : [], group
-    : "Roff", interpreters : [], }, Pickle => { name : "Pickle", r#type : "data", color :
-    "#000000", extensions : [".pkl"], aliases : [], tm_scope : "none", ace_mode : "text",
-    language_id : 284u64, filenames : [], interpreters : [], }, PicoLisp => { name :
-    "PicoLisp", r#type : "programming", color : "#6067af", extensions : [".l"], aliases :
-    [], tm_scope : "source.lisp", ace_mode : "lisp", language_id : 285u64, filenames :
-    [], interpreters : ["picolisp", "pil"], }, PigLatin => { name : "PigLatin", r#type :
-    "programming", color : "#fcd7de", extensions : [".pig"], aliases : [], tm_scope :
-    "source.pig_latin", ace_mode : "pig", language_id : 286u64, codemirror_mode : "pig",
-    codemirror_mime_type : "text/x-pig", filenames : [], interpreters : [], }, Pike => {
-    name : "Pike", r#type : "programming", color : "#005390", extensions : [".pike",
-    ".pmod"], aliases : [], tm_scope : "source.pike", ace_mode : "text", language_id :
-    287u64, filenames : [], interpreters : ["pike"], }, PipRequirements => { name :
-    "Pip Requirements", r#type : "data", color : "#FFD343", extensions : [], aliases :
-    [], tm_scope : "source.pip-requirements", ace_mode : "text", language_id :
-    684385621u64, filenames : ["dev-requirements.txt", "requirements-dev.txt",
-    "requirements.lock.txt", "requirements.txt"], interpreters : [], }, Pkl => { name :
-    "Pkl", r#type : "programming", color : "#6b9543", extensions : [".pkl"], aliases :
-    [], tm_scope : "source.pkl", ace_mode : "text", language_id : 288822799u64, filenames
-    : [], interpreters : ["pkl"], }, PlantUML => { name : "PlantUML", r#type : "data",
-    color : "#fbbd16", extensions : [".puml", ".iuml", ".plantuml"], aliases : [],
-    tm_scope : "source.wsd", ace_mode : "text", language_id : 833504686u64, filenames :
-    [], interpreters : [], }, Pod => { name : "Pod", r#type : "prose", color : "#000000",
-    extensions : [".pod"], aliases : [], tm_scope : "none", ace_mode : "perl",
-    language_id : 288u64, codemirror_mode : "perl", codemirror_mime_type : "text/x-perl",
-    wrap : true, filenames : [], interpreters : ["perl"], }, Pod6 => { name : "Pod 6",
-    r#type : "prose", color : "#000000", extensions : [".pod", ".pod6"], aliases : [],
-    tm_scope : "source.raku", ace_mode : "perl", language_id : 155357471u64, wrap : true,
-    filenames : [], interpreters : ["perl6"], }, PogoScript => { name : "PogoScript",
-    r#type : "programming", color : "#d80074", extensions : [".pogo"], aliases : [],
-    tm_scope : "source.pogoscript", ace_mode : "text", language_id : 289u64, filenames :
-    [], interpreters : [], }, Polar => { name : "Polar", r#type : "programming", color :
-    "#ae81ff", extensions : [".polar"], aliases : [], tm_scope : "source.polar", ace_mode
-    : "text", language_id : 839112914u64, filenames : [], interpreters : [], }, Pony => {
-    name : "Pony", r#type : "programming", color : "#000000", extensions : [".pony"],
-    aliases : [], tm_scope : "source.pony", ace_mode : "text", language_id : 290u64,
-    filenames : [], interpreters : [], }, Portugol => { name : "Portugol", r#type :
-    "programming", color : "#f8bd00", extensions : [".por"], aliases : [], tm_scope :
-    "source.portugol", ace_mode : "text", language_id : 832391833u64, filenames : [],
-    interpreters : [], }, PostCSS => { name : "PostCSS", r#type : "markup", color :
-    "#dc3a0c", extensions : [".pcss", ".postcss"], aliases : [], tm_scope :
-    "source.postcss", ace_mode : "text", language_id : 262764437u64, filenames : [],
-    group : "CSS", interpreters : [], }, PostScript => { name : "PostScript", r#type :
-    "markup", color : "#da291c", extensions : [".ps", ".eps", ".epsi", ".pfa"], aliases :
-    ["postscr"], tm_scope : "source.postscript", ace_mode : "text", language_id : 291u64,
-    filenames : [], interpreters : [], }, PowerQuery => { name : "Power Query", r#type :
-    "programming", color : "#d38e0d", extensions : [".pq"], aliases : ["powerquery",
-    "m language", "m formula language"], tm_scope : "source.powerquery", ace_mode :
-    "text", language_id : 37496382u64, filenames : [], interpreters : [], }, PowerBuilder
-    => { name : "PowerBuilder", r#type : "programming", color : "#8f0f8d", extensions :
-    [".pbt", ".sra", ".sru", ".srw"], aliases : [], tm_scope : "source.powerbuilder",
-    ace_mode : "text", language_id : 292u64, filenames : [], interpreters : [], },
-    PowerShell => { name : "PowerShell", r#type : "programming", color : "#012456",
-    extensions : [".ps1", ".psd1", ".psm1"], aliases : ["posh", "pwsh"], tm_scope :
-    "source.powershell", ace_mode : "powershell", language_id : 293u64, codemirror_mode :
-    "powershell", codemirror_mime_type : "application/x-powershell", filenames : [],
-    interpreters : ["pwsh"], }, Praat => { name : "Praat", r#type : "programming", color
-    : "#c8506d", extensions : [".praat"], aliases : [], tm_scope : "source.praat",
-    ace_mode : "praat", language_id : 106029007u64, filenames : [], interpreters : [], },
-    Prisma => { name : "Prisma", r#type : "data", color : "#0c344b", extensions :
-    [".prisma"], aliases : [], tm_scope : "source.prisma", ace_mode : "prisma",
-    language_id : 499933428u64, filenames : [], interpreters : [], }, ProstarC => { name
-    : "Pro*C", r#type : "programming", color : "#bb8368", extensions : [".pc"], aliases :
-    [], tm_scope : "source.c", ace_mode : "c_cpp", language_id : 991047534u64,
-    codemirror_mode : "clike", codemirror_mime_type : "text/x-csrc", filenames : [],
-    interpreters : [], fs_name : "ProC", }, Processing => { name : "Processing", r#type :
-    "programming", color : "#0096D8", extensions : [".pde"], aliases : [], tm_scope :
-    "source.processing", ace_mode : "text", language_id : 294u64, filenames : [],
-    interpreters : [], }, Procfile => { name : "Procfile", r#type : "programming", color
-    : "#3B2F63", extensions : [], aliases : [], tm_scope : "source.procfile", ace_mode :
-    "batchfile", language_id : 305313959u64, filenames : ["Procfile"], interpreters : [],
-    }, Proguard => { name : "Proguard", r#type : "data", color : "#000000", extensions :
-    [".pro"], aliases : [], tm_scope : "none", ace_mode : "text", language_id :
-    716513858u64, filenames : [], interpreters : [], }, Prolog => { name : "Prolog",
-    r#type : "programming", color : "#74283c", extensions : [".pl", ".plt", ".pro",
-    ".prolog", ".yap"], aliases : [], tm_scope : "source.prolog", ace_mode : "prolog",
-    language_id : 295u64, filenames : [], interpreters : ["swipl", "yap"], }, Promela =>
-    { name : "Promela", r#type : "programming", color : "#de0000", extensions : [".pml"],
-    aliases : [], tm_scope : "source.promela", ace_mode : "text", language_id :
-    441858312u64, filenames : [], interpreters : [], }, PropellerSpin => { name :
-    "Propeller Spin", r#type : "programming", color : "#7fa2a7", extensions : [".spin"],
-    aliases : [], tm_scope : "source.spin", ace_mode : "text", language_id : 296u64,
-    filenames : [], interpreters : [], }, ProtocolBuffer => { name : "Protocol Buffer",
-    r#type : "data", color : "#000000", extensions : [".proto"], aliases : ["proto",
-    "protobuf", "Protocol Buffers"], tm_scope : "source.proto", ace_mode : "protobuf",
-    language_id : 297u64, codemirror_mode : "protobuf", codemirror_mime_type :
-    "text/x-protobuf", filenames : [], interpreters : [], }, ProtocolBufferTextFormat =>
-    { name : "Protocol Buffer Text Format", r#type : "data", color : "#000000",
-    extensions : [".textproto", ".pbt", ".pbtxt", ".txtpb"], aliases : ["text proto",
+    "Phakefile"], interpreters : ["php"], }, PLI => { name : "PL/I", r#type :
+    "programming", color : "#0f62fe", extensions : [".pli", ".pl1"], aliases : ["pl1",
+    "pli"], tm_scope : "source.pli", ace_mode : "text", language_id : 78087571u64,
+    filenames : [], interpreters : [], fs_name : "PLI", }, PLSQL => { name : "PLSQL",
+    r#type : "programming", color : "#dad8d8", extensions : [".pls", ".bdy", ".ddl",
+    ".fnc", ".pck", ".pkb", ".pks", ".plb", ".plsql", ".prc", ".spc", ".sql", ".tpb",
+    ".tps", ".trg", ".vw"], aliases : [], tm_scope : "none", ace_mode : "plsql",
+    language_id : 273u64, codemirror_mode : "sql", codemirror_mime_type : "text/x-plsql",
+    filenames : [], interpreters : [], }, PLpgSQL => { name : "PLpgSQL", r#type :
+    "programming", color : "#336790", extensions : [".pgsql", ".sql"], aliases : [],
+    tm_scope : "source.sql", ace_mode : "pgsql", language_id : 274u64, codemirror_mode :
+    "sql", codemirror_mime_type : "text/x-sql", filenames : [], interpreters : [], },
+    POVRaySDL => { name : "POV-Ray SDL", r#type : "programming", color : "#6bac65",
+    extensions : [".pov", ".inc"], aliases : ["pov-ray", "povray"], tm_scope :
+    "source.pov-ray sdl", ace_mode : "text", language_id : 275u64, filenames : [],
+    interpreters : [], }, Pact => { name : "Pact", r#type : "programming", color :
+    "#F7A8B8", extensions : [".pact"], aliases : [], tm_scope : "source.pact", ace_mode :
+    "text", language_id : 756774415u64, filenames : [], interpreters : [], }, Pan => {
+    name : "Pan", r#type : "programming", color : "#cc0000", extensions : [".pan"],
+    aliases : [], tm_scope : "source.pan", ace_mode : "text", language_id : 276u64,
+    filenames : [], interpreters : [], }, Papyrus => { name : "Papyrus", r#type :
+    "programming", color : "#6600cc", extensions : [".psc"], aliases : [], tm_scope :
+    "source.papyrus.skyrim", ace_mode : "text", language_id : 277u64, filenames : [],
+    interpreters : [], }, Parrot => { name : "Parrot", r#type : "programming", color :
+    "#f3ca0a", extensions : [".parrot"], aliases : [], tm_scope : "none", ace_mode :
+    "text", language_id : 278u64, filenames : [], interpreters : [], }, ParrotAssembly =>
+    { name : "Parrot Assembly", r#type : "programming", color : "#000000", extensions :
+    [".pasm"], aliases : ["pasm"], tm_scope : "none", ace_mode : "text", language_id :
+    279u64, filenames : [], group : "Parrot", interpreters : ["parrot"], },
+    ParrotInternalRepresentation => { name : "Parrot Internal Representation", r#type :
+    "programming", color : "#000000", extensions : [".pir"], aliases : ["pir"], tm_scope
+    : "source.parrot.pir", ace_mode : "text", language_id : 280u64, filenames : [], group
+    : "Parrot", interpreters : ["parrot"], }, Pascal => { name : "Pascal", r#type :
+    "programming", color : "#E3F171", extensions : [".pas", ".dfm", ".dpr", ".inc",
+    ".lpr", ".pascal", ".pp"], aliases : ["delphi", "objectpascal"], tm_scope :
+    "source.pascal", ace_mode : "pascal", language_id : 281u64, codemirror_mode :
+    "pascal", codemirror_mime_type : "text/x-pascal", filenames : [], interpreters :
+    ["instantfpc"], }, Pawn => { name : "Pawn", r#type : "programming", color :
+    "#dbb284", extensions : [".pwn", ".inc", ".sma"], aliases : [], tm_scope :
+    "source.pawn", ace_mode : "text", language_id : 271u64, filenames : [], interpreters
+    : [], }, Pep8 => { name : "Pep8", r#type : "programming", color : "#C76F5B",
+    extensions : [".pep"], aliases : [], tm_scope : "source.pep8", ace_mode : "text",
+    language_id : 840372442u64, filenames : [], interpreters : [], }, Perl => { name :
+    "Perl", r#type : "programming", color : "#0298c3", extensions : [".pl", ".al",
+    ".cgi", ".fcgi", ".perl", ".ph", ".plx", ".pm", ".psgi", ".t"], aliases : ["cperl"],
+    tm_scope : "source.perl", ace_mode : "perl", language_id : 282u64, codemirror_mode :
+    "perl", codemirror_mime_type : "text/x-perl", filenames : [".latexmkrc",
+    "Makefile.PL", "Rexfile", "ack", "cpanfile", "latexmkrc"], interpreters : ["cperl",
+    "perl"], }, Pic => { name : "Pic", r#type : "markup", color : "#000000", extensions :
+    [".pic", ".chem"], aliases : ["pikchr"], tm_scope : "source.pic", ace_mode : "text",
+    language_id : 425u64, codemirror_mode : "troff", codemirror_mime_type : "text/troff",
+    filenames : [], group : "Roff", interpreters : [], }, Pickle => { name : "Pickle",
+    r#type : "data", color : "#000000", extensions : [".pkl"], aliases : [], tm_scope :
+    "none", ace_mode : "text", language_id : 284u64, filenames : [], interpreters : [],
+    }, PicoLisp => { name : "PicoLisp", r#type : "programming", color : "#6067af",
+    extensions : [".l"], aliases : [], tm_scope : "source.lisp", ace_mode : "lisp",
+    language_id : 285u64, filenames : [], interpreters : ["picolisp", "pil"], }, PigLatin
+    => { name : "PigLatin", r#type : "programming", color : "#fcd7de", extensions :
+    [".pig"], aliases : [], tm_scope : "source.pig_latin", ace_mode : "pig", language_id
+    : 286u64, codemirror_mode : "pig", codemirror_mime_type : "text/x-pig", filenames :
+    [], interpreters : [], }, Pike => { name : "Pike", r#type : "programming", color :
+    "#005390", extensions : [".pike", ".pmod"], aliases : [], tm_scope : "source.pike",
+    ace_mode : "text", language_id : 287u64, filenames : [], interpreters : ["pike"], },
+    PipRequirements => { name : "Pip Requirements", r#type : "data", color : "#FFD343",
+    extensions : [], aliases : [], tm_scope : "source.pip-requirements", ace_mode :
+    "text", language_id : 684385621u64, filenames : ["dev-requirements.txt",
+    "requirements-dev.txt", "requirements.lock.txt", "requirements.txt"], interpreters :
+    [], }, Pkl => { name : "Pkl", r#type : "programming", color : "#6b9543", extensions :
+    [".pkl"], aliases : [], tm_scope : "source.pkl", ace_mode : "text", language_id :
+    288822799u64, filenames : [], interpreters : ["pkl"], }, PlantUML => { name :
+    "PlantUML", r#type : "data", color : "#fbbd16", extensions : [".puml", ".iuml",
+    ".plantuml"], aliases : [], tm_scope : "source.wsd", ace_mode : "text", language_id :
+    833504686u64, filenames : [], interpreters : [], }, Pod => { name : "Pod", r#type :
+    "prose", color : "#000000", extensions : [".pod"], aliases : [], tm_scope : "none",
+    ace_mode : "perl", language_id : 288u64, codemirror_mode : "perl",
+    codemirror_mime_type : "text/x-perl", wrap : true, filenames : [], interpreters :
+    ["perl"], }, Pod6 => { name : "Pod 6", r#type : "prose", color : "#000000",
+    extensions : [".pod", ".pod6"], aliases : [], tm_scope : "source.raku", ace_mode :
+    "perl", language_id : 155357471u64, wrap : true, filenames : [], interpreters :
+    ["perl6"], }, PogoScript => { name : "PogoScript", r#type : "programming", color :
+    "#d80074", extensions : [".pogo"], aliases : [], tm_scope : "source.pogoscript",
+    ace_mode : "text", language_id : 289u64, filenames : [], interpreters : [], }, Polar
+    => { name : "Polar", r#type : "programming", color : "#ae81ff", extensions :
+    [".polar"], aliases : [], tm_scope : "source.polar", ace_mode : "text", language_id :
+    839112914u64, filenames : [], interpreters : [], }, Pony => { name : "Pony", r#type :
+    "programming", color : "#000000", extensions : [".pony"], aliases : [], tm_scope :
+    "source.pony", ace_mode : "text", language_id : 290u64, filenames : [], interpreters
+    : [], }, Portugol => { name : "Portugol", r#type : "programming", color : "#f8bd00",
+    extensions : [".por"], aliases : [], tm_scope : "source.portugol", ace_mode : "text",
+    language_id : 832391833u64, filenames : [], interpreters : [], }, PostCSS => { name :
+    "PostCSS", r#type : "markup", color : "#dc3a0c", extensions : [".pcss", ".postcss"],
+    aliases : [], tm_scope : "source.postcss", ace_mode : "text", language_id :
+    262764437u64, filenames : [], group : "CSS", interpreters : [], }, PostScript => {
+    name : "PostScript", r#type : "markup", color : "#da291c", extensions : [".ps",
+    ".eps", ".epsi", ".pfa"], aliases : ["postscr"], tm_scope : "source.postscript",
+    ace_mode : "text", language_id : 291u64, filenames : [], interpreters : [], },
+    PowerQuery => { name : "Power Query", r#type : "programming", color : "#d38e0d",
+    extensions : [".pq"], aliases : ["powerquery", "m language", "m formula language"],
+    tm_scope : "source.powerquery", ace_mode : "text", language_id : 37496382u64,
+    filenames : [], interpreters : [], }, PowerBuilder => { name : "PowerBuilder", r#type
+    : "programming", color : "#8f0f8d", extensions : [".pbt", ".sra", ".sru", ".srw"],
+    aliases : [], tm_scope : "source.powerbuilder", ace_mode : "text", language_id :
+    292u64, filenames : [], interpreters : [], }, PowerShell => { name : "PowerShell",
+    r#type : "programming", color : "#012456", extensions : [".ps1", ".psd1", ".psm1"],
+    aliases : ["posh", "pwsh"], tm_scope : "source.powershell", ace_mode : "powershell",
+    language_id : 293u64, codemirror_mode : "powershell", codemirror_mime_type :
+    "application/x-powershell", filenames : [], interpreters : ["pwsh"], }, Praat => {
+    name : "Praat", r#type : "programming", color : "#c8506d", extensions : [".praat"],
+    aliases : [], tm_scope : "source.praat", ace_mode : "praat", language_id :
+    106029007u64, filenames : [], interpreters : [], }, Prisma => { name : "Prisma",
+    r#type : "data", color : "#0c344b", extensions : [".prisma"], aliases : [], tm_scope
+    : "source.prisma", ace_mode : "prisma", language_id : 499933428u64, filenames : [],
+    interpreters : [], }, ProstarC => { name : "Pro*C", r#type : "programming", color :
+    "#bb8368", extensions : [".pc"], aliases : [], tm_scope : "source.c", ace_mode :
+    "c_cpp", language_id : 991047534u64, codemirror_mode : "clike", codemirror_mime_type
+    : "text/x-csrc", filenames : [], interpreters : [], fs_name : "ProC", }, Processing
+    => { name : "Processing", r#type : "programming", color : "#0096D8", extensions :
+    [".pde"], aliases : [], tm_scope : "source.processing", ace_mode : "text",
+    language_id : 294u64, filenames : [], interpreters : [], }, Procfile => { name :
+    "Procfile", r#type : "programming", color : "#3B2F63", extensions : [], aliases : [],
+    tm_scope : "source.procfile", ace_mode : "batchfile", language_id : 305313959u64,
+    filenames : ["Procfile"], interpreters : [], }, Proguard => { name : "Proguard",
+    r#type : "data", color : "#000000", extensions : [".pro"], aliases : [], tm_scope :
+    "none", ace_mode : "text", language_id : 716513858u64, filenames : [], interpreters :
+    [], }, Prolog => { name : "Prolog", r#type : "programming", color : "#74283c",
+    extensions : [".pl", ".plt", ".pro", ".prolog", ".yap"], aliases : [], tm_scope :
+    "source.prolog", ace_mode : "prolog", language_id : 295u64, filenames : [],
+    interpreters : ["swipl", "yap"], }, Promela => { name : "Promela", r#type :
+    "programming", color : "#de0000", extensions : [".pml"], aliases : [], tm_scope :
+    "source.promela", ace_mode : "text", language_id : 441858312u64, filenames : [],
+    interpreters : [], }, PropellerSpin => { name : "Propeller Spin", r#type :
+    "programming", color : "#7fa2a7", extensions : [".spin"], aliases : [], tm_scope :
+    "source.spin", ace_mode : "text", language_id : 296u64, filenames : [], interpreters
+    : [], }, ProtocolBuffer => { name : "Protocol Buffer", r#type : "data", color :
+    "#000000", extensions : [".proto"], aliases : ["proto", "protobuf",
+    "Protocol Buffers"], tm_scope : "source.proto", ace_mode : "protobuf", language_id :
+    297u64, codemirror_mode : "protobuf", codemirror_mime_type : "text/x-protobuf",
+    filenames : [], interpreters : [], }, ProtocolBufferTextFormat => { name :
+    "Protocol Buffer Text Format", r#type : "data", color : "#000000", extensions :
+    [".textproto", ".pbt", ".pbtxt", ".txtpb"], aliases : ["text proto",
     "protobuf text format"], tm_scope : "source.textproto", ace_mode : "text",
     language_id : 436568854u64, filenames : [], interpreters : [], }, PublicKey => { name
     : "Public Key", r#type : "data", color : "#000000", extensions : [".asc", ".pub"],
@@ -2180,8 +2220,8 @@ define_languages! {
     "source.sass", ace_mode : "sass", language_id : 340u64, codemirror_mode : "sass",
     codemirror_mime_type : "text/x-sass", filenames : [], interpreters : [], }, Scala =>
     { name : "Scala", r#type : "programming", color : "#c22d40", extensions : [".scala",
-    ".kojo", ".sbt", ".sc"], aliases : [], tm_scope : "source.scala", ace_mode : "scala",
-    language_id : 341u64, codemirror_mode : "clike", codemirror_mime_type :
+    ".kojo", ".mill", ".sbt", ".sc"], aliases : [], tm_scope : "source.scala", ace_mode :
+    "scala", language_id : 341u64, codemirror_mode : "clike", codemirror_mime_type :
     "text/x-scala", filenames : [], interpreters : ["scala"], }, Scaml => { name :
     "Scaml", r#type : "markup", color : "#bd181a", extensions : [".scaml"], aliases : [],
     tm_scope : "source.scaml", ace_mode : "text", language_id : 342u64, filenames : [],
@@ -2228,35 +2268,43 @@ define_languages! {
     : [], }, Sieve => { name : "Sieve", r#type : "programming", color : "#000000",
     extensions : [".sieve"], aliases : [], tm_scope : "source.sieve", ace_mode : "text",
     language_id : 208976687u64, codemirror_mode : "sieve", codemirror_mime_type :
-    "application/sieve", filenames : [], interpreters : [], }, SimpleFileVerification =>
-    { name : "Simple File Verification", r#type : "data", color : "#C9BFED", extensions :
+    "application/sieve", filenames : [], interpreters : [], }, SilverstripeTemplates => {
+    name : "Silverstripe Templates", r#type : "markup", color : "#005AE1", extensions :
+    [".ss"], aliases : [], tm_scope : "text.html.ss", ace_mode : "text", language_id :
+    332108002u64, filenames : [], interpreters : [], }, SimpleFileVerification => { name
+    : "Simple File Verification", r#type : "data", color : "#C9BFED", extensions :
     [".sfv"], aliases : ["sfv"], tm_scope : "source.sfv", ace_mode : "ini", language_id :
     735623761u64, codemirror_mode : "properties", codemirror_mime_type :
     "text/x-properties", filenames : [], group : "Checksums", interpreters : [], },
     Singularity => { name : "Singularity", r#type : "programming", color : "#64E6AD",
     extensions : [], aliases : [], tm_scope : "source.singularity", ace_mode : "text",
-    language_id : 987024632u64, filenames : ["Singularity"], interpreters : [], }, Slang
-    => { name : "Slang", r#type : "programming", color : "#1fbec9", extensions :
-    [".slang"], aliases : [], tm_scope : "source.slang", ace_mode : "text", language_id :
-    239357863u64, filenames : [], interpreters : [], }, Slash => { name : "Slash", r#type
-    : "programming", color : "#007eff", extensions : [".sl"], aliases : [], tm_scope :
-    "text.html.slash", ace_mode : "text", language_id : 349u64, filenames : [],
-    interpreters : [], }, Slice => { name : "Slice", r#type : "programming", color :
-    "#003fa2", extensions : [".ice"], aliases : [], tm_scope : "source.ice", ace_mode :
-    "text", language_id : 894641667u64, filenames : [], interpreters : [], }, Slim => {
-    name : "Slim", r#type : "markup", color : "#2b2b2b", extensions : [".slim"], aliases
-    : [], tm_scope : "text.slim", ace_mode : "slim", language_id : 350u64,
-    codemirror_mode : "slim", codemirror_mime_type : "text/x-slim", filenames : [],
-    interpreters : [], }, Slint => { name : "Slint", r#type : "markup", color :
-    "#2379F4", extensions : [".slint"], aliases : [], tm_scope : "source.slint", ace_mode
-    : "text", language_id : 119900149u64, filenames : [], interpreters : [], }, SmPL => {
-    name : "SmPL", r#type : "programming", color : "#c94949", extensions : [".cocci"],
-    aliases : ["coccinelle"], tm_scope : "source.smpl", ace_mode : "text", language_id :
-    164123055u64, filenames : [], interpreters : [], }, Smali => { name : "Smali", r#type
-    : "programming", color : "#000000", extensions : [".smali"], aliases : [], tm_scope :
-    "source.smali", ace_mode : "text", language_id : 351u64, filenames : [], interpreters
-    : [], }, Smalltalk => { name : "Smalltalk", r#type : "programming", color :
-    "#596706", extensions : [".st", ".cs"], aliases : ["squeak"], tm_scope :
+    language_id : 987024632u64, filenames : ["Singularity"], interpreters : [], }, Skip
+    => { name : "Skip", r#type : "programming", color : "#dea584", extensions : [".sk"],
+    aliases : [], tm_scope : "source.skip", ace_mode : "text", language_id :
+    574768600u64, filenames : [], interpreters : [], }, Skript => { name : "Skript",
+    r#type : "programming", color : "#FF9800", extensions : [".sk"], aliases : [],
+    tm_scope : "source.skript", ace_mode : "text", language_id : 754733364u64, filenames
+    : [], interpreters : [], }, Slang => { name : "Slang", r#type : "programming", color
+    : "#1fbec9", extensions : [".slang"], aliases : [], tm_scope : "source.slang",
+    ace_mode : "text", language_id : 239357863u64, filenames : [], interpreters : [], },
+    Slash => { name : "Slash", r#type : "programming", color : "#007eff", extensions :
+    [".sl"], aliases : [], tm_scope : "text.html.slash", ace_mode : "text", language_id :
+    349u64, filenames : [], interpreters : [], }, Slice => { name : "Slice", r#type :
+    "programming", color : "#003fa2", extensions : [".ice"], aliases : [], tm_scope :
+    "source.ice", ace_mode : "text", language_id : 894641667u64, filenames : [],
+    interpreters : [], }, Slim => { name : "Slim", r#type : "markup", color : "#2b2b2b",
+    extensions : [".slim"], aliases : [], tm_scope : "text.slim", ace_mode : "slim",
+    language_id : 350u64, codemirror_mode : "slim", codemirror_mime_type : "text/x-slim",
+    filenames : [], interpreters : [], }, Slint => { name : "Slint", r#type : "markup",
+    color : "#2379F4", extensions : [".slint"], aliases : [], tm_scope : "source.slint",
+    ace_mode : "text", language_id : 119900149u64, filenames : [], interpreters : [], },
+    SmPL => { name : "SmPL", r#type : "programming", color : "#c94949", extensions :
+    [".cocci"], aliases : ["coccinelle"], tm_scope : "source.smpl", ace_mode : "text",
+    language_id : 164123055u64, filenames : [], interpreters : [], }, Smali => { name :
+    "Smali", r#type : "programming", color : "#000000", extensions : [".smali"], aliases
+    : [], tm_scope : "source.smali", ace_mode : "text", language_id : 351u64, filenames :
+    [], interpreters : [], }, Smalltalk => { name : "Smalltalk", r#type : "programming",
+    color : "#596706", extensions : [".st", ".cs"], aliases : ["squeak"], tm_scope :
     "source.smalltalk", ace_mode : "text", language_id : 352u64, codemirror_mode :
     "smalltalk", codemirror_mime_type : "text/x-stsrc", filenames : [], interpreters :
     [], }, Smarty => { name : "Smarty", r#type : "programming", color : "#f0c040",
@@ -2296,21 +2344,21 @@ define_languages! {
     : "source.ml", ace_mode : "text", language_id : 357u64, codemirror_mode : "mllike",
     codemirror_mime_type : "text/x-sml", filenames : [], interpreters : [], }, Starlark
     => { name : "Starlark", r#type : "programming", color : "#76d275", extensions :
-    [".bzl", ".star"], aliases : ["bazel", "bzl"], tm_scope : "source.python", ace_mode :
-    "python", language_id : 960266174u64, codemirror_mode : "python",
-    codemirror_mime_type : "text/x-python", filenames : ["BUCK", "BUILD", "BUILD.bazel",
-    "MODULE.bazel", "Tiltfile", "WORKSPACE", "WORKSPACE.bazel", "WORKSPACE.bzlmod"],
-    interpreters : [], }, Stata => { name : "Stata", r#type : "programming", color :
-    "#1a5f91", extensions : [".do", ".ado", ".doh", ".ihlp", ".mata", ".matah",
-    ".sthlp"], aliases : [], tm_scope : "source.stata", ace_mode : "text", language_id :
-    358u64, filenames : [], interpreters : [], }, StringTemplate => { name :
-    "StringTemplate", r#type : "markup", color : "#3fb34f", extensions : [".st"], aliases
-    : [], tm_scope : "source.string-template", ace_mode : "html", language_id :
-    89855901u64, codemirror_mode : "htmlmixed", codemirror_mime_type : "text/html",
-    filenames : [], interpreters : [], }, Stylus => { name : "Stylus", r#type : "markup",
-    color : "#ff6347", extensions : [".styl"], aliases : [], tm_scope : "source.stylus",
-    ace_mode : "stylus", language_id : 359u64, codemirror_mode : "stylus",
-    codemirror_mime_type : "text/x-styl", filenames : [], interpreters : [], },
+    [".bzl", ".MODULE.bazel", ".star"], aliases : ["bazel", "bzl"], tm_scope :
+    "source.python", ace_mode : "python", language_id : 960266174u64, codemirror_mode :
+    "python", codemirror_mime_type : "text/x-python", filenames : ["BUCK", "BUILD",
+    "BUILD.bazel", "MODULE.bazel", "Tiltfile", "WORKSPACE", "WORKSPACE.bazel",
+    "WORKSPACE.bzlmod"], interpreters : [], }, Stata => { name : "Stata", r#type :
+    "programming", color : "#1a5f91", extensions : [".do", ".ado", ".doh", ".ihlp",
+    ".mata", ".matah", ".sthlp"], aliases : [], tm_scope : "source.stata", ace_mode :
+    "text", language_id : 358u64, filenames : [], interpreters : [], }, StringTemplate =>
+    { name : "StringTemplate", r#type : "markup", color : "#3fb34f", extensions :
+    [".st"], aliases : [], tm_scope : "source.string-template", ace_mode : "html",
+    language_id : 89855901u64, codemirror_mode : "htmlmixed", codemirror_mime_type :
+    "text/html", filenames : [], interpreters : [], }, Stylus => { name : "Stylus",
+    r#type : "markup", color : "#ff6347", extensions : [".styl"], aliases : [], tm_scope
+    : "source.stylus", ace_mode : "stylus", language_id : 359u64, codemirror_mode :
+    "stylus", codemirror_mime_type : "text/x-styl", filenames : [], interpreters : [], },
     SubRipText => { name : "SubRip Text", r#type : "data", color : "#9e0101", extensions
     : [".srt"], aliases : [], tm_scope : "text.srt", ace_mode : "text", language_id :
     360u64, filenames : [], interpreters : [], }, SugarSS => { name : "SugarSS", r#type :
@@ -2483,10 +2531,10 @@ define_languages! {
     "source.c", ace_mode : "c_cpp", language_id : 379u64, codemirror_mode : "clike",
     codemirror_mime_type : "text/x-csrc", filenames : [], group : "C", interpreters : [],
     }, Unity3DAsset => { name : "Unity3D Asset", r#type : "data", color : "#222c37",
-    extensions : [".anim", ".asset", ".mask", ".mat", ".meta", ".prefab", ".unity"],
-    aliases : [], tm_scope : "source.yaml", ace_mode : "yaml", language_id : 380u64,
-    codemirror_mode : "yaml", codemirror_mime_type : "text/x-yaml", filenames : [],
-    interpreters : [], }, UnixAssembly => { name : "Unix Assembly", r#type :
+    extensions : [".anim", ".asset", ".mask", ".mat", ".meta", ".prefab", ".unity",
+    ".wlt"], aliases : [], tm_scope : "source.yaml", ace_mode : "yaml", language_id :
+    380u64, codemirror_mode : "yaml", codemirror_mime_type : "text/x-yaml", filenames :
+    [], interpreters : [], }, UnixAssembly => { name : "Unix Assembly", r#type :
     "programming", color : "#000000", extensions : [".s", ".ms"], aliases : ["gas",
     "gnu asm", "unix asm"], tm_scope : "source.x86", ace_mode : "assembly_x86",
     language_id : 120u64, filenames : [], group : "Assembly", interpreters : [], }, Uno
@@ -2539,21 +2587,27 @@ define_languages! {
     codemirror_mode : "verilog", codemirror_mime_type : "text/x-verilog", filenames : [],
     interpreters : [], }, Verse => { name : "Verse", r#type : "programming", color :
     "#518ef8", extensions : [".verse"], aliases : [], tm_scope : "source.verse", ace_mode
-    : "text", language_id : 180832205u64, filenames : [], interpreters : [], },
-    VespaSchemaDefinition => { name : "Vespa Schema Definition", r#type : "data", color :
-    "#61D790", extensions : [".sd"], aliases : ["vespa"], tm_scope :
-    "source.vespaSchema", ace_mode : "text", language_id : 587879709u64, filenames : [],
-    interpreters : [], }, VimHelpFile => { name : "Vim Help File", r#type : "prose",
-    color : "#199f4b", extensions : [".txt"], aliases : ["help", "vimhelp"], tm_scope :
-    "text.vim-help", ace_mode : "text", language_id : 508563686u64, filenames : [],
-    interpreters : [], }, VimSnippet => { name : "Vim Snippet", r#type : "markup", color
-    : "#199f4b", extensions : [".snip", ".snippet", ".snippets"], aliases : ["SnipMate",
-    "UltiSnip", "UltiSnips", "NeoSnippet"], tm_scope : "source.vim-snippet", ace_mode :
-    "text", language_id : 81265970u64, filenames : [], interpreters : [], }, VimScript =>
-    { name : "Vim script", r#type : "programming", color : "#199f4b", extensions :
-    [".vim", ".vba", ".vimrc", ".vmb"], aliases : ["vim", "viml", "nvim", "vimscript"],
-    tm_scope : "source.viml", ace_mode : "text", language_id : 388u64, filenames :
-    [".exrc", ".gvimrc", ".nvimrc", ".vimrc", "_vimrc", "gvimrc", "nvimrc", "vimrc"],
+    : "text", language_id : 180832205u64, filenames : [], interpreters : [], }, Veryl =>
+    { name : "Veryl", r#type : "programming", color : "#27a357", extensions : [".veryl"],
+    aliases : [], tm_scope : "source.veryl", ace_mode : "text", language_id :
+    735748450u64, filenames : [], interpreters : [], }, VespaSchemaDefinition => { name :
+    "Vespa Schema Definition", r#type : "data", color : "#61D790", extensions : [".sd"],
+    aliases : ["vespa"], tm_scope : "source.vespaSchema", ace_mode : "text", language_id
+    : 587879709u64, filenames : [], interpreters : [], }, VimHelpFile => { name :
+    "Vim Help File", r#type : "prose", color : "#199f4b", extensions : [".txt"], aliases
+    : ["help", "vimhelp"], tm_scope : "text.vim-help", ace_mode : "text", language_id :
+    508563686u64, filenames : [], interpreters : [], }, VimSnippet => { name :
+    "Vim Snippet", r#type : "markup", color : "#199f4b", extensions : [".snip",
+    ".snippet", ".snippets"], aliases : ["SnipMate", "UltiSnip", "UltiSnips",
+    "NeoSnippet"], tm_scope : "source.vim-snippet", ace_mode : "text", language_id :
+    81265970u64, filenames : [], interpreters : [], }, VimScript => { name :
+    "Vim script", r#type : "programming", color : "#199f4b", extensions : [".vim",
+    ".vba", ".vimrc", ".vmb"], aliases : ["vim", "viml", "nvim", "vimscript"], tm_scope :
+    "source.viml", ace_mode : "text", language_id : 388u64, filenames : [".exrc",
+    ".gvimrc", ".nvimrc", ".vimrc", "_vimrc", "gvimrc", "nvimrc", "vimrc"], interpreters
+    : [], }, Vim9Script => { name : "Vim9 Script", r#type : "programming", color :
+    "#007030", extensions : [".vim", ".vim9"], aliases : ["vim9", "vim9script"], tm_scope
+    : "source.vim9", ace_mode : "text", language_id : 534204182u64, filenames : [],
     interpreters : [], }, VisualBasicNET => { name : "Visual Basic .NET", r#type :
     "programming", color : "#945db7", extensions : [".vb", ".vbhtml"], aliases :
     ["visual basic", "vbnet", "vb .net", "vb.net"], tm_scope : "source.vbnet", ace_mode :
@@ -2673,9 +2727,9 @@ define_languages! {
     ".shproj", ".slnx", ".srdf", ".storyboard", ".sublime-snippet", ".sw", ".targets",
     ".tml", ".ts", ".tsx", ".typ", ".ui", ".urdf", ".ux", ".vbproj", ".vcxproj",
     ".vsixmanifest", ".vssettings", ".vstemplate", ".vxml", ".wixproj", ".workflow",
-    ".wsdl", ".wsf", ".wxi", ".wxl", ".wxs", ".x3d", ".xacro", ".xaml", ".xib", ".xlf",
-    ".xliff", ".xmi", ".xml.dist", ".xmp", ".xproj", ".xsd", ".xspec", ".xul", ".zcml"],
-    aliases : ["rss", "xsd", "wsdl"], tm_scope : "text.xml", ace_mode : "xml",
+    ".wsb", ".wsdl", ".wsf", ".wxi", ".wxl", ".wxs", ".x3d", ".xacro", ".xaml", ".xib",
+    ".xlf", ".xliff", ".xmi", ".xml.dist", ".xmp", ".xproj", ".xsd", ".xspec", ".xul",
+    ".zcml"], aliases : ["rss", "xsd", "wsdl"], tm_scope : "text.xml", ace_mode : "xml",
     language_id : 399u64, codemirror_mode : "xml", codemirror_mime_type : "text/xml",
     filenames : [".classpath", ".cproject", ".project", "App.config", "NuGet.config",
     "Settings.StyleCop", "Web.Debug.config", "Web.Release.config", "Web.config",
@@ -2775,45 +2829,51 @@ define_languages! {
     : [], }, Edn => { name : "edn", r#type : "data", color : "#000000", extensions :
     [".edn"], aliases : [], tm_scope : "source.clojure", ace_mode : "clojure",
     language_id : 414u64, codemirror_mode : "clojure", codemirror_mime_type :
-    "application/edn", filenames : [], interpreters : [], }, Fish => { name : "fish",
-    r#type : "programming", color : "#4aae47", extensions : [".fish"], aliases : [],
-    tm_scope : "source.fish", ace_mode : "text", language_id : 415u64, filenames : [],
-    group : "Shell", interpreters : ["fish"], }, Hoon => { name : "hoon", r#type :
-    "programming", color : "#00b171", extensions : [".hoon"], aliases : [], tm_scope :
-    "source.hoon", ace_mode : "text", language_id : 560883276u64, filenames : [],
-    interpreters : [], }, ICalendar => { name : "iCalendar", r#type : "data", color :
-    "#ec564c", extensions : [".ics", ".ical"], aliases : ["iCal"], tm_scope :
-    "source.iCalendar", ace_mode : "properties", language_id : 98384424u64,
-    codemirror_mode : "properties", codemirror_mime_type : "text/x-properties", filenames
-    : [], interpreters : [], }, Jq => { name : "jq", r#type : "programming", color :
-    "#c7254e", extensions : [".jq"], aliases : [], tm_scope : "source.jq", ace_mode :
-    "text", language_id : 905371884u64, filenames : [], interpreters : ["gojq", "jaq",
-    "jq", "jqjq", "jqq", "query-json"], }, Kvlang => { name : "kvlang", r#type :
-    "markup", color : "#1da6e0", extensions : [".kv"], aliases : [], tm_scope :
-    "source.python.kivy", ace_mode : "text", language_id : 970675279u64, filenames : [],
-    interpreters : [], }, MIRCScript => { name : "mIRC Script", r#type : "programming",
-    color : "#3d57c3", extensions : [".mrc"], aliases : [], tm_scope : "source.msl",
-    ace_mode : "text", language_id : 517654727u64, filenames : [], interpreters : [], },
-    Mcfunction => { name : "mcfunction", r#type : "programming", color : "#E22837",
-    extensions : [".mcfunction"], aliases : [], tm_scope : "source.mcfunction", ace_mode
-    : "text", language_id : 462488745u64, filenames : [], interpreters : [], }, Mdsvex =>
-    { name : "mdsvex", r#type : "markup", color : "#5f9ea0", extensions : [".svx"],
-    aliases : [], tm_scope : "none", ace_mode : "markdown", language_id : 566198445u64,
-    codemirror_mode : "gfm", codemirror_mime_type : "text/x-gfm", wrap : true, filenames
-    : [], interpreters : [], }, Mupad => { name : "mupad", r#type : "programming", color
-    : "#244963", extensions : [".mu"], aliases : [], tm_scope : "source.mupad", ace_mode
-    : "text", language_id : 416u64, filenames : [], interpreters : [], }, Nanorc => {
-    name : "nanorc", r#type : "data", color : "#2d004d", extensions : [".nanorc"],
-    aliases : [], tm_scope : "source.nanorc", ace_mode : "text", language_id :
-    775996197u64, filenames : [".nanorc", "nanorc"], group : "INI", interpreters : [], },
-    NesC => { name : "nesC", r#type : "programming", color : "#94B0C7", extensions :
-    [".nc"], aliases : [], tm_scope : "source.nesc", ace_mode : "text", language_id :
-    417u64, filenames : [], interpreters : [], }, Ooc => { name : "ooc", r#type :
-    "programming", color : "#b0b77e", extensions : [".ooc"], aliases : [], tm_scope :
-    "source.ooc", ace_mode : "text", language_id : 418u64, filenames : [], interpreters :
-    [], }, PkgConfig => { name : "pkg-config", r#type : "data", color : "#2b5e82",
-    extensions : [".pc", ".pc.in"], aliases : ["pkgconf"], tm_scope : "source.pkgconf",
-    ace_mode : "properties", language_id : 925023573u64, codemirror_mode : "properties",
+    "application/edn", filenames : [], interpreters : [], }, EnvSpec => { name :
+    "env-spec", r#type : "data", color : "#f59956", extensions : [], aliases : [],
+    tm_scope : "source.env-spec", ace_mode : "text", language_id : 124121082u64,
+    filenames : [".env.schema"], interpreters : [], }, Fish => { name : "fish", r#type :
+    "programming", color : "#4aae47", extensions : [".fish"], aliases : [], tm_scope :
+    "source.fish", ace_mode : "text", language_id : 415u64, filenames : [], group :
+    "Shell", interpreters : ["fish"], }, Hoon => { name : "hoon", r#type : "programming",
+    color : "#00b171", extensions : [".hoon"], aliases : [], tm_scope : "source.hoon",
+    ace_mode : "text", language_id : 560883276u64, filenames : [], interpreters : [], },
+    ICalendar => { name : "iCalendar", r#type : "data", color : "#ec564c", extensions :
+    [".ics", ".ical"], aliases : ["iCal"], tm_scope : "source.iCalendar", ace_mode :
+    "properties", language_id : 98384424u64, codemirror_mode : "properties",
+    codemirror_mime_type : "text/x-properties", filenames : [], interpreters : [], }, Jq
+    => { name : "jq", r#type : "programming", color : "#c7254e", extensions : [".jq"],
+    aliases : [], tm_scope : "source.jq", ace_mode : "text", language_id : 905371884u64,
+    filenames : [], interpreters : ["gojq", "jaq", "jq", "jqjq", "jqq", "query-json"], },
+    Kvlang => { name : "kvlang", r#type : "markup", color : "#1da6e0", extensions :
+    [".kv"], aliases : [], tm_scope : "source.python.kivy", ace_mode : "text",
+    language_id : 970675279u64, filenames : [], interpreters : [], }, LsFusion => { name
+    : "lsFusion", r#type : "programming", color : "#2DC1F7", extensions : [".lsf"],
+    aliases : ["lsf"], tm_scope : "source.lsf", ace_mode : "text", language_id :
+    738602892u64, filenames : [], interpreters : [], }, MIRCScript => { name :
+    "mIRC Script", r#type : "programming", color : "#3d57c3", extensions : [".mrc"],
+    aliases : [], tm_scope : "source.msl", ace_mode : "text", language_id : 517654727u64,
+    filenames : [], interpreters : [], }, Mcfunction => { name : "mcfunction", r#type :
+    "programming", color : "#E22837", extensions : [".mcfunction"], aliases : [],
+    tm_scope : "source.mcfunction", ace_mode : "text", language_id : 462488745u64,
+    filenames : [], interpreters : [], }, Mdsvex => { name : "mdsvex", r#type : "markup",
+    color : "#5f9ea0", extensions : [".svx"], aliases : [], tm_scope : "text.html.pfm",
+    ace_mode : "markdown", language_id : 566198445u64, codemirror_mode : "gfm",
+    codemirror_mime_type : "text/x-gfm", wrap : true, filenames : [], interpreters : [],
+    }, Mupad => { name : "mupad", r#type : "programming", color : "#244963", extensions :
+    [".mu"], aliases : [], tm_scope : "source.mupad", ace_mode : "text", language_id :
+    416u64, filenames : [], interpreters : [], }, Nanorc => { name : "nanorc", r#type :
+    "data", color : "#2d004d", extensions : [".nanorc"], aliases : [], tm_scope :
+    "source.nanorc", ace_mode : "text", language_id : 775996197u64, filenames :
+    [".nanorc", "nanorc"], group : "INI", interpreters : [], }, NesC => { name : "nesC",
+    r#type : "programming", color : "#94B0C7", extensions : [".nc"], aliases : [],
+    tm_scope : "source.nesc", ace_mode : "text", language_id : 417u64, filenames : [],
+    interpreters : [], }, Ooc => { name : "ooc", r#type : "programming", color :
+    "#b0b77e", extensions : [".ooc"], aliases : [], tm_scope : "source.ooc", ace_mode :
+    "text", language_id : 418u64, filenames : [], interpreters : [], }, PkgConfig => {
+    name : "pkg-config", r#type : "data", color : "#2b5e82", extensions : [".pc",
+    ".pc.in"], aliases : ["pkgconf"], tm_scope : "source.pkgconf", ace_mode :
+    "properties", language_id : 925023573u64, codemirror_mode : "properties",
     codemirror_mime_type : "text/x-properties", filenames : [], interpreters : [], }, Q
     => { name : "q", r#type : "programming", color : "#0040cd", extensions : [".q"],
     aliases : [], tm_scope : "source.q", ace_mode : "text", language_id : 970539067u64,
@@ -2859,33 +2919,34 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     [Raku::info], ".6pm" => & [Raku::info], ".7" => & [Roff::info, RoffManpage::info],
     ".8" => & [Roff::info, RoffManpage::info], ".8xp" => & [TIProgram::info], ".8xp.txt"
     => & [TIProgram::info], ".9" => & [Roff::info, RoffManpage::info], ".Dsr" => &
-    [VisualBasic60::info], ".JSON-tmLanguage" => & [JSON::info], ".OutJob" => &
-    [AltiumDesigner::info], ".PcbDoc" => & [AltiumDesigner::info], ".PrjPCB" => &
-    [AltiumDesigner::info], ".SchDoc" => & [AltiumDesigner::info], ".TextGrid" => &
-    [TextGrid::info], "._coffee" => & [CoffeeScript::info], "._js" => &
-    [JavaScript::info], "._ls" => & [LiveScript::info], ".a51" => & [Assembly::info],
-    ".abap" => & [ABAP::info], ".abnf" => & [ABNF::info], ".action" => &
-    [ROSInterface::info], ".ada" => & [Ada::info], ".adb" => & [Ada::info], ".adml" => &
-    [XML::info], ".admx" => & [XML::info], ".ado" => & [Stata::info], ".adoc" => &
-    [AsciiDoc::info], ".adp" => & [Tcl::info], ".ads" => & [Ada::info], ".afm" => &
-    [AdobeFontMetrics::info], ".agc" => & [ApolloGuidanceComputer::info], ".agda" => &
-    [Agda::info], ".ah1" => & [AutoHotkey::info], ".ah2" => & [AutoHotkey::info], ".ahk"
-    => & [AutoHotkey::info], ".ahkl" => & [AutoHotkey::info], ".aidl" => & [AIDL::info],
-    ".aj" => & [AspectJ::info], ".ak" => & [Aiken::info], ".al" => & [AL::info,
-    Perl::info], ".aleo" => & [Aleo::info], ".alg" => & [ALGOL::info], ".als" => &
-    [Alloy::info], ".ampl" => & [AMPL::info], ".angelscript" => & [AngelScript::info],
-    ".anim" => & [Unity3DAsset::info], ".ant" => & [XML::info], ".antlers.html" => &
-    [Antlers::info], ".antlers.php" => & [Antlers::info], ".antlers.xml" => &
-    [Antlers::info], ".apacheconf" => & [ApacheConf::info], ".apex" => & [Apex::info],
-    ".apib" => & [APIBlueprint::info], ".apl" => & [APL::info], ".app" => &
-    [Erlang::info], ".app.src" => & [Erlang::info], ".applescript" => &
-    [AppleScript::info], ".arc" => & [Arc::info], ".arpa" => & [DNSZone::info], ".arr" =>
-    & [Pyret::info], ".as" => & [ActionScript::info, AngelScript::info], ".asax" => &
-    [ASPNET::info], ".asc" => & [AGSScript::info, AsciiDoc::info, PublicKey::info],
-    ".asciidoc" => & [AsciiDoc::info], ".ascx" => & [ASPNET::info], ".asd" => &
-    [CommonLisp::info], ".asddls" => & [ABAPCDS::info], ".ash" => & [AGSScript::info,
-    KoLmafiaASH::info], ".ashx" => & [ASPNET::info], ".asl" => & [ASL::info], ".asm" => &
-    [Assembly::info, Motorola68KAssembly::info], ".asmx" => & [ASPNET::info], ".asn" => &
+    [VisualBasic60::info], ".JSON-tmLanguage" => & [JSON::info], ".MODULE.bazel" => &
+    [Starlark::info], ".OutJob" => & [AltiumDesigner::info], ".PcbDoc" => &
+    [AltiumDesigner::info], ".PrjPCB" => & [AltiumDesigner::info], ".SchDoc" => &
+    [AltiumDesigner::info], ".TextGrid" => & [TextGrid::info], "._coffee" => &
+    [CoffeeScript::info], "._js" => & [JavaScript::info], "._ls" => & [LiveScript::info],
+    ".a51" => & [Assembly::info], ".abap" => & [ABAP::info], ".abnf" => & [ABNF::info],
+    ".action" => & [ROSInterface::info], ".ada" => & [Ada::info], ".adb" => &
+    [Ada::info], ".adml" => & [XML::info], ".admx" => & [XML::info], ".ado" => &
+    [Stata::info], ".adoc" => & [AsciiDoc::info], ".adp" => & [Tcl::info], ".ads" => &
+    [Ada::info], ".afm" => & [AdobeFontMetrics::info], ".agc" => &
+    [ApolloGuidanceComputer::info], ".agda" => & [Agda::info], ".ah1" => &
+    [AutoHotkey::info], ".ah2" => & [AutoHotkey::info], ".ahk" => & [AutoHotkey::info],
+    ".ahkl" => & [AutoHotkey::info], ".aidl" => & [AIDL::info], ".aj" => &
+    [AspectJ::info], ".ak" => & [Aiken::info], ".al" => & [AL::info, Perl::info], ".aleo"
+    => & [Aleo::info], ".alg" => & [ALGOL::info], ".als" => & [Alloy::info], ".ampl" => &
+    [AMPL::info], ".angelscript" => & [AngelScript::info], ".anim" => &
+    [Unity3DAsset::info], ".ant" => & [XML::info], ".antlers.html" => & [Antlers::info],
+    ".antlers.php" => & [Antlers::info], ".antlers.xml" => & [Antlers::info],
+    ".apacheconf" => & [ApacheConf::info], ".apex" => & [Apex::info], ".apib" => &
+    [APIBlueprint::info], ".apl" => & [APL::info], ".app" => & [Erlang::info], ".app.src"
+    => & [Erlang::info], ".applescript" => & [AppleScript::info], ".arc" => &
+    [Arc::info], ".arpa" => & [DNSZone::info], ".arr" => & [Pyret::info], ".as" => &
+    [ActionScript::info, AngelScript::info], ".asax" => & [ASPNET::info], ".asc" => &
+    [AGSScript::info, AsciiDoc::info, PublicKey::info], ".asciidoc" => &
+    [AsciiDoc::info], ".ascx" => & [ASPNET::info], ".asd" => & [CommonLisp::info],
+    ".asddls" => & [ABAPCDS::info], ".ash" => & [AGSScript::info, KoLmafiaASH::info],
+    ".ashx" => & [ASPNET::info], ".asl" => & [ASL::info], ".asm" => & [Assembly::info,
+    HLASM::info, Motorola68KAssembly::info], ".asmx" => & [ASPNET::info], ".asn" => &
     [ASN1::info], ".asn1" => & [ASN1::info], ".asp" => & [ClassicASP::info], ".aspx" => &
     [ASPNET::info], ".asset" => & [Unity3DAsset::info], ".astro" => & [Astro::info],
     ".asy" => & [Asymptote::info, LTspiceSymbol::info], ".au3" => & [AutoIt::info],
@@ -2896,9 +2957,9 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     ".axi.erb" => & [NetLinxpERB::info], ".axml" => & [XML::info], ".axs" => &
     [NetLinx::info], ".axs.erb" => & [NetLinxpERB::info], ".b" => & [B::info,
     Brainfuck::info, Limbo::info], ".bal" => & [Ballerina::info], ".baml" => &
-    [BAML::info], ".bas" => & [B4X::info, BASIC::info, FreeBASIC::info, QuickBASIC::info,
-    VBA::info, VisualBasic60::info], ".bash" => & [Shell::info], ".bat" => &
-    [Batchfile::info], ".bats" => & [Shell::info], ".bb" => & [BitBake::info,
+    [BAML::info], ".bas" => & [B4X::info, BASIC::info, BBCBASIC::info, FreeBASIC::info,
+    QuickBASIC::info, VBA::info, VisualBasic60::info], ".bash" => & [Shell::info], ".bat"
+    => & [Batchfile::info], ".bats" => & [Shell::info], ".bb" => & [BitBake::info,
     BlitzBasic::info, Clojure::info], ".bbappend" => & [BitBake::info], ".bbclass" => &
     [BitBake::info], ".bbcode" => & [BBCode::info], ".bbx" => & [TeX::info], ".bdf" => &
     [GlyphBitmapDistributionFormat::info], ".bdy" => & [PLSQL::info], ".be" => &
@@ -2935,144 +2996,146 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     & [Clarity::info], ".click" => & [Click::info], ".clixml" => & [XML::info], ".clj" =>
     & [Clojure::info], ".cljc" => & [Clojure::info], ".cljs" => & [Clojure::info],
     ".cljs.hl" => & [Clojure::info], ".cljscm" => & [Clojure::info], ".cljx" => &
-    [Clojure::info], ".clp" => & [CLIPS::info], ".cls" => & [Apex::info,
-    ObjectScript::info, OpenEdgeABL::info, TeX::info, VBA::info, VisualBasic60::info],
-    ".clue" => & [Clue::info], ".clw" => & [Clarion::info], ".cmake" => & [CMake::info],
-    ".cmake.in" => & [CMake::info], ".cmd" => & [Batchfile::info], ".cmp" => &
-    [GerberImage::info], ".cnc" => & [GCode::info], ".cnf" => & [INI::info], ".cob" => &
-    [COBOL::info], ".cobol" => & [COBOL::info], ".cocci" => & [SmPL::info],
-    ".code-snippets" => & [JSONWithComments::info], ".code-workspace" => &
-    [JSONWithComments::info], ".coffee" => & [CoffeeScript::info], ".coffee.erb" => &
+    [Clojure::info], ".clle" => & [CLLE::info], ".clp" => & [CLIPS::info, CLLE::info],
+    ".cls" => & [Apex::info, ObjectScript::info, OpenEdgeABL::info, TeX::info, VBA::info,
+    VisualBasic60::info], ".clue" => & [Clue::info], ".clw" => & [Clarion::info],
+    ".cmake" => & [CMake::info], ".cmake.in" => & [CMake::info], ".cmd" => &
+    [Batchfile::info], ".cmp" => & [GerberImage::info], ".cnc" => & [GCode::info], ".cnf"
+    => & [INI::info], ".cob" => & [COBOL::info], ".cobol" => & [COBOL::info], ".cocci" =>
+    & [SmPL::info], ".code-snippets" => & [JSONWithComments::info], ".code-workspace" =>
+    & [JSONWithComments::info], ".coffee" => & [CoffeeScript::info], ".coffee.erb" => &
     [CoffeeScript::info], ".coffee.md" => & [LiterateCoffeeScript::info], ".com" => &
-    [DIGITALCommandLanguage::info], ".command" => & [Shell::info], ".conll" => &
-    [CoNLLU::info], ".conllu" => & [CoNLLU::info], ".container" => & [INI::info],
-    ".containerfile" => & [Dockerfile::info], ".cook" => & [Cooklang::info], ".coq" => &
-    [RocqProver::info], ".cp" => & [Cpp::info, ComponentPascal::info], ".cpp" => &
-    [Cpp::info], ".cpp-objdump" => & [CppObjDump::info], ".cppm" => & [Cpp::info],
-    ".cppobjdump" => & [CppObjDump::info], ".cproject" => & [XML::info], ".cps" => &
-    [ComponentPascal::info], ".cpy" => & [COBOL::info], ".cql" => & [CQL::info], ".cr" =>
-    & [Crystal::info], ".crc32" => & [Checksums::info], ".creole" => & [Creole::info],
-    ".cs" => & [Csharp::info, Smalltalk::info], ".cs.pp" => & [Csharp::info], ".csc" => &
-    [GSC::info], ".cscfg" => & [XML::info], ".csd" => & [CsoundDocument::info], ".csdef"
-    => & [XML::info], ".csh" => & [Tcsh::info], ".cshtml" => & [HTMLpRazor::info], ".csl"
-    => & [Kusto::info, XML::info], ".cson" => & [CSON::info], ".csproj" => & [XML::info],
-    ".css" => & [CSS::info], ".csv" => & [CSV::info], ".csx" => & [Csharp::info], ".ct"
-    => & [XML::info], ".ctl" => & [VisualBasic60::info], ".ctp" => & [PHP::info], ".cts"
-    => & [TypeScript::info], ".cu" => & [Cuda::info], ".cue" => & [CUE::info,
-    CueSheet::info], ".cuh" => & [Cuda::info], ".curry" => & [Curry::info], ".cw" => &
-    [Redcode::info], ".cwl" => & [CommonWorkflowLanguage::info], ".cxx" => & [Cpp::info],
-    ".cxx-objdump" => & [CppObjDump::info], ".cy" => & [Cycript::info], ".cylc" => &
-    [Cylc::info], ".cyp" => & [Cypher::info], ".cypher" => & [Cypher::info], ".d" => &
-    [D::info, DTrace::info, Makefile::info], ".d-objdump" => & [DObjDump::info], ".d2" =>
-    & [D2::info], ".dae" => & [COLLADA::info], ".darcspatch" => & [DarcsPatch::info],
+    [DIGITALCommandLanguage::info], ".command" => & [Shell::info], ".compact" => &
+    [Compact::info], ".conll" => & [CoNLLU::info], ".conllu" => & [CoNLLU::info],
+    ".container" => & [INI::info], ".containerfile" => & [Dockerfile::info], ".cook" => &
+    [Cooklang::info], ".coq" => & [RocqProver::info], ".cp" => & [Cpp::info,
+    ComponentPascal::info], ".cpp" => & [Cpp::info], ".cpp-objdump" => &
+    [CppObjDump::info], ".cppm" => & [Cpp::info], ".cppobjdump" => & [CppObjDump::info],
+    ".cproject" => & [XML::info], ".cps" => & [ComponentPascal::info], ".cpy" => &
+    [COBOL::info], ".cql" => & [CQL::info], ".cr" => & [Crystal::info], ".crc32" => &
+    [Checksums::info], ".creole" => & [Creole::info], ".cs" => & [Csharp::info,
+    Smalltalk::info], ".cs.pp" => & [Csharp::info], ".csc" => & [GSC::info], ".cscfg" =>
+    & [XML::info], ".csd" => & [CsoundDocument::info], ".csdef" => & [XML::info], ".csh"
+    => & [Tcsh::info], ".cshtml" => & [HTMLpRazor::info], ".csl" => & [Kusto::info,
+    XML::info], ".cson" => & [CSON::info], ".csproj" => & [XML::info], ".css" => &
+    [CSS::info], ".csv" => & [CSV::info], ".csx" => & [Csharp::info], ".ct" => &
+    [XML::info], ".ctl" => & [VisualBasic60::info], ".ctp" => & [PHP::info], ".cts" => &
+    [TypeScript::info], ".cu" => & [Cuda::info], ".cue" => & [CUE::info, CueSheet::info],
+    ".cuh" => & [Cuda::info], ".curry" => & [Curry::info], ".cw" => & [Redcode::info],
+    ".cwl" => & [CommonWorkflowLanguage::info], ".cxx" => & [Cpp::info], ".cxx-objdump"
+    => & [CppObjDump::info], ".cy" => & [Cycript::info], ".cylc" => & [Cylc::info],
+    ".cyp" => & [Cypher::info], ".cypher" => & [Cypher::info], ".d" => & [D::info,
+    DTrace::info, Makefile::info], ".d-objdump" => & [DObjDump::info], ".d2" => &
+    [D2::info], ".dae" => & [COLLADA::info], ".darcspatch" => & [DarcsPatch::info],
     ".dart" => & [Dart::info], ".das" => & [Daslang::info], ".dats" => & [ATS::info],
-    ".db2" => & [SQLPL::info], ".dcl" => & [Clean::info], ".ddl" => & [PLSQL::info,
-    SQL::info], ".decls" => & [BlitzBasic::info], ".depproj" => & [XML::info], ".desktop"
-    => & [Desktop::info], ".desktop.in" => & [Desktop::info], ".dfm" => & [Pascal::info],
-    ".dfy" => & [Dafny::info], ".dhall" => & [Dhall::info], ".di" => & [D::info], ".diff"
-    => & [Diff::info], ".dircolors" => & [Dircolors::info], ".dita" => & [XML::info],
-    ".ditamap" => & [XML::info], ".ditaval" => & [XML::info], ".djs" => &
-    [Dogescript::info], ".dll.config" => & [XML::info], ".dlm" => & [IDL::info], ".dm" =>
-    & [DM::info], ".do" => & [Stata::info], ".dockerfile" => & [Dockerfile::info], ".dof"
-    => & [INI::info], ".doh" => & [Stata::info], ".dot" => & [GraphvizDOT::info],
-    ".dotsettings" => & [XML::info], ".dpatch" => & [DarcsPatch::info], ".dpr" => &
-    [Pascal::info], ".druby" => & [Mirah::info], ".dsc" => &
-    [DebianPackageControlFile::info, DenizenScript::info], ".dsl" => & [ASL::info],
-    ".dsp" => & [Faust::info, MicrosoftDeveloperStudioProject::info], ".dtx" => &
-    [TeX::info], ".duby" => & [Mirah::info], ".dwl" => & [DataWeave::info], ".dyalog" =>
-    & [APL::info], ".dyl" => & [Dylan::info], ".dylan" => & [Dylan::info], ".dzn" => &
-    [MiniZincData::info], ".e" => & [E::info, Eiffel::info, Euphoria::info], ".eam.fs" =>
-    & [Formatted::info], ".eb" => & [Easybuild::info], ".ebnf" => & [EBNF::info],
-    ".ebuild" => & [GentooEbuild::info], ".ec" => & [EasyCrypt::info, EC::info], ".ecl"
-    => & [ECL::info, ECLiPSe::info], ".eclass" => & [GentooEclass::info], ".eclxml" => &
-    [ECL::info], ".ecr" => & [HTMLpECR::info], ".ect" => & [EJS::info], ".edc" => &
-    [EdjeDataCollection::info], ".edge" => & [Edge::info], ".edgeql" => & [EdgeQL::info],
-    ".editorconfig" => & [EditorConfig::info], ".edn" => & [Edn::info], ".eh" => &
-    [EC::info], ".ejs" => & [EJS::info], ".ejs.t" => & [EJS::info], ".el" => &
-    [EmacsLisp::info], ".eld" => & [EmacsLisp::info], ".eliom" => & [OCaml::info],
-    ".eliomi" => & [OCaml::info], ".elm" => & [Elm::info], ".elv" => & [Elvish::info],
-    ".em" => & [EmberScript::info], ".emacs" => & [EmacsLisp::info], ".emacs.desktop" =>
-    & [EmacsLisp::info], ".emberscript" => & [EmberScript::info], ".eml" => &
-    [EMail::info], ".env" => & [Dotenv::info], ".epj" => & [EcereProjects::info], ".eps"
-    => & [PostScript::info], ".epsi" => & [PostScript::info], ".eq" => & [EQ::info],
-    ".erb" => & [HTMLpERB::info], ".erb.deface" => & [HTMLpERB::info], ".erl" => &
-    [Erlang::info], ".es" => & [Erlang::info, JavaScript::info], ".es6" => &
-    [JavaScript::info], ".escript" => & [Erlang::info], ".esdl" => & [EdgeQL::info],
-    ".ets" => & [ArkTS::info], ".ex" => & [Elixir::info, Euphoria::info], ".exs" => &
-    [Elixir::info], ".eye" => & [Ruby::info], ".f" => & [FilebenchWML::info, Forth::info,
-    Fortran::info], ".f03" => & [FortranFreeForm::info], ".f08" => &
-    [FortranFreeForm::info], ".f77" => & [Fortran::info], ".f90" => &
-    [FortranFreeForm::info], ".f95" => & [FortranFreeForm::info], ".factor" => &
-    [Factor::info], ".fan" => & [Fantom::info], ".fancypack" => & [Fancy::info], ".fbs"
-    => & [FlatBuffers::info], ".fcgi" => & [Lua::info, PHP::info, Perl::info,
-    Python::info, Ruby::info, Shell::info], ".fea" => & [OpenTypeFeatureFile::info],
-    ".feature" => & [Gherkin::info], ".filters" => & [XML::info], ".fir" => &
-    [FIRRTL::info], ".fish" => & [Fish::info], ".flex" => & [JFlex::info], ".flf" => &
-    [FIGletFont::info], ".flix" => & [Flix::info], ".flux" => & [FLUX::info], ".fnc" => &
-    [PLSQL::info], ".fnl" => & [Fennel::info], ".for" => & [Formatted::info, Forth::info,
-    Fortran::info], ".forth" => & [Forth::info], ".fp" => & [GLSL::info], ".fpp" => &
-    [FPP::info, Fortran::info], ".fppi" => & [FPP::info], ".fr" => & [Forth::info,
-    Frege::info, Text::info], ".frag" => & [GLSL::info, JavaScript::info], ".frg" => &
-    [GLSL::info], ".frm" => & [INI::info, VBA::info, VisualBasic60::info], ".frt" => &
-    [Forth::info], ".fs" => & [Fsharp::info, Filterscript::info, Forth::info,
-    GLSL::info], ".fsh" => & [GLSL::info], ".fshader" => & [GLSL::info], ".fsi" => &
-    [Fsharp::info], ".fsproj" => & [XML::info], ".fst" => & [Fstar::info], ".fsti" => &
-    [Fstar::info], ".fsx" => & [Fsharp::info], ".fth" => & [Forth::info], ".ftl" => &
-    [Fluent::info, FreeMarker::info], ".ftlh" => & [FreeMarker::info], ".fun" => &
-    [StandardML::info], ".fut" => & [Futhark::info], ".fx" => & [FLUX::info, HLSL::info],
-    ".fxh" => & [HLSL::info], ".fxml" => & [XML::info], ".fy" => & [Fancy::info], ".g" =>
-    & [GCode::info, GAP::info], ".g4" => & [ANTLR::info], ".gaml" => & [GAML::info],
-    ".gap" => & [GAP::info], ".gawk" => & [Awk::info], ".gbl" => & [GerberImage::info],
-    ".gbo" => & [GerberImage::info], ".gbp" => & [GerberImage::info], ".gbr" => &
-    [GerberImage::info], ".gbs" => & [GerberImage::info], ".gco" => & [GCode::info],
-    ".gcode" => & [GCode::info], ".gd" => & [GAP::info, GDScript::info], ".gdb" => &
-    [GDB::info], ".gdbinit" => & [GDB::info], ".gdnlib" => & [GodotResource::info],
-    ".gdns" => & [GodotResource::info], ".gdshader" => & [GDShader::info], ".gdshaderinc"
-    => & [GDShader::info], ".ged" => & [GEDCOM::info], ".gemspec" => & [Ruby::info],
-    ".geo" => & [GLSL::info], ".geojson" => & [JSON::info], ".geom" => & [GLSL::info],
-    ".gf" => & [GrammaticalFramework::info], ".gi" => & [GAP::info], ".gitconfig" => &
-    [GitConfig::info], ".gitignore" => & [IgnoreList::info], ".gjs" => &
-    [GlimmerJS::info], ".gko" => & [GerberImage::info], ".glade" => & [XML::info],
-    ".gleam" => & [Gleam::info], ".glf" => & [Glyph::info], ".glsl" => & [GLSL::info],
-    ".glslf" => & [GLSL::info], ".glslv" => & [GLSL::info], ".gltf" => & [JSON::info],
-    ".glyphs" => & [OpenStepPropertyList::info], ".gmi" => & [Gemini::info], ".gml" => &
-    [GameMakerLanguage::info, GerberImage::info, GraphModelingLanguage::info, XML::info],
-    ".gms" => & [GAMS::info], ".gmx" => & [XML::info], ".gn" => & [GN::info], ".gni" => &
-    [GN::info], ".gno" => & [Gno::info], ".gnu" => & [Gnuplot::info], ".gnuplot" => &
-    [Gnuplot::info], ".go" => & [Go::info], ".god" => & [Ruby::info], ".gohtml" => &
-    [GoTemplate::info], ".golo" => & [Golo::info], ".goose" => & [Goose::info], ".gotmpl"
-    => & [GoTemplate::info], ".gp" => & [Gnuplot::info], ".gpb" => & [GerberImage::info],
-    ".gpt" => & [GerberImage::info], ".gpx" => & [XML::info], ".gql" => &
-    [GraphQL::info], ".grace" => & [Grace::info], ".gradle" => & [Gradle::info],
-    ".gradle.kts" => & [GradleKotlinDSL::info], ".graphql" => & [GraphQL::info],
-    ".graphqls" => & [GraphQL::info], ".groovy" => & [Groovy::info], ".grt" => &
-    [Groovy::info], ".grxml" => & [XML::info], ".gs" => & [GLSL::info, Genie::info,
-    Gosu::info, JavaScript::info], ".gsc" => & [GSC::info], ".gsh" => & [GSC::info],
-    ".gshader" => & [GLSL::info], ".gsp" => & [GroovyServerPages::info], ".gst" => &
-    [Gosu::info, XML::info], ".gsx" => & [Gosu::info], ".gtkrc" => & [GtkRC::info],
-    ".gtl" => & [GerberImage::info], ".gto" => & [GerberImage::info], ".gtp" => &
-    [GerberImage::info], ".gtpl" => & [Groovy::info], ".gts" => & [GerberImage::info,
-    GlimmerTS::info], ".gv" => & [GraphvizDOT::info], ".gvy" => & [Groovy::info], ".gyp"
-    => & [Python::info], ".gypi" => & [Python::info], ".h" => & [C::info, Cpp::info,
-    ObjectiveC::info], ".h++" => & [Cpp::info], ".h.in" => & [C::info], ".ha" => &
-    [Hare::info], ".hack" => & [Hack::info], ".haml" => & [Haml::info], ".haml.deface" =>
-    & [Haml::info], ".handlebars" => & [Handlebars::info], ".har" => & [JSON::info],
-    ".hats" => & [ATS::info], ".hb" => & [Harbour::info], ".hbs" => & [Handlebars::info],
-    ".hc" => & [HolyC::info], ".hcl" => & [HCL::info], ".heex" => & [HTMLpEEX::info],
-    ".hexpat" => & [ImHexPatternLanguage::info], ".hh" => & [Cpp::info, Hack::info],
-    ".hhi" => & [Hack::info], ".hic" => & [Clojure::info], ".hip" => & [HIP::info],
-    ".hlean" => & [Lean::info], ".hlsl" => & [HLSL::info], ".hlsli" => & [HLSL::info],
-    ".hocon" => & [HOCON::info], ".hoon" => & [Hoon::info], ".hpp" => & [Cpp::info],
-    ".hqf" => & [SQF::info], ".hql" => & [HiveQL::info], ".hrl" => & [Erlang::info],
-    ".hs" => & [Haskell::info], ".hs-boot" => & [Haskell::info], ".hsc" => &
-    [Haskell::info], ".hta" => & [HTML::info], ".htm" => & [HTML::info], ".html" => &
-    [Ecmarkup::info, HTML::info], ".html.eex" => & [HTMLpEEX::info], ".html.hl" => &
-    [HTML::info], ".html.tmpl" => & [GoTemplate::info], ".http" => & [HTTP::info],
-    ".hujson" => & [JSONWithComments::info], ".hurl" => & [Hurl::info], ".hx" => &
-    [Haxe::info], ".hxml" => & [HXML::info], ".hxsl" => & [Haxe::info], ".hxx" => &
-    [Cpp::info], ".hy" => & [Hy::info], ".hzp" => & [XML::info], ".i" => &
-    [Assembly::info, Motorola68KAssembly::info, SWIG::info], ".i3" => & [Modula3::info],
-    ".i7x" => & [Inform7::info], ".ical" => & [ICalendar::info], ".ice" => & [JSON::info,
+    ".dax" => & [DAX::info], ".db2" => & [SQLPL::info], ".dcl" => & [Clean::info], ".ddl"
+    => & [PLSQL::info, SQL::info], ".decls" => & [BlitzBasic::info], ".depproj" => &
+    [XML::info], ".desktop" => & [Desktop::info], ".desktop.in" => & [Desktop::info],
+    ".dfm" => & [Pascal::info], ".dfy" => & [Dafny::info], ".dhall" => & [Dhall::info],
+    ".di" => & [D::info], ".diff" => & [Diff::info], ".dircolors" => & [Dircolors::info],
+    ".dita" => & [XML::info], ".ditamap" => & [XML::info], ".ditaval" => & [XML::info],
+    ".djs" => & [Dogescript::info], ".dll.config" => & [XML::info], ".dlm" => &
+    [IDL::info], ".dm" => & [DM::info], ".dml" => & [DeviceModelingLanguage::info], ".do"
+    => & [Stata::info], ".dockerfile" => & [Dockerfile::info], ".dof" => & [INI::info],
+    ".doh" => & [Stata::info], ".dot" => & [GraphvizDOT::info], ".dotsettings" => &
+    [XML::info], ".dpatch" => & [DarcsPatch::info], ".dpr" => & [Pascal::info], ".druby"
+    => & [Mirah::info], ".dsc" => & [DebianPackageControlFile::info,
+    DenizenScript::info], ".dsl" => & [ASL::info], ".dsp" => & [Faust::info,
+    MicrosoftDeveloperStudioProject::info], ".dtx" => & [TeX::info], ".duby" => &
+    [Mirah::info], ".dwl" => & [DataWeave::info], ".dyalog" => & [APL::info], ".dyl" => &
+    [Dylan::info], ".dylan" => & [Dylan::info], ".dzn" => & [MiniZincData::info], ".e" =>
+    & [E::info, Eiffel::info, Euphoria::info], ".eam.fs" => & [Formatted::info], ".eb" =>
+    & [Easybuild::info], ".ebnf" => & [EBNF::info], ".ebuild" => & [GentooEbuild::info],
+    ".ec" => & [EasyCrypt::info, EC::info], ".ecl" => & [ECL::info, ECLiPSe::info],
+    ".eclass" => & [GentooEclass::info], ".eclxml" => & [ECL::info], ".ecr" => &
+    [HTMLpECR::info], ".ect" => & [EJS::info], ".edc" => & [EdjeDataCollection::info],
+    ".edge" => & [Edge::info], ".edgeql" => & [EdgeQL::info], ".editorconfig" => &
+    [EditorConfig::info], ".edn" => & [Edn::info], ".eh" => & [EC::info], ".ejs" => &
+    [EJS::info], ".ejs.t" => & [EJS::info], ".el" => & [EmacsLisp::info], ".eld" => &
+    [EmacsLisp::info], ".eliom" => & [OCaml::info], ".eliomi" => & [OCaml::info], ".elm"
+    => & [Elm::info], ".elv" => & [Elvish::info], ".em" => & [EmberScript::info],
+    ".emacs" => & [EmacsLisp::info], ".emacs.desktop" => & [EmacsLisp::info],
+    ".emberscript" => & [EmberScript::info], ".eml" => & [EMail::info], ".env" => &
+    [Dotenv::info], ".epj" => & [EcereProjects::info], ".eps" => & [PostScript::info],
+    ".epsi" => & [PostScript::info], ".eq" => & [EQ::info], ".erb" => & [HTMLpERB::info],
+    ".erb.deface" => & [HTMLpERB::info], ".erl" => & [Erlang::info], ".es" => &
+    [Erlang::info, JavaScript::info], ".es6" => & [JavaScript::info], ".escript" => &
+    [Erlang::info], ".esdl" => & [EdgeQL::info], ".ets" => & [ArkTS::info], ".ex" => &
+    [Elixir::info, Euphoria::info], ".exs" => & [Elixir::info], ".eye" => & [Ruby::info],
+    ".f" => & [FilebenchWML::info, Forth::info, Fortran::info], ".f03" => &
+    [FortranFreeForm::info], ".f08" => & [FortranFreeForm::info], ".f77" => &
+    [Fortran::info], ".f90" => & [FortranFreeForm::info], ".f95" => &
+    [FortranFreeForm::info], ".factor" => & [Factor::info], ".fan" => & [Fantom::info],
+    ".fancypack" => & [Fancy::info], ".fbs" => & [FlatBuffers::info], ".fcgi" => &
+    [Lua::info, PHP::info, Perl::info, Python::info, Ruby::info, Shell::info], ".fea" =>
+    & [OpenTypeFeatureFile::info], ".feature" => & [Gherkin::info], ".filters" => &
+    [XML::info], ".fir" => & [FIRRTL::info], ".fish" => & [Fish::info], ".flex" => &
+    [JFlex::info], ".flf" => & [FIGletFont::info], ".flix" => & [Flix::info], ".flux" =>
+    & [FLUX::info], ".fnc" => & [PLSQL::info], ".fnl" => & [Fennel::info], ".for" => &
+    [Formatted::info, Forth::info, Fortran::info], ".forth" => & [Forth::info], ".fp" =>
+    & [GLSL::info], ".fpp" => & [FPP::info, Fortran::info], ".fppi" => & [FPP::info],
+    ".fr" => & [Forth::info, Frege::info, Text::info], ".frag" => & [GLSL::info,
+    JavaScript::info], ".frg" => & [GLSL::info], ".frm" => & [INI::info, VBA::info,
+    VisualBasic60::info], ".frt" => & [Forth::info], ".fs" => & [Fsharp::info,
+    Filterscript::info, Forth::info, GLSL::info], ".fsh" => & [GLSL::info], ".fshader" =>
+    & [GLSL::info], ".fsi" => & [Fsharp::info], ".fsproj" => & [XML::info], ".fst" => &
+    [Fstar::info], ".fsti" => & [Fstar::info], ".fsx" => & [Fsharp::info], ".fth" => &
+    [Forth::info], ".ftl" => & [Fluent::info, FreeMarker::info], ".ftlh" => &
+    [FreeMarker::info], ".fun" => & [StandardML::info], ".fut" => & [Futhark::info],
+    ".fx" => & [FLUX::info, HLSL::info], ".fxh" => & [HLSL::info], ".fxml" => &
+    [XML::info], ".fy" => & [Fancy::info], ".g" => & [GCode::info, GAP::info], ".g4" => &
+    [ANTLR::info], ".gaml" => & [GAML::info], ".gap" => & [GAP::info], ".gawk" => &
+    [Awk::info], ".gbl" => & [GerberImage::info], ".gbo" => & [GerberImage::info], ".gbp"
+    => & [GerberImage::info], ".gbr" => & [GerberImage::info], ".gbs" => &
+    [GerberImage::info], ".gco" => & [GCode::info], ".gcode" => & [GCode::info], ".gd" =>
+    & [GAP::info, GDScript::info], ".gdb" => & [GDB::info], ".gdbinit" => & [GDB::info],
+    ".gdnlib" => & [GodotResource::info], ".gdns" => & [GodotResource::info], ".gdshader"
+    => & [GDShader::info], ".gdshaderinc" => & [GDShader::info], ".ged" => &
+    [GEDCOM::info], ".gemspec" => & [Ruby::info], ".geo" => & [GLSL::info], ".geojson" =>
+    & [JSON::info], ".geom" => & [GLSL::info], ".gf" => & [GrammaticalFramework::info],
+    ".gi" => & [GAP::info], ".gitconfig" => & [GitConfig::info], ".gitignore" => &
+    [IgnoreList::info], ".gjs" => & [GlimmerJS::info], ".gko" => & [GerberImage::info],
+    ".glade" => & [XML::info], ".gleam" => & [Gleam::info], ".glf" => & [Glyph::info],
+    ".glsl" => & [GLSL::info], ".glslf" => & [GLSL::info], ".glslv" => & [GLSL::info],
+    ".gltf" => & [JSON::info], ".glyphs" => & [OpenStepPropertyList::info], ".gmi" => &
+    [Gemini::info], ".gml" => & [GameMakerLanguage::info, GerberImage::info,
+    GraphModelingLanguage::info, XML::info], ".gms" => & [GAMS::info], ".gmx" => &
+    [XML::info], ".gn" => & [GN::info], ".gni" => & [GN::info], ".gno" => & [Gno::info],
+    ".gnu" => & [Gnuplot::info], ".gnuplot" => & [Gnuplot::info], ".go" => & [Go::info],
+    ".god" => & [Ruby::info], ".gohtml" => & [GoTemplate::info], ".golo" => &
+    [Golo::info], ".goose" => & [Goose::info], ".gotmpl" => & [GoTemplate::info], ".gp"
+    => & [Gnuplot::info], ".gpb" => & [GerberImage::info], ".gpt" => &
+    [GerberImage::info], ".gpx" => & [XML::info], ".gql" => & [GraphQL::info], ".grace"
+    => & [Grace::info], ".gradle" => & [Gradle::info], ".gradle.kts" => &
+    [GradleKotlinDSL::info], ".graphql" => & [GraphQL::info], ".graphqls" => &
+    [GraphQL::info], ".groovy" => & [Groovy::info], ".grt" => & [Groovy::info], ".grxml"
+    => & [XML::info], ".gs" => & [GLSL::info, Genie::info, Gosu::info, JavaScript::info],
+    ".gsc" => & [GSC::info], ".gsh" => & [GSC::info], ".gshader" => & [GLSL::info],
+    ".gsp" => & [GroovyServerPages::info], ".gst" => & [Gosu::info, XML::info], ".gsx" =>
+    & [Gosu::info], ".gtkrc" => & [GtkRC::info], ".gtl" => & [GerberImage::info], ".gto"
+    => & [GerberImage::info], ".gtp" => & [GerberImage::info], ".gtpl" => &
+    [Groovy::info], ".gts" => & [GerberImage::info, GlimmerTS::info], ".gv" => &
+    [GraphvizDOT::info], ".gvy" => & [Groovy::info], ".gyp" => & [Python::info], ".gypi"
+    => & [Python::info], ".h" => & [C::info, Cpp::info, ObjectiveC::info], ".h++" => &
+    [Cpp::info], ".h.in" => & [C::info], ".ha" => & [Hare::info], ".hack" => &
+    [Hack::info], ".haml" => & [Haml::info], ".haml.deface" => & [Haml::info],
+    ".handlebars" => & [Handlebars::info], ".har" => & [JSON::info], ".hats" => &
+    [ATS::info], ".hb" => & [Harbour::info], ".hbs" => & [Handlebars::info], ".hc" => &
+    [HolyC::info], ".hcl" => & [HCL::info], ".heex" => & [HTMLpEEX::info], ".hexpat" => &
+    [ImHexPatternLanguage::info], ".hh" => & [Cpp::info, Hack::info], ".hhi" => &
+    [Hack::info], ".hic" => & [Clojure::info], ".hip" => & [HIP::info], ".hlean" => &
+    [Lean::info], ".hlsl" => & [HLSL::info], ".hlsli" => & [HLSL::info], ".hocon" => &
+    [HOCON::info], ".hoon" => & [Hoon::info], ".hpp" => & [Cpp::info], ".hqf" => &
+    [SQF::info], ".hql" => & [HiveQL::info], ".hrl" => & [Erlang::info], ".hs" => &
+    [Haskell::info], ".hs-boot" => & [Haskell::info], ".hsc" => & [Haskell::info], ".hta"
+    => & [HTML::info], ".htm" => & [HTML::info], ".html" => & [Ecmarkup::info,
+    HTML::info], ".html.eex" => & [HTMLpEEX::info], ".html.hl" => & [HTML::info],
+    ".html.tmpl" => & [GoTemplate::info], ".http" => & [HTTP::info], ".hujson" => &
+    [JSONWithComments::info], ".hurl" => & [Hurl::info], ".hx" => & [Haxe::info], ".hxml"
+    => & [HXML::info], ".hxsl" => & [Haxe::info], ".hxx" => & [Cpp::info], ".hy" => &
+    [Hy::info], ".hzp" => & [XML::info], ".i" => & [Assembly::info,
+    Motorola68KAssembly::info, SWIG::info], ".i3" => & [Modula3::info], ".i7x" => &
+    [Inform7::info], ".ical" => & [ICalendar::info], ".ice" => & [JSON::info,
     Slice::info], ".iced" => & [CoffeeScript::info], ".icl" => & [Clean::info], ".icls"
     => & [XML::info], ".ics" => & [ICalendar::info], ".idc" => & [C::info], ".idr" => &
     [Idris::info], ".ifc" => & [IFC::info], ".ig" => & [Modula3::info], ".ihlp" => &
@@ -3132,19 +3195,20 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     ".logtalk" => & [Logtalk::info], ".lol" => & [LOLCODE::info], ".lookml" => &
     [LookML::info], ".lp" => & [AnswerSetProgramming::info, Lambdapi::info,
     LinearProgramming::info], ".lpr" => & [Pascal::info], ".ls" => & [LiveScript::info,
-    LoomScript::info], ".lsl" => & [LSL::info], ".lslp" => & [LSL::info], ".lsp" => &
-    [CommonLisp::info, NewLisp::info], ".ltx" => & [TeX::info], ".lua" => & [Lua::info],
-    ".luau" => & [Luau::info], ".lvclass" => & [LabVIEW::info], ".lvlib" => &
-    [LabVIEW::info], ".lvproj" => & [LabVIEW::info], ".ly" => & [LilyPond::info], ".m" =>
-    & [Limbo::info, M::info, MATLAB::info, MUF::info, Mercury::info, ObjectiveC::info,
-    WolframLanguage::info], ".m2" => & [Macaulay2::info], ".m3" => & [Modula3::info],
-    ".m3u" => & [M3U::info], ".m3u8" => & [M3U::info], ".m4" => & [M4::info,
-    M4Sugar::info], ".ma" => & [WolframLanguage::info], ".mak" => & [Makefile::info],
-    ".make" => & [Makefile::info], ".makefile" => & [Makefile::info], ".mako" => &
-    [Mako::info], ".man" => & [Roff::info, RoffManpage::info], ".mao" => & [Mako::info],
-    ".markdown" => & [Markdown::info], ".marko" => & [Marko::info], ".mask" => &
-    [Mask::info, Unity3DAsset::info], ".mat" => & [Unity3DAsset::info], ".mata" => &
-    [Stata::info], ".matah" => & [Stata::info], ".mathematica" => &
+    LoomScript::info], ".lsf" => & [LumericalScript::info, LsFusion::info], ".lsl" => &
+    [LSL::info], ".lslp" => & [LSL::info], ".lsp" => & [CommonLisp::info, NewLisp::info],
+    ".ltx" => & [TeX::info], ".lua" => & [Lua::info], ".luau" => & [Luau::info],
+    ".lvclass" => & [LabVIEW::info], ".lvlib" => & [LabVIEW::info], ".lvproj" => &
+    [LabVIEW::info], ".ly" => & [LilyPond::info], ".m" => & [Limbo::info, M::info,
+    MATLAB::info, MUF::info, Mercury::info, ObjectiveC::info, WolframLanguage::info],
+    ".m2" => & [Macaulay2::info], ".m3" => & [Modula3::info], ".m3u" => & [M3U::info],
+    ".m3u8" => & [M3U::info], ".m4" => & [M4::info, M4Sugar::info], ".ma" => &
+    [WolframLanguage::info], ".mak" => & [Makefile::info], ".make" => & [Makefile::info],
+    ".makefile" => & [Makefile::info], ".mako" => & [Mako::info], ".man" => &
+    [Roff::info, RoffManpage::info], ".mao" => & [Mako::info], ".maple" => &
+    [Maple::info], ".markdown" => & [Markdown::info], ".marko" => & [Marko::info],
+    ".mask" => & [Mask::info, Unity3DAsset::info], ".mat" => & [Unity3DAsset::info],
+    ".mata" => & [Stata::info], ".matah" => & [Stata::info], ".mathematica" => &
     [WolframLanguage::info], ".matlab" => & [MATLAB::info], ".mawk" => & [Awk::info],
     ".maxhelp" => & [Max::info], ".maxpat" => & [Max::info], ".maxproj" => & [Max::info],
     ".mbox" => & [EMail::info], ".mbt" => & [MoonBit::info], ".mc" => & [M4::info,
@@ -3157,28 +3221,28 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     ".me" => & [Roff::info], ".mediawiki" => & [Wikitext::info], ".mermaid" => &
     [Mermaid::info], ".meta" => & [Unity3DAsset::info], ".meta4" => & [XML::info],
     ".metal" => & [Metal::info], ".metta" => & [MeTTa::info], ".mf" => &
-    [METAFONT::info], ".mg" => & [Modula3::info], ".minid" => & [MiniD::info], ".mint" =>
-    & [Mint::info], ".mir" => & [YAML::info], ".mirah" => & [Mirah::info], ".mjml" => &
-    [XML::info], ".mjs" => & [JavaScript::info], ".mk" => & [Makefile::info], ".mkd" => &
-    [Markdown::info], ".mkdn" => & [Markdown::info], ".mkdown" => & [Markdown::info],
-    ".mkfile" => & [Makefile::info], ".mkii" => & [TeX::info], ".mkiv" => & [TeX::info],
-    ".mkvi" => & [TeX::info], ".ml" => & [OCaml::info, StandardML::info], ".ml4" => &
-    [OCaml::info], ".mli" => & [OCaml::info], ".mligo" => & [CameLIGO::info], ".mlir" =>
-    & [MLIR::info], ".mll" => & [OCaml::info], ".mly" => & [OCaml::info], ".mm" => &
-    [ObjectiveCpp::info, XML::info], ".mmd" => & [Mermaid::info], ".mmk" => &
-    [ModuleManagementSystem::info], ".mms" => & [ModuleManagementSystem::info], ".mo" =>
-    & [Modelica::info, Motoko::info], ".mod" => & [AMPL::info, LinuxKernelModule::info,
-    Modula2::info, NMODL::info, XML::info], ".mojo" => & [Mojo::info, XML::info],
-    ".monkey" => & [Monkey::info], ".monkey2" => & [Monkey::info], ".moo" => &
-    [Mercury::info, Moocode::info], ".moon" => & [MoonScript::info], ".mount" => &
-    [INI::info], ".move" => & [MoveLang::info], ".mp" => & [MetaPost::info], ".mpl" => &
-    [JetBrainsMPS::info], ".mps" => & [JetBrainsMPS::info,
-    MathematicalProgrammingSystem::info], ".mq4" => & [MQL4::info], ".mq5" => &
-    [MQL5::info], ".mqh" => & [MQL4::info, MQL5::info], ".mrc" => & [MIRCScript::info],
-    ".ms" => & [MAXScript::info, MiniScript::info, Roff::info, UnixAssembly::info],
-    ".msd" => & [JetBrainsMPS::info], ".msg" => & [OMNeTppMSG::info, ROSInterface::info],
-    ".mspec" => & [Ruby::info], ".mss" => & [CartoCSS::info], ".mt" => &
-    [WolframLanguage::info], ".mtl" => & [WavefrontMaterial::info], ".mtml" => &
+    [METAFONT::info], ".mg" => & [Modula3::info], ".mill" => & [Scala::info], ".minid" =>
+    & [MiniD::info], ".mint" => & [Mint::info], ".mir" => & [YAML::info], ".mirah" => &
+    [Mirah::info], ".mjml" => & [XML::info], ".mjs" => & [JavaScript::info], ".mk" => &
+    [Makefile::info], ".mkd" => & [Markdown::info], ".mkdn" => & [Markdown::info],
+    ".mkdown" => & [Markdown::info], ".mkfile" => & [Makefile::info], ".mkii" => &
+    [TeX::info], ".mkiv" => & [TeX::info], ".mkvi" => & [TeX::info], ".ml" => &
+    [OCaml::info, StandardML::info], ".ml4" => & [OCaml::info], ".mli" => &
+    [OCaml::info], ".mligo" => & [CameLIGO::info], ".mlir" => & [MLIR::info], ".mll" => &
+    [OCaml::info], ".mly" => & [OCaml::info], ".mm" => & [ObjectiveCpp::info, XML::info],
+    ".mmd" => & [Mermaid::info], ".mmk" => & [ModuleManagementSystem::info], ".mms" => &
+    [ModuleManagementSystem::info], ".mo" => & [Modelica::info, Motoko::info], ".mod" =>
+    & [AMPL::info, LinuxKernelModule::info, Modula2::info, NMODL::info, XML::info],
+    ".mojo" => & [Mojo::info, XML::info], ".monkey" => & [Monkey::info], ".monkey2" => &
+    [Monkey::info], ".moo" => & [Mercury::info, Moocode::info], ".moon" => &
+    [MoonScript::info], ".mount" => & [INI::info], ".move" => & [MoveLang::info], ".mp"
+    => & [MetaPost::info], ".mpl" => & [JetBrainsMPS::info, Maple::info], ".mps" => &
+    [JetBrainsMPS::info, MathematicalProgrammingSystem::info], ".mq4" => & [MQL4::info],
+    ".mq5" => & [MQL5::info], ".mqh" => & [MQL4::info, MQL5::info], ".mrc" => &
+    [MIRCScript::info], ".ms" => & [MAXScript::info, MiniScript::info, Roff::info,
+    UnixAssembly::info], ".msd" => & [JetBrainsMPS::info], ".msg" => & [OMNeTppMSG::info,
+    ROSInterface::info], ".mspec" => & [Ruby::info], ".mss" => & [CartoCSS::info], ".mt"
+    => & [WolframLanguage::info], ".mtl" => & [WavefrontMaterial::info], ".mtml" => &
     [MTML::info], ".mts" => & [TypeScript::info], ".mu" => & [Mupad::info], ".mud" => &
     [ZIL::info], ".muf" => & [MUF::info], ".mumps" => & [M::info], ".muse" => &
     [Muse::info], ".mustache" => & [Mustache::info], ".mxml" => & [XML::info], ".mxt" =>
@@ -3228,10 +3292,11 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     [PHP::info], ".php4" => & [PHP::info], ".php5" => & [PHP::info], ".phps" => &
     [PHP::info], ".phpt" => & [PHP::info], ".phtml" => & [HTMLpPHP::info], ".pic" => &
     [Pic::info], ".pig" => & [PigLatin::info], ".pike" => & [Pike::info], ".pir" => &
-    [ParrotInternalRepresentation::info], ".pkb" => & [PLSQL::info], ".pkgproj" => &
-    [XML::info], ".pkl" => & [Pickle::info, Pkl::info], ".pks" => & [PLSQL::info], ".pl"
-    => & [Perl::info, Prolog::info, Raku::info], ".pl6" => & [Raku::info], ".plantuml" =>
-    & [PlantUML::info], ".plb" => & [PLSQL::info], ".plist" => &
+    [ParrotInternalRepresentation::info], ".pkb" => & [PLSQL::info], ".pkg" => &
+    [DataFlex::info], ".pkgproj" => & [XML::info], ".pkl" => & [Pickle::info, Pkl::info],
+    ".pks" => & [PLSQL::info], ".pl" => & [Perl::info, Prolog::info, Raku::info], ".pl1"
+    => & [PLI::info], ".pl6" => & [Raku::info], ".plantuml" => & [PlantUML::info], ".plb"
+    => & [PLSQL::info], ".pli" => & [PLI::info], ".plist" => &
     [OpenStepPropertyList::info, XMLPropertyList::info], ".plot" => & [Gnuplot::info],
     ".pls" => & [PLSQL::info], ".plsql" => & [PLSQL::info], ".plt" => & [Gnuplot::info,
     Prolog::info], ".pluginspec" => & [Ruby::info, XML::info], ".plx" => & [Perl::info],
@@ -3296,73 +3361,73 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     [XML::info], ".rst" => & [ReStructuredText::info], ".rst.txt" => &
     [ReStructuredText::info], ".rsx" => & [R::info], ".rtf" => & [RichTextFormat::info],
     ".ru" => & [Ruby::info], ".ruby" => & [Ruby::info], ".rviz" => & [YAML::info], ".s"
-    => & [Assembly::info, Motorola68KAssembly::info, UnixAssembly::info], ".sage" => &
-    [Sage::info], ".sagews" => & [Sage::info], ".sail" => & [Sail::info], ".sarif" => &
-    [JSON::info], ".sas" => & [SAS::info], ".sass" => & [Sass::info], ".sats" => &
-    [ATS::info], ".sbatch" => & [Shell::info], ".sbt" => & [Scala::info], ".sc" => &
-    [Scala::info, SuperCollider::info], ".scad" => & [OpenSCAD::info], ".scala" => &
-    [Scala::info], ".scaml" => & [Scaml::info], ".scd" => & [Markdown::info,
-    SuperCollider::info], ".sce" => & [Scilab::info], ".scenic" => & [Scenic::info],
-    ".sch" => & [Eagle::info, KiCadSchematic::info, Scheme::info, XML::info], ".sci" => &
-    [Scilab::info], ".scm" => & [Scheme::info, TreeSitterQuery::info], ".sco" => &
-    [CsoundScore::info], ".scpt" => & [AppleScript::info], ".scrbl" => & [Racket::info],
-    ".scss" => & [SCSS::info], ".scxml" => & [XML::info], ".sd" => &
-    [VespaSchemaDefinition::info], ".sdc" => & [Tcl::info], ".sed" => & [Sed::info],
-    ".self" => & [_Self::info], ".service" => & [INI::info], ".sexp" => &
-    [CommonLisp::info], ".sfd" => & [SplineFontDatabase::info], ".sfproj" => &
-    [XML::info], ".sfv" => & [SimpleFileVerification::info], ".sh" => & [Shell::info],
-    ".sh-session" => & [ShellSession::info], ".sh.in" => & [Shell::info], ".sha1" => &
-    [Checksums::info], ".sha2" => & [Checksums::info], ".sha224" => & [Checksums::info],
-    ".sha256" => & [Checksums::info], ".sha256sum" => & [Checksums::info], ".sha3" => &
-    [Checksums::info], ".sha384" => & [Checksums::info], ".sha512" => &
-    [Checksums::info], ".shader" => & [GLSL::info, ShaderLab::info], ".shen" => &
-    [Shen::info], ".shproj" => & [XML::info], ".sieve" => & [Sieve::info], ".sig" => &
-    [StandardML::info], ".sip" => & [QuartusSimulationIP::info, SIP::info], ".sj" => &
-    [ObjectiveJ::info], ".sjs" => & [JavaScript::info], ".sl" => & [Slash::info],
-    ".slang" => & [Slang::info], ".sld" => & [Scheme::info], ".slim" => & [Slim::info],
-    ".slint" => & [Slint::info], ".sln" => & [MicrosoftVisualStudioSolution::info],
-    ".slnlaunch" => & [JSON::info], ".slnx" => & [XML::info], ".sls" => & [Salt::info,
-    Scheme::info], ".slurm" => & [Shell::info], ".sma" => & [Pawn::info], ".smali" => &
-    [Smali::info], ".smithy" => & [Smithy::info], ".smk" => & [Snakemake::info], ".sml"
-    => & [StandardML::info], ".smt" => & [SMT::info], ".smt2" => & [SMT::info],
-    ".snakefile" => & [Snakemake::info], ".snap" => & [JestSnapshot::info], ".snip" => &
-    [VimSnippet::info], ".snippet" => & [VimSnippet::info], ".snippets" => &
-    [VimSnippet::info], ".socket" => & [INI::info], ".sol" => & [GerberImage::info,
-    Solidity::info], ".soy" => & [ClosureTemplates::info], ".sp" => & [SourcePawn::info],
-    ".sparql" => & [SPARQL::info], ".spc" => & [PLSQL::info], ".spec" => & [Python::info,
-    RPMSpec::info, Ruby::info], ".spin" => & [PropellerSpin::info], ".sps" => &
-    [Scheme::info], ".sqf" => & [SQF::info], ".sql" => & [PLSQL::info, PLpgSQL::info,
-    SQL::info, SQLPL::info, TSQL::info], ".sqlrpgle" => & [RPGLE::info], ".sra" => &
-    [PowerBuilder::info], ".srdf" => & [XML::info], ".srt" => & [SRecodeTemplate::info,
-    SubRipText::info], ".sru" => & [PowerBuilder::info], ".srv" => &
-    [ROSInterface::info], ".srw" => & [PowerBuilder::info], ".ss" => & [Scheme::info],
-    ".ssjs" => & [JavaScript::info], ".sss" => & [SugarSS::info], ".st" => &
-    [Smalltalk::info, StringTemplate::info], ".stTheme" => & [XMLPropertyList::info],
-    ".stan" => & [Stan::info], ".star" => & [STAR::info, Starlark::info], ".step" => &
-    [STEP::info], ".sthlp" => & [Stata::info], ".stl" => & [STL::info], ".ston" => &
-    [STON::info], ".story" => & [Gherkin::info], ".storyboard" => & [XML::info], ".stp"
-    => & [STEP::info], ".sty" => & [TeX::info], ".styl" => & [Stylus::info],
-    ".sublime-build" => & [JSONWithComments::info], ".sublime-color-scheme" => &
-    [JSONWithComments::info], ".sublime-commands" => & [JSONWithComments::info],
-    ".sublime-completions" => & [JSONWithComments::info], ".sublime-keymap" => &
-    [JSONWithComments::info], ".sublime-macro" => & [JSONWithComments::info],
-    ".sublime-menu" => & [JSONWithComments::info], ".sublime-mousemap" => &
-    [JSONWithComments::info], ".sublime-project" => & [JSONWithComments::info],
-    ".sublime-settings" => & [JSONWithComments::info], ".sublime-snippet" => &
-    [XML::info], ".sublime-syntax" => & [YAML::info], ".sublime-theme" => &
-    [JSONWithComments::info], ".sublime-workspace" => & [JSONWithComments::info],
-    ".sublime_metrics" => & [JSONWithComments::info], ".sublime_session" => &
-    [JSONWithComments::info], ".surql" => & [SurrealQL::info], ".sv" => &
-    [SystemVerilog::info], ".svelte" => & [Svelte::info], ".svg" => & [SVG::info], ".svh"
-    => & [SystemVerilog::info], ".svx" => & [SurvexData::info, Mdsvex::info], ".sw" => &
-    [Sway::info, XML::info], ".swg" => & [SWIG::info], ".swift" => & [Swift::info],
-    ".swig" => & [SWIG::info], ".syntax" => & [YAML::info], ".sysml" => & [SysML::info],
-    ".t" => & [Perl::info, Raku::info, Terra::info, Turing::info], ".tab" => &
-    [SQL::info], ".tac" => & [Python::info], ".tact" => & [JSON::info, Tact::info],
-    ".tag" => & [JavaServerPages::info], ".talon" => & [Talon::info], ".tape" => &
-    [Tape::info], ".target" => & [INI::info], ".targets" => & [XML::info], ".tcc" => &
-    [Cpp::info], ".tcl" => & [Tcl::info], ".tcl.in" => & [Tcl::info], ".tcsh" => &
-    [Tcsh::info], ".td" => & [LLVMTableGen::info], ".te" => & [SELinuxPolicy::info],
+    => & [ARMAssembly::info, Assembly::info, Motorola68KAssembly::info,
+    UnixAssembly::info], ".sage" => & [Sage::info], ".sagews" => & [Sage::info], ".sail"
+    => & [Sail::info], ".sarif" => & [JSON::info], ".sas" => & [SAS::info], ".sass" => &
+    [Sass::info], ".sats" => & [ATS::info], ".sbatch" => & [Shell::info], ".sbt" => &
+    [Scala::info], ".sc" => & [Scala::info, SuperCollider::info], ".scad" => &
+    [OpenSCAD::info], ".scala" => & [Scala::info], ".scaml" => & [Scaml::info], ".scd" =>
+    & [Markdown::info, SuperCollider::info], ".sce" => & [Scilab::info], ".scenic" => &
+    [Scenic::info], ".sch" => & [Eagle::info, KiCadSchematic::info, Scheme::info,
+    XML::info], ".sci" => & [Scilab::info], ".scm" => & [Scheme::info,
+    TreeSitterQuery::info], ".sco" => & [CsoundScore::info], ".scpt" => &
+    [AppleScript::info], ".scrbl" => & [Racket::info], ".scss" => & [SCSS::info],
+    ".scxml" => & [XML::info], ".sd" => & [VespaSchemaDefinition::info], ".sdc" => &
+    [Tcl::info], ".sed" => & [Sed::info], ".self" => & [_Self::info], ".service" => &
+    [INI::info], ".sexp" => & [CommonLisp::info], ".sfd" => & [SplineFontDatabase::info],
+    ".sfproj" => & [XML::info], ".sfv" => & [SimpleFileVerification::info], ".sh" => &
+    [Shell::info], ".sh-session" => & [ShellSession::info], ".sh.in" => & [Shell::info],
+    ".sha1" => & [Checksums::info], ".sha2" => & [Checksums::info], ".sha224" => &
+    [Checksums::info], ".sha256" => & [Checksums::info], ".sha256sum" => &
+    [Checksums::info], ".sha3" => & [Checksums::info], ".sha384" => & [Checksums::info],
+    ".sha512" => & [Checksums::info], ".shader" => & [GLSL::info, ShaderLab::info],
+    ".shen" => & [Shen::info], ".shproj" => & [XML::info], ".sieve" => & [Sieve::info],
+    ".sig" => & [StandardML::info], ".sip" => & [QuartusSimulationIP::info, SIP::info],
+    ".sj" => & [ObjectiveJ::info], ".sjs" => & [JavaScript::info], ".sk" => &
+    [Skip::info, Skript::info], ".sl" => & [Slash::info], ".slang" => & [Slang::info],
+    ".sld" => & [Scheme::info], ".slim" => & [Slim::info], ".slint" => & [Slint::info],
+    ".sln" => & [MicrosoftVisualStudioSolution::info], ".slnlaunch" => & [JSON::info],
+    ".slnx" => & [XML::info], ".sls" => & [Salt::info, Scheme::info], ".slurm" => &
+    [Shell::info], ".sma" => & [Pawn::info], ".smali" => & [Smali::info], ".smithy" => &
+    [Smithy::info], ".smk" => & [Snakemake::info], ".sml" => & [StandardML::info], ".smt"
+    => & [SMT::info], ".smt2" => & [SMT::info], ".snakefile" => & [Snakemake::info],
+    ".snap" => & [JestSnapshot::info], ".snip" => & [VimSnippet::info], ".snippet" => &
+    [VimSnippet::info], ".snippets" => & [VimSnippet::info], ".socket" => & [INI::info],
+    ".sol" => & [GerberImage::info, Solidity::info], ".soy" => &
+    [ClosureTemplates::info], ".sp" => & [SourcePawn::info], ".sparql" => &
+    [SPARQL::info], ".spc" => & [PLSQL::info], ".spec" => & [Python::info, RPMSpec::info,
+    Ruby::info], ".spin" => & [PropellerSpin::info], ".sps" => & [Scheme::info], ".sqf"
+    => & [SQF::info], ".sql" => & [PLSQL::info, PLpgSQL::info, SQL::info, SQLPL::info,
+    TSQL::info], ".sqlrpgle" => & [RPGLE::info], ".sra" => & [PowerBuilder::info],
+    ".srdf" => & [XML::info], ".srt" => & [SRecodeTemplate::info, SubRipText::info],
+    ".sru" => & [PowerBuilder::info], ".srv" => & [ROSInterface::info], ".srw" => &
+    [PowerBuilder::info], ".ss" => & [Scheme::info, SilverstripeTemplates::info], ".ssjs"
+    => & [JavaScript::info], ".sss" => & [SugarSS::info], ".st" => & [Smalltalk::info,
+    StringTemplate::info], ".stTheme" => & [XMLPropertyList::info], ".stan" => &
+    [Stan::info], ".star" => & [STAR::info, Starlark::info], ".step" => & [STEP::info],
+    ".sthlp" => & [Stata::info], ".stl" => & [STL::info], ".ston" => & [STON::info],
+    ".story" => & [Gherkin::info], ".storyboard" => & [XML::info], ".stp" => &
+    [STEP::info], ".sty" => & [TeX::info], ".styl" => & [Stylus::info], ".sublime-build"
+    => & [JSONWithComments::info], ".sublime-color-scheme" => & [JSONWithComments::info],
+    ".sublime-commands" => & [JSONWithComments::info], ".sublime-completions" => &
+    [JSONWithComments::info], ".sublime-keymap" => & [JSONWithComments::info],
+    ".sublime-macro" => & [JSONWithComments::info], ".sublime-menu" => &
+    [JSONWithComments::info], ".sublime-mousemap" => & [JSONWithComments::info],
+    ".sublime-project" => & [JSONWithComments::info], ".sublime-settings" => &
+    [JSONWithComments::info], ".sublime-snippet" => & [XML::info], ".sublime-syntax" => &
+    [YAML::info], ".sublime-theme" => & [JSONWithComments::info], ".sublime-workspace" =>
+    & [JSONWithComments::info], ".sublime_metrics" => & [JSONWithComments::info],
+    ".sublime_session" => & [JSONWithComments::info], ".surql" => & [SurrealQL::info],
+    ".sv" => & [SystemVerilog::info], ".svelte" => & [Svelte::info], ".svg" => &
+    [SVG::info], ".svh" => & [SystemVerilog::info], ".svx" => & [SurvexData::info,
+    Mdsvex::info], ".sw" => & [Sway::info, XML::info], ".swg" => & [SWIG::info], ".swift"
+    => & [Swift::info], ".swig" => & [SWIG::info], ".syntax" => & [YAML::info], ".sysml"
+    => & [SysML::info], ".t" => & [Perl::info, Raku::info, Terra::info, Turing::info],
+    ".tab" => & [SQL::info], ".tac" => & [Python::info], ".tact" => & [JSON::info,
+    Tact::info], ".tag" => & [JavaServerPages::info], ".talon" => & [Talon::info],
+    ".tape" => & [Tape::info], ".target" => & [INI::info], ".targets" => & [XML::info],
+    ".tcc" => & [Cpp::info], ".tcl" => & [Tcl::info], ".tcl.in" => & [Tcl::info], ".tcsh"
+    => & [Tcsh::info], ".td" => & [LLVMTableGen::info], ".te" => & [SELinuxPolicy::info],
     ".tea" => & [Tea::info], ".templ" => & [Templ::info], ".tesc" => & [GLSL::info],
     ".tese" => & [GLSL::info], ".tex" => & [TeX::info], ".texi" => & [Texinfo::info],
     ".texinfo" => & [Texinfo::info], ".textile" => & [Textile::info], ".textproto" => &
@@ -3401,17 +3466,18 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     VimScript::info], ".vbhtml" => & [VisualBasicNET::info], ".vbproj" => & [XML::info],
     ".vbs" => & [VBScript::info], ".vcf" => & [TSV::info, VCard::info], ".vcl" => &
     [VCL::info], ".vcxproj" => & [XML::info], ".vdf" => & [ValveDataFormat::info], ".veo"
-    => & [Verilog::info], ".verse" => & [Verse::info], ".vert" => & [GLSL::info], ".vh"
-    => & [SystemVerilog::info], ".vhd" => & [VHDL::info], ".vhdl" => & [VHDL::info],
-    ".vhf" => & [VHDL::info], ".vhi" => & [VHDL::info], ".vho" => & [VHDL::info],
-    ".vhost" => & [ApacheConf::info, Nginx::info], ".vhs" => & [VHDL::info], ".vht" => &
-    [VHDL::info], ".vhw" => & [VHDL::info], ".vim" => & [VimScript::info], ".vimrc" => &
-    [VimScript::info], ".viw" => & [SQL::info], ".vmb" => & [VimScript::info], ".vmf" =>
-    & [ValveDataFormat::info], ".volt" => & [Volt::info], ".vpy" => & [Python::info],
-    ".vrx" => & [GLSL::info], ".vs" => & [GLSL::info], ".vsh" => & [GLSL::info],
-    ".vshader" => & [GLSL::info], ".vsixmanifest" => & [XML::info], ".vssettings" => &
-    [XML::info], ".vstemplate" => & [XML::info], ".vtl" => &
-    [VelocityTemplateLanguage::info], ".vto" => & [Vento::info], ".vtt" => &
+    => & [Verilog::info], ".verse" => & [Verse::info], ".vert" => & [GLSL::info],
+    ".veryl" => & [Veryl::info], ".vh" => & [SystemVerilog::info], ".vhd" => &
+    [VHDL::info], ".vhdl" => & [VHDL::info], ".vhf" => & [VHDL::info], ".vhi" => &
+    [VHDL::info], ".vho" => & [VHDL::info], ".vhost" => & [ApacheConf::info,
+    Nginx::info], ".vhs" => & [VHDL::info], ".vht" => & [VHDL::info], ".vhw" => &
+    [VHDL::info], ".vim" => & [VimScript::info, Vim9Script::info], ".vim9" => &
+    [Vim9Script::info], ".vimrc" => & [VimScript::info], ".viw" => & [SQL::info], ".vmb"
+    => & [VimScript::info], ".vmf" => & [ValveDataFormat::info], ".volt" => &
+    [Volt::info], ".vpy" => & [Python::info], ".vrx" => & [GLSL::info], ".vs" => &
+    [GLSL::info], ".vsh" => & [GLSL::info], ".vshader" => & [GLSL::info], ".vsixmanifest"
+    => & [XML::info], ".vssettings" => & [XML::info], ".vstemplate" => & [XML::info],
+    ".vtl" => & [VelocityTemplateLanguage::info], ".vto" => & [Vento::info], ".vtt" => &
     [WebVTT::info], ".vue" => & [Vue::info], ".vw" => & [PLSQL::info], ".vxml" => &
     [XML::info], ".vy" => & [Vyper::info], ".w" => & [CWeb::info, OpenEdgeABL::info],
     ".wast" => & [WebAssembly::info], ".wat" => & [WebAssembly::info], ".watchr" => &
@@ -3421,40 +3487,41 @@ static BY_EXTENSION: phf::Map<&'static str, &'static [fn() -> LanguageInfo]> = p
     ".wiki" => & [Wikitext::info], ".wikitext" => & [Wikitext::info], ".wisp" => &
     [Wisp::info], ".wit" => & [WebAssemblyInterfaceType::info], ".wixproj" => &
     [XML::info], ".wl" => & [WolframLanguage::info], ".wlk" => & [Wollok::info], ".wls"
-    => & [WolframLanguage::info], ".wlt" => & [WolframLanguage::info], ".wlua" => &
-    [Lua::info], ".workbook" => & [Markdown::info], ".workflow" => & [HCL::info,
-    XML::info], ".wren" => & [Wren::info], ".ws" => & [WitcherScript::info], ".wsdl" => &
-    [XML::info], ".wsf" => & [XML::info], ".wsgi" => & [Python::info], ".wxi" => &
-    [XML::info], ".wxl" => & [XML::info], ".wxs" => & [XML::info], ".x" => &
-    [DirectX3DFile::info, LinkerScript::info, Logos::info, RPC::info], ".x10" => &
-    [X10::info], ".x3d" => & [XML::info], ".x68" => & [Motorola68KAssembly::info],
-    ".xacro" => & [XML::info], ".xaml" => & [XML::info], ".xbm" => & [XBitMap::info],
-    ".xc" => & [XC::info], ".xdc" => & [Tcl::info], ".xht" => & [HTML::info], ".xhtml" =>
-    & [HTML::info], ".xi" => & [Logos::info], ".xib" => & [XML::info], ".xlf" => &
-    [XML::info], ".xliff" => & [XML::info], ".xm" => & [Logos::info], ".xmi" => &
-    [XML::info], ".xml" => & [XML::info], ".xml.dist" => & [XML::info], ".xmp" => &
-    [XML::info], ".xojo_code" => & [Xojo::info], ".xojo_menu" => & [Xojo::info],
-    ".xojo_report" => & [Xojo::info], ".xojo_script" => & [Xojo::info], ".xojo_toolbar"
-    => & [Xojo::info], ".xojo_window" => & [Xojo::info], ".xpl" => & [XProc::info],
-    ".xpm" => & [XPixMap::info], ".xproc" => & [XProc::info], ".xproj" => & [XML::info],
-    ".xpy" => & [Python::info], ".xq" => & [XQuery::info], ".xql" => & [XQuery::info],
-    ".xqm" => & [XQuery::info], ".xquery" => & [XQuery::info], ".xqy" => &
-    [XQuery::info], ".xrl" => & [Erlang::info], ".xs" => & [XS::info], ".xsd" => &
-    [XML::info], ".xsh" => & [Xonsh::info], ".xsjs" => & [JavaScript::info], ".xsjslib"
-    => & [JavaScript::info], ".xsl" => & [XSLT::info], ".xslt" => & [XSLT::info],
-    ".xsp-config" => & [XPages::info], ".xsp.metadata" => & [XPages::info], ".xspec" => &
-    [XML::info], ".xtend" => & [Xtend::info], ".xul" => & [XML::info], ".xzap" => &
-    [ZAP::info], ".y" => & [Yacc::info], ".yacc" => & [Yacc::info], ".yaml" => &
-    [MiniYAML::info, OASv2Yaml::info, OASv3Yaml::info, YAML::info], ".yaml-tmlanguage" =>
-    & [YAML::info], ".yaml.sed" => & [YAML::info], ".yang" => & [YANG::info], ".yap" => &
-    [Prolog::info], ".yar" => & [YARA::info], ".yara" => & [YARA::info], ".yasnippet" =>
-    & [YASnippet::info], ".yml" => & [MiniYAML::info, OASv2Yaml::info, OASv3Yaml::info,
-    YAML::info], ".yml.mysql" => & [YAML::info], ".yrl" => & [Erlang::info], ".yul" => &
-    [Yul::info], ".yy" => & [JSON::info, Yacc::info], ".yyp" => & [JSON::info], ".z3" =>
-    & [SMT::info], ".zap" => & [ZAP::info], ".zcml" => & [XML::info], ".zed" => &
-    [SpiceDBSchema::info], ".zeek" => & [Zeek::info], ".zep" => & [Zephir::info], ".zig"
-    => & [Zig::info], ".zig.zon" => & [Zig::info], ".zil" => & [ZIL::info], ".zimpl" => &
-    [Zimpl::info], ".zmodel" => & [Zmodel::info], ".zmpl" => & [Zimpl::info], ".zone" =>
-    & [DNSZone::info], ".zpl" => & [Zimpl::info], ".zs" => & [ZenScript::info], ".zsh" =>
-    & [Shell::info], ".zsh-theme" => & [Shell::info]
+    => & [WolframLanguage::info], ".wlt" => & [Unity3DAsset::info,
+    WolframLanguage::info], ".wlua" => & [Lua::info], ".workbook" => & [Markdown::info],
+    ".workflow" => & [HCL::info, XML::info], ".wren" => & [Wren::info], ".ws" => &
+    [WitcherScript::info], ".wsb" => & [XML::info], ".wsdl" => & [XML::info], ".wsf" => &
+    [XML::info], ".wsgi" => & [Python::info], ".wxi" => & [XML::info], ".wxl" => &
+    [XML::info], ".wxs" => & [XML::info], ".x" => & [DirectX3DFile::info,
+    LinkerScript::info, Logos::info, RPC::info], ".x10" => & [X10::info], ".x3d" => &
+    [XML::info], ".x68" => & [Motorola68KAssembly::info], ".xacro" => & [XML::info],
+    ".xaml" => & [XML::info], ".xbm" => & [XBitMap::info], ".xc" => & [XC::info], ".xdc"
+    => & [Tcl::info], ".xht" => & [HTML::info], ".xhtml" => & [HTML::info], ".xi" => &
+    [Logos::info], ".xib" => & [XML::info], ".xlf" => & [XML::info], ".xliff" => &
+    [XML::info], ".xm" => & [Logos::info], ".xmi" => & [XML::info], ".xml" => &
+    [XML::info], ".xml.dist" => & [XML::info], ".xmp" => & [XML::info], ".xojo_code" => &
+    [Xojo::info], ".xojo_menu" => & [Xojo::info], ".xojo_report" => & [Xojo::info],
+    ".xojo_script" => & [Xojo::info], ".xojo_toolbar" => & [Xojo::info], ".xojo_window"
+    => & [Xojo::info], ".xpl" => & [XProc::info], ".xpm" => & [XPixMap::info], ".xproc"
+    => & [XProc::info], ".xproj" => & [XML::info], ".xpy" => & [Python::info], ".xq" => &
+    [XQuery::info], ".xql" => & [XQuery::info], ".xqm" => & [XQuery::info], ".xquery" =>
+    & [XQuery::info], ".xqy" => & [XQuery::info], ".xrl" => & [Erlang::info], ".xs" => &
+    [XS::info], ".xsd" => & [XML::info], ".xsh" => & [Xonsh::info], ".xsjs" => &
+    [JavaScript::info], ".xsjslib" => & [JavaScript::info], ".xsl" => & [XSLT::info],
+    ".xslt" => & [XSLT::info], ".xsp-config" => & [XPages::info], ".xsp.metadata" => &
+    [XPages::info], ".xspec" => & [XML::info], ".xtend" => & [Xtend::info], ".xul" => &
+    [XML::info], ".xzap" => & [ZAP::info], ".y" => & [Yacc::info], ".yacc" => &
+    [Yacc::info], ".yaml" => & [MiniYAML::info, OASv2Yaml::info, OASv3Yaml::info,
+    YAML::info], ".yaml-tmlanguage" => & [YAML::info], ".yaml.sed" => & [YAML::info],
+    ".yang" => & [YANG::info], ".yap" => & [Prolog::info], ".yar" => & [YARA::info],
+    ".yara" => & [YARA::info], ".yasnippet" => & [YASnippet::info], ".yml" => &
+    [MiniYAML::info, OASv2Yaml::info, OASv3Yaml::info, YAML::info], ".yml.mysql" => &
+    [YAML::info], ".yrl" => & [Erlang::info], ".yul" => & [Yul::info], ".yy" => &
+    [JSON::info, Yacc::info], ".yyp" => & [JSON::info], ".z3" => & [SMT::info], ".zap" =>
+    & [ZAP::info], ".zcml" => & [XML::info], ".zed" => & [SpiceDBSchema::info], ".zeek"
+    => & [Zeek::info], ".zep" => & [Zephir::info], ".zig" => & [Zig::info], ".zig.zon" =>
+    & [Zig::info], ".zil" => & [ZIL::info], ".zimpl" => & [Zimpl::info], ".zmodel" => &
+    [Zmodel::info], ".zmpl" => & [Zimpl::info], ".zone" => & [DNSZone::info], ".zpl" => &
+    [Zimpl::info], ".zs" => & [ZenScript::info], ".zsh" => & [Shell::info], ".zsh-theme"
+    => & [Shell::info]
 };
