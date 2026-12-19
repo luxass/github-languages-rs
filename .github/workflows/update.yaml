@@ -35,14 +35,14 @@ jobs:
       deployment: false
     if: github.repository == 'luxass/github-languages-rs'
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           ref: main
           persist-credentials: false
 
       - name: turn yaml to json (old)
         id: old-languages-json
-        uses: mikefarah/yq@0f4fb8d35ec1a939d78dd6862f494d19ec589f19 # v4.52.5
+        uses: mikefarah/yq@c445872bc57a912fb752f753abb620fd249f8f09 # v4.55.1
         with:
           cmd: yq -p yaml -o json languages.yml > languages.json
 
@@ -62,7 +62,7 @@ jobs:
 
       - name: turn yaml to json
         id: languages-json
-        uses: mikefarah/yq@0f4fb8d35ec1a939d78dd6862f494d19ec589f19 # v4.52.5
+        uses: mikefarah/yq@c445872bc57a912fb752f753abb620fd249f8f09 # v4.55.1
         with:
           cmd: yq -p yaml -o json languages.yml > languages.json
 
@@ -307,7 +307,7 @@ jobs:
 
       - name: generate token
         if: ${{ !inputs.dry-run && steps.existing-pr.outputs.up-to-date != 'true' }}
-        uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         id: app-token
         with:
           repositories: github-languages-rs
@@ -319,7 +319,7 @@ jobs:
       # Run on no-change days too, so the action can reconcile an existing update branch.
       - name: create pull request
         id: create-pr
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         if: ${{ !inputs.dry-run && steps.existing-pr.outputs.up-to-date != 'true' }}
         with:
           token: ${{ steps.app-token.outputs.token }}
